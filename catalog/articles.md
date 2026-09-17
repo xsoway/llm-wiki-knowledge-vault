@@ -4,10 +4,26 @@
 
 | 标题 | 标签 | 原文链接 | 收藏时间 |
 | --- | --- | --- | --- |
+| 基于Harness工程优化APP自动化测试Skill实战案例 | clippings \| UI-test \| AI-test | [打开原文](https://mp.weixin.qq.com/s/Z7iuBfI161vzAMSB47V6Xw) | 2026-09-17 |
+| agent优化之GEPA——一种提示词自进化的优化方案 | clippings \| loop \| skill \| agent \| prompt | [打开原文](https://mp.weixin.qq.com/s/jf5OKEhBDWkP0228tC5o1w?scene=1) | 2026-09-17 |
+| Agent 应用系统设计（一）：通用模块和原则 | clippings \| agent-code | [打开原文](https://mp.weixin.qq.com/s/2qvXimU1LXoahqp_hIhxYw) | 2026-09-17 |
 | 软件测试技能库 \| 软件测试同学 X naodeng | clippings \| agent-test \| AI-test \| github | [打开原文](https://inaodeng.com/zh-cn/qaskills/) | 2026-09-16 |
+| 接入模型回答与证据契约：让每个结论可回溯 | clippings \| agent-test \| eval \| todo | [打开原文](https://mp.weixin.qq.com/s/hGNrEIEV4XA5KG5dTFKJJQ) | 2026-09-16 |
+| 把 Pi 拆开看：一个 Agent Harness 到底由什么组成 | clippings \| pi \| harness | [打开原文](https://mp.weixin.qq.com/s/qez47T67qfDlKgZnrHlnMA) | 2026-09-16 |
+| 我让Agent连续跑了三天测试用例，它自己学会了怎么写 | clippings \| agent-loop | [打开原文](https://mp.weixin.qq.com/s/vQ9wplHqVxuIP3qKIZB_lw) | 2026-09-16 |
+| 别再手搓评测脚本了：promptfoo + DeepEval，30 分钟上手 | clippings \| eval-tool | [打开原文](https://mp.weixin.qq.com/s/50U2uX59L9FuSGZtQMhV6Q) | 2026-09-16 |
+| 万字长文带你读懂RSI（自进化，Self-Evolving） | clippings \| RSI | [打开原文](https://mp.weixin.qq.com/s/U76dg4rZx30KS0qcilEmng) | 2026-09-16 |
 | naodeng/awesome-qa-skills: Awesome QA Skills is an open-source AI-native Quality Engineering skill system that helps engineering teams reason about, design, execute, evaluate, and continuously improve software quality across the entire SDLC. | clippings \| skill \| github | [打开原文](https://github.com/naodeng/awesome-qa-skills) | 2026-09-16 |
+| huangruiteng/loopx: Long-horizon agent control plane for durable, governed work across Codex, Claude Code, and other harnesses. | clippings \| loop \| github \| agentic | [打开原文](https://github.com/huangruiteng/loopx/blob/main/README.zh-CN.md) | 2026-09-16 |
+| headroomlabs-ai/headroom: Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server. | clippings \| gihtub \| headroom | [打开原文](https://github.com/headroomlabs-ai/headroom) | 2026-09-16 |
+| ShenSeanChen/waku-agent: Waku Waku! Waku Agent is a local-first AI agent harness you actually own, including loop, memory, eval, all in code built to stay legible as it grows. | clippings \| loop \| github | [打开原文](https://github.com/ShenSeanChen/waku-agent) | 2026-09-16 |
+| SGLang 开源推理框架：让大模型推理快 6 倍 | clippings \| sglang \| llm | [打开原文](https://mp.weixin.qq.com/s/q5u3Uwzbu9sliO0x1HaOXw) | 2026-09-16 |
 | Pi 的 Agent Loop 是怎么工作的？ | clippings \| pi \| agent-loop | [打开原文](https://mp.weixin.qq.com/s/MDkDW0i2Jx9QKqTtnJSNdw) | 2026-09-16 |
+| Headroom：用可逆上下文压缩，让 AI Agent 成本降低 10 倍而不变笨 | clippings \| agent-test \| eval \| github \| todo \| headroom \| token | [打开原文](https://mp.weixin.qq.com/s/gsb9zpjg72e053sUaZjIbA) | 2026-09-16 |
+| Harness已死，Claude Opus 5.2拥抱RSI | clippings \| RSI | [打开原文](https://mp.weixin.qq.com/s/DCXiyaceUJ35F5AGpxV33Q) | 2026-09-16 |
 | DeepSeek Harness 质量工程专题三-Agent测试覆盖率加权分片算法实现方案 | clippings \| dsh \| agent-test | [打开原文](https://mp.weixin.qq.com/s/BUPZcqJAE83HGcLNh2qQ8A) | 2026-09-16 |
+| AetherLabsAI/RSIAgent: A training-free multi-agent framework for recursive self-improvement in new environments through broad-then-deep autonomous exploration and reusable memory. | clippings \| RSI \| github | [打开原文](https://github.com/AetherLabsAI/RSIAgent) | 2026-09-16 |
+| AI评测方法论 ⑪：从零搭建一套 Agent Eval Harness（系列终篇） | clippings \| agent-test \| eval \| harness \| todo | [打开原文](https://mp.weixin.qq.com/s/53KhpWmVdrJjml-76Wx7Vg) | 2026-09-16 |
 | 正式开源！比橙皮书skill更强10倍的Huashu-Report来了！ | clippings \| github \| html \| report | [打开原文](https://mp.weixin.qq.com/s/Ti_guLg5GAI-XtQlEsNNig) | 2026-09-15 |
 | 开源 Miles：基于 SGLang 与 Megatron-LM 的大规模强化学习框架 | clippings \| llm | [打开原文](https://mp.weixin.qq.com/s/BaSBYHvcDfBOdhrk5QSV3w) | 2026-09-15 |
 | GraphGen：高效生成海量垂域大模型训练数据 | clippings \| agent-AI \| eval \| data-eval | [打开原文](https://mp.weixin.qq.com/s/r9Om1bR98s-j_tiWyp032g) | 2026-09-15 |
