@@ -4,7 +4,10 @@
 
 | 标题 | 标签 | 原文链接 | 收藏时间 |
 | --- | --- | --- | --- |
+| 看完我的AGENTS.md，你将看到我和不说人话且over-engineering的模型搏斗的这一生 | clippings \| skill \| prompt \| AI味 | [打开原文](https://mp.weixin.qq.com/s/lyjKtDPyOLavVJZBHmOcVw) | 2026-09-17 |
 | 基于Harness工程优化APP自动化测试Skill实战案例 | clippings \| UI-test \| AI-test | [打开原文](https://mp.weixin.qq.com/s/Z7iuBfI161vzAMSB47V6Xw) | 2026-09-17 |
+| trpc-group/trpc-agent-go: A Go framework for building production agent systems with graph workflows, tools, memory, A2A, AG-UI, MCP, evaluation, and observability. | clippings \| llm \| agent \| eval | [打开原文](https://github.com/trpc-group/trpc-agent-go/blob/main/README.zh_CN.md) | 2026-09-17 |
+| gepa-ai/gepa: Optimize prompts, code, and more with AI-powered Reflective Optimization | clippings \| agent \| github | [打开原文](https://github.com/gepa-ai/gepa) | 2026-09-17 |
 | agent优化之GEPA——一种提示词自进化的优化方案 | clippings \| loop \| skill \| agent \| prompt | [打开原文](https://mp.weixin.qq.com/s/jf5OKEhBDWkP0228tC5o1w?scene=1) | 2026-09-17 |
 | Agent 应用系统设计（一）：通用模块和原则 | clippings \| agent-code | [打开原文](https://mp.weixin.qq.com/s/2qvXimU1LXoahqp_hIhxYw) | 2026-09-17 |
 | 软件测试技能库 \| 软件测试同学 X naodeng | clippings \| agent-test \| AI-test \| github | [打开原文](https://inaodeng.com/zh-cn/qaskills/) | 2026-09-16 |
