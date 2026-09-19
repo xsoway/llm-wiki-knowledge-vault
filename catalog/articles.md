@@ -4,6 +4,39 @@
 
 | 标题 | 标签 | 原文链接 | 收藏时间 |
 | --- | --- | --- | --- |
+| 谷歌放大招了！开源AI项目Artemis，让手机自动化成功率飙升到99% | clippings \| UI-test | [打开原文](https://mp.weixin.qq.com/s/kzXeg4Ce1TEPf5V6WP4lEQ) | 2026-09-18 |
+| 真的太好用了 —  AI Agent 时代的 tmux：轻松指挥 10 个 Coding Agent | clippings \| cli \| AI-tool \| herdr | [打开原文](https://mp.weixin.qq.com/s/Jlbw70yGlYysLad75ebxJg) | 2026-09-18 |
+| 盘点本周 TOP 14 的 GitHub 开源项目，看看能用到哪些。 | clippings \| github \| skill | [打开原文](https://mp.weixin.qq.com/s/Byg_4Sp9xPbqVFloABc_RQ) | 2026-09-18 |
+| 用下这 3 个 GitHub 上的超精简 Skill，内容只有几句话，却很好用。 | clippings \| AI \| skill \| AI味 | [打开原文](https://mp.weixin.qq.com/s/geNqWP7hg8yelN3VclMvYA) | 2026-09-18 |
+| 来自Google 的Agentic Skill 综述 | clippings \| skill | [打开原文](https://mp.weixin.qq.com/s/IG1lcRRtIhRePZfLrLZl_g) | 2026-09-18 |
+| 日志服务 TLS AgentLoop：让多模态调用清晰可见 | clippings \| agent-loop \| agent | [打开原文](https://mp.weixin.qq.com/s/I_ZIdWGO5-KH70RO_kYZeA) | 2026-09-18 |
+| 推荐关注一下这个刚开源的自进化 Agent ，登上 GitHub 热榜了都。 | clippings \| agent \| pi \| loop \| github | [打开原文](https://mp.weixin.qq.com/s/wLiApHoZIFQVwTrJwz0MSg) | 2026-09-18 |
+| 把最新开源的 2B 端侧模型接入 DeepSeek Harness，有点子神奇。 | clippings \| llm \| dsh | [打开原文](https://mp.weixin.qq.com/s/Qndg2zxnes3JK9S3dOPw-Q) | 2026-09-18 |
+| 把一次成功的 AI 对话变成 Skill：从聊天记录提炼可复用工作流 | clippings \| skill \| agent \| todo | [打开原文](https://mp.weixin.qq.com/s/51G21qlWL05-F7tvaFGG6w) | 2026-09-18 |
+| 我给 Pi Coding Agent 做了一个桌面控制台：Pi-Harness | clippings \| pi | [打开原文](https://mp.weixin.qq.com/s/cfkFOarI2hN43nVp7sdLyQ) | 2026-09-18 |
+| 微软刚开源了 1 个神器：录一遍操作，自动学习内化成 Skill。 | clippings \| skill \| UI-test | [打开原文](https://mp.weixin.qq.com/s/Nm8V-SCp289_7ni1rHsJFg) | 2026-09-18 |
+| 小黑插图 Skill:从 11.7k star 的 Codex 专属，到 Claude Code 能用的平替 | clippings \| skill | [打开原文](https://mp.weixin.qq.com/s/R4RuF3TVurE9_MdznZaCqQ) | 2026-09-18 |
+| 多 Agent 怎么观测、调试和评估：别等线上出错才看日志 | clippings \| agent \| eval | [打开原文](https://mp.weixin.qq.com/s/I_eM05kDNe-_l7_LuVkV0A) | 2026-09-18 |
+| 在 Codex 中用这 4 个 SKill，让你拍的照片变高级。 | clippings \| skill \| codex | [打开原文](https://mp.weixin.qq.com/s/BR7ceCGZqKDKXpH6HCo6lg) | 2026-09-18 |
+| 只有 4B，一个令人惊艳的国产 Agent 神器，开源了！ | clippings \| llm | [打开原文](https://mp.weixin.qq.com/s/algHGpNLm0fI7jJyOmHLvg) | 2026-09-18 |
+| 分享下我摸索了半年的 Vibe Coding 工作流。 | clippings \| vibe-coding | [打开原文](https://mp.weixin.qq.com/s/rMkhZH2qbkIeAq9SaRAcsA) | 2026-09-18 |
+| 今天深讲：ARTEMIS - 谷歌开源Android智能体，99%基准跑通真机自动化 | clippings \| UI-test | [打开原文](https://mp.weixin.qq.com/s/TqqNK907-CZ6osaUE7hrJg) | 2026-09-18 |
+| 不止会写代码：清华和极佳联合开源多模态全交互智能体框架Syll！ | clippings \| ide \| github \| AI-tool | [打开原文](https://mp.weixin.qq.com/s/QQE38pc7L2H0fEGE1EmcQw) | 2026-09-18 |
+| 一款免费、开源的资深工程师技能库，AI编程的得力助手，Star 94K+ ! | clippings \| agent \| skill | [打开原文](https://mp.weixin.qq.com/s/Xr5vqFaNPxK9-r5n_AxbVg) | 2026-09-18 |
+| 一个评估到底怎么设计？拆解 Palantir 的评估套件 | clippings \| eval \| agent \| agent-test | [打开原文](https://mp.weixin.qq.com/s/RzeJ6NJokBHWdtXTkgHTRw) | 2026-09-18 |
+| Playwright测试失败AI自动定位-用Skill替代手动排查 | clippings \| skill \| UI-test | [打开原文](https://mp.weixin.qq.com/s/4N13ZE0uzUGWnElDS_Q8ew) | 2026-09-18 |
+| OpenKnowledge + WikiSkill：搭建真正让 Agent 能读懂的知识库 | clippings \| llm-wiki | [打开原文](https://mp.weixin.qq.com/s/_S2U3tQDKcZNtDJQ8Mi7xA) | 2026-09-18 |
+| NVIDIA 开源 SoL-Pi 用递归自进化把 Agent Harness 成本压低 50%–54% | clippings \| pi \| harness | [打开原文](https://mp.weixin.qq.com/s/yafDz8H9tpz2gygxyV-sXQ) | 2026-09-18 |
+| ChatBI 踩过的坑，DataAgent 真的跨过去了吗？ | clippings \| 智数 \| skill \| agent \| BI | [打开原文](https://mp.weixin.qq.com/s/axxwl43oRXKNt56DTPZobA) | 2026-09-18 |
+| Agent 测试怎么下手？工具、参数、循环、异常、上下文，5 个必测点 | clippings \| eval \| agent | [打开原文](https://mp.weixin.qq.com/s/yQPJN0cDkkKx8YRdWa8iTA) | 2026-09-18 |
+| Agent 可观测性（Observability）：分布式追踪、链路诊断与 Token 成本精细化核算 | clippings \| skill \| agent \| eval | [打开原文](https://mp.weixin.qq.com/s/3qdX3oXA_r_XJ5T9RNX31Q) | 2026-09-18 |
+| AI 赋能UI自动化测试：Web / APP / 小程序 / 桌面端全套Skill实践方案..... | clippings \| skill \| UI-test | [打开原文](https://mp.weixin.qq.com/s/qqtYxltNWlpVRyfe3wft8g) | 2026-09-18 |
+| AI 测试提效 ｜ 别搞万能 Skill，推荐用 5 个 Agent Skill 串起 UI 自动化全流程！ | clippings \| UI-test \| skill | [打开原文](https://mp.weixin.qq.com/s/gM_DI-CqURj_tiY2P4q1sQ) | 2026-09-18 |
+| AI 时代 Markdown 又火了，7 款 GitHub 高赞开源编辑器。 | clippings \| github \| md | [打开原文](https://mp.weixin.qq.com/s/mTofdZfdWZAqhGppOCB3GA) | 2026-09-18 |
+| AI 味是去不掉的，我的 AI 写作法👇 | clippings \| AI味 | [打开原文](https://mp.weixin.qq.com/s/uHZHsInOO_nEb18Q7a6PxQ) | 2026-09-18 |
+| AI UITester：AI Native 的 UI 自动化测试新范式｜得物技术 | clippings \| UI-test \| skill | [打开原文](https://mp.weixin.qq.com/s/lJCSdQlwqiUe3Y1K8cGAvQ) | 2026-09-18 |
+| 8 月 GitHub 上最火开源项目出炉了，AI Agent 确实占了大半。 | clippings \| github \| skill | [打开原文](https://mp.weixin.qq.com/s/0cu29FdnXHOn6zfpDGsGvA) | 2026-09-18 |
+| 2 个让你的 Codex 狠狠省 Token 的开源项目，有点意思啊。 | clippings \| codex \| skill \| token | [打开原文](https://mp.weixin.qq.com/s/1GfCDZvDEY8EX1MkreK5Jw) | 2026-09-18 |
 | 看完我的AGENTS.md，你将看到我和不说人话且over-engineering的模型搏斗的这一生 | clippings \| skill \| prompt \| AI味 | [打开原文](https://mp.weixin.qq.com/s/lyjKtDPyOLavVJZBHmOcVw) | 2026-09-17 |
 | 基于Harness工程优化APP自动化测试Skill实战案例 | clippings \| UI-test \| AI-test | [打开原文](https://mp.weixin.qq.com/s/Z7iuBfI161vzAMSB47V6Xw) | 2026-09-17 |
 | trpc-group/trpc-agent-go: A Go framework for building production agent systems with graph workflows, tools, memory, A2A, AG-UI, MCP, evaluation, and observability. | clippings \| llm \| agent \| eval | [打开原文](https://github.com/trpc-group/trpc-agent-go/blob/main/README.zh_CN.md) | 2026-09-17 |
