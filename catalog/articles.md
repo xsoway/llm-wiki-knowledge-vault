@@ -4,6 +4,28 @@
 
 | 标题 | 标签 | 原文链接 | 收藏时间 |
 | --- | --- | --- | --- |
+| 阿里开源 skill-up：你写的 Skill，可能一直在裸奔！！ | clippings \| skill-up \| skill \| github | [打开原文](https://mp.weixin.qq.com/s/GM_ktTezU1TYiET21t1Pyg) | 2026-09-20 |
+| 质量流水线：评测、追踪、监控怎么串起来 | clippings \| agent \| eval | [打开原文](https://mp.weixin.qq.com/s/OfTwvJwrhI1Rk1EzuJb-iQ) | 2026-09-20 |
+| 让Agent可评、可控、可迭代：业务效果导向的评测体系与场景实践 | clippings \| agent-test \| eval \| todo \| dataset | [打开原文](https://mp.weixin.qq.com/s/gOCMe2lrO8PFGfZoKhUmfA) | 2026-09-20 |
+| 让AI输出变得可信：评测一致性与置信度提升实践 | clippings \| agent \| eval | [打开原文](https://mp.weixin.qq.com/s/a8DQ73o9brkvi1WTMKJ0VA) | 2026-09-20 |
+| 让 Agent 真能上线：OpenAI 重做 Agents SDK，关键是沙箱和 Harness | clippings \| openai-sdk \| codex \| agent | [打开原文](https://mp.weixin.qq.com/s/xwbyyfbYDh_mIahopP_2PA) | 2026-09-20 |
+| 腾讯刚刚开源 2 天就斩获 4K Star 的 BrowserSkill！ | clippings \| UI-test \| skill \| github | [打开原文](https://mp.weixin.qq.com/s/r1lvV1GyO1gl8UrLDEV7rA) | 2026-09-20 |
+| 滴滴二面：\\"你说你天天用 Claude Code——那 /goal 和 /loop 的区别是什么？\\" 他愣在那没答上来，一下子没想到怎么回... | clippings \| codex \| agent \| loop \| goal \| harness | [打开原文](https://mp.weixin.qq.com/s/GtzTjSXVhY_mIG49i8s3Mw) | 2026-09-20 |
+| 汽车软件质量迎来新国标：测试、OTA与缺陷管理进入全生命周期 | clippings \| AI-test | [打开原文](https://mp.weixin.qq.com/s/5kmp8baaYoeNSxHnveeIHA) | 2026-09-20 |
+| 比 Appium 更轻、更稳、更跨端、零侵入：这款开源 AI UI 自动化测试工具有点东西 | clippings \| UI-test | [打开原文](https://mp.weixin.qq.com/s/3x--NIkJLGnsndLiZIV7Zg) | 2026-09-20 |
+| 推荐：7个移动端日志分析测试开源项目盘点 | clippings \| UI-test | [打开原文](https://mp.weixin.qq.com/s/8kcUfq0rKVnvM9MTOnEHAg) | 2026-09-20 |
+| 性能瓶颈分析 Skill：压测、指标和 Trace 对不上时从哪里下手 | clippings \| skill \| locust | [打开原文](https://mp.weixin.qq.com/s/nw_1Ut6k_5zGHYuT7iZn6w) | 2026-09-20 |
+| 埋点验收别再盯着 Network 猜：Snowplow Micro 把事件质量拉到测试环境里 | clippings \| UI-test | [打开原文](https://mp.weixin.qq.com/s/9aMw1e40ZGYq8HDj4Ltxzw) | 2026-09-20 |
+| 从 Agent Framework 到 Agent Harness，开源 AgentScope 项目新定位 | clippings \| agent \| github \| skill \| agent-tool \| agent-code | [打开原文](https://mp.weixin.qq.com/s/CVjyAlq4O0LWpp5hX8aRpQ) | 2026-09-20 |
+| OpenAI开源Codex Harness：真正决定Agent上限的，不只是模型 | clippings \| openai-sdk \| codex \| agent | [打开原文](https://mp.weixin.qq.com/s/VNJYla50zy45uggupViRYg) | 2026-09-20 |
+| OpenAI Agents SDK 变了：Agent 正从“会聊天”走向“能干活” | clippings \| openai-sdk \| codex \| agent | [打开原文](https://mp.weixin.qq.com/s/AFdlzRCF0gkF9oWbB00Vqg) | 2026-09-20 |
+| OpenAI Agents API 完整教程：用 Codex Harness 一次 API 调用启动 Cloud Agent | clippings \| openai-sdk \| codex \| agent | [打开原文](https://mp.weixin.qq.com/s/xC13XWh9UrLS3uL4PkZZQA) | 2026-09-20 |
+| NVlabs/SoL-Pi: SoL-Pi: Scaling Auto-Research Loops for Efficient Agent Harnesses | clippings \| pi \| omp \| sol-pi \| github | [打开原文](https://github.com/NVlabs/SoL-Pi) | 2026-09-20 |
+| Jev 到底是什么？为什么 AI 自动化需要一种新的模型 | clippings \| jev \| github | [打开原文](https://mp.weixin.qq.com/s/f3102eXignJ-YvswKHhQDQ) | 2026-09-20 |
+| Jev 刚火两天，开源复现就来了：一个9B，一个0.5B | clippings \| llm | [打开原文](https://mp.weixin.qq.com/s/BkGEfq2sMZ10Cp6UROWDSw) | 2026-09-20 |
+| AI 能写 UI 脚本，但救不了设备噪声：APP 和小程序回归要先做证据化调度 | clippings \| UI-test | [打开原文](https://mp.weixin.qq.com/s/XnxebR8OVpiSXI2duoNyWg) | 2026-09-20 |
+| 73.9K+ Star！ MiroFish：基于多智能体的群体智能预测引擎 | clippings \| agent \| 预测 \| github | [打开原文](https://mp.weixin.qq.com/s/sLhWKNp8zf5xsBCt1rs54Q) | 2026-09-20 |
+| 3 种 Agent Harness 路线到底差在哪？DeepSeek Harness、PenguinHarness 与 SoL-Pi 的分层、自进化与冷思考 | clippings \| sol-pi \| harness | [打开原文](https://mp.weixin.qq.com/s/7mGLpyTUH8T3hzgWnEl7Vw) | 2026-09-20 |
 | 谷歌放大招了！开源AI项目Artemis，让手机自动化成功率飙升到99% | clippings \| UI-test | [打开原文](https://mp.weixin.qq.com/s/kzXeg4Ce1TEPf5V6WP4lEQ) | 2026-09-18 |
 | 真的太好用了 —  AI Agent 时代的 tmux：轻松指挥 10 个 Coding Agent | clippings \| cli \| AI-tool \| herdr | [打开原文](https://mp.weixin.qq.com/s/Jlbw70yGlYysLad75ebxJg) | 2026-09-18 |
 | 盘点本周 TOP 14 的 GitHub 开源项目，看看能用到哪些。 | clippings \| github \| skill | [打开原文](https://mp.weixin.qq.com/s/Byg_4Sp9xPbqVFloABc_RQ) | 2026-09-18 |
