@@ -4,6 +4,19 @@
 
 | 标题 | 标签 | 原文链接 | 收藏时间 |
 | --- | --- | --- | --- |
+| 面向智能体评测的 Jev-as-a-Judge | #clippings \| #agent-test \| #eval \| #todo \| jev | [打开原文](https://mp.weixin.qq.com/s/dKEc-Tfdp2jP329RtKAGEA) | 2026-09-22 |
+| 这是一篇把\\"RSI\\"讲明白的科普级综述！ | clippings \| rsi \| llm \| harness | [打开原文](https://mp.weixin.qq.com/s/rlfTKyWhALsNONhAwGih1A) | 2026-09-22 |
+| 让 DeepSeek Harness 接入 AgentCore 可观测与评估体系 | clippings \| eval \| agent-test \| dsh | [打开原文](https://mp.weixin.qq.com/s/mPniCPIkK_1Y8rtPTTs5-g) | 2026-09-22 |
+| 模型新秀 Jev 是什么，有什么用？ | clippings \| jev | [打开原文](https://mp.weixin.qq.com/s/GkMjGhTBfkWt7t66cGfJtg) | 2026-09-22 |
+| 推荐一个开源企业级 AI Agent 可观测平台 | clippings \| agent-test \| eval | [打开原文](https://mp.weixin.qq.com/s/E07Blku-lH81KL1TtTr6lA) | 2026-09-22 |
+| 基于阿里云 AgentLoop 的 Skill 评估与优化最佳实践 | clippings \| agent-loop \| loop \| harness | [打开原文](https://mp.weixin.qq.com/s/yqzWQVQaGxTm3AV3dh6LYg) | 2026-09-22 |
+| 基于多智能体协同的自动化软件测试框架设计与实现 | clippings \| agent-test \| eval \| todo | [打开原文](https://mp.weixin.qq.com/s/NuJJ3-gTjMAAJczy0Xr6Rg) | 2026-09-22 |
+| skill-up：让 Agent Skill 的评测与进化形成闭环 | clippings \| skill \| skill-up \| eval \| agent-test | [打开原文](https://mp.weixin.qq.com/s/tDyHEiwR-9kQ-P8aScv7hg) | 2026-09-22 |
+| Qwen-UI-Agent：让模型真正“会用”每一块屏幕 | clippings \| UI-test \| todo | [打开原文](https://mp.weixin.qq.com/s/xjKcjN2W82eNcb0lSrP6yQ) | 2026-09-22 |
+| Jev 刚火两天，开源复现就来了：一个9B，一个0.5B | clippings \| jev | [打开原文](https://mp.weixin.qq.com/s/BkGEfq2sMZ10Cp6UROWDSw) | 2026-09-22 |
+| DeepSeek+Pi王炸组合Pi创始人亲口说打法 | clippings \| dsh \| pi | [打开原文](https://mp.weixin.qq.com/s/3p1bBv-TWGyCZywLPFXCrg) | 2026-09-22 |
+| Agent Evals：用 Task、Trial 与 Grader 证明版本真的变好 | clippings \| agent-test \| eval \| todo | [打开原文](https://mp.weixin.qq.com/s/DHol7LMhYN7EXbZT0_1nqg) | 2026-09-22 |
+| AI 测试工具选型：一份能直接抄的四维加权评估表 | clippings \| AI-test \| agent-test \| todo \| eval | [打开原文](https://mp.weixin.qq.com/s/KyLm0AgCxpHCJo6XzCd9wg) | 2026-09-22 |
 | 阿里开源 skill-up：你写的 Skill，可能一直在裸奔！！ | clippings \| skill-up \| skill \| github | [打开原文](https://mp.weixin.qq.com/s/GM_ktTezU1TYiET21t1Pyg) | 2026-09-20 |
 | 质量流水线：评测、追踪、监控怎么串起来 | clippings \| agent \| eval | [打开原文](https://mp.weixin.qq.com/s/OfTwvJwrhI1Rk1EzuJb-iQ) | 2026-09-20 |
 | 让Agent可评、可控、可迭代：业务效果导向的评测体系与场景实践 | clippings \| agent-test \| eval \| todo \| dataset | [打开原文](https://mp.weixin.qq.com/s/gOCMe2lrO8PFGfZoKhUmfA) | 2026-09-20 |
