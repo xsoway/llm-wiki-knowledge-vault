@@ -4,19 +4,64 @@
 
 | 标题 | 标签 | 原文链接 | 收藏时间 |
 | --- | --- | --- | --- |
+| 这是一篇把\\"Jev模型\\"讲明白的科普级解读！ | clippings \| jev | [打开原文](https://mp.weixin.qq.com/s/ynHlQijihuEZ3cqkQtXvrA) | 2026-09-23 |
+| 修改失败恢复链：错误、重试与人工接管 | clippings \| AI-test \| agent-test \| eval | [打开原文](https://mp.weixin.qq.com/s/TIJCKIJmrTdvnGG4n6P6bw) | 2026-09-23 |
+| freestylefly/WeChatBridge: 微信聊天记录一键转发到 AI Agent 与 Obsidian 的原生 macOS 工具 | clippings \| github \| wechat | [打开原文](https://github.com/freestylefly/WeChatBridge) | 2026-09-23 |
+| Jev 不是万能的：这 5 类任务依然应该交给 LLM | clippings \| jev | [打开原文](https://mp.weixin.qq.com/s/fo9qaIy-_7S3WykvblN52Q) | 2026-09-23 |
 | 面向智能体评测的 Jev-as-a-Judge | #clippings \| #agent-test \| #eval \| #todo \| jev | [打开原文](https://mp.weixin.qq.com/s/dKEc-Tfdp2jP329RtKAGEA) | 2026-09-22 |
+| 阿里刚开源的 zg，填上了 grep 和 CodeGraph 之间那层 | clippings \| rag \| llm-wiki \| graph | [打开原文](https://mp.weixin.qq.com/s/H_PvuB4DzwSOX87dCFOEtQ) | 2026-09-22 |
+| 重试逻辑在正常网络下永远测不出来：用 Toxiproxy 注入延迟、断连和限速 | clippings \| github \| AI-tool \| AI-test | [打开原文](https://mp.weixin.qq.com/s/mLDTvU-GD7q0tKFhIzmHIw) | 2026-09-22 |
 | 这是一篇把\\"RSI\\"讲明白的科普级综述！ | clippings \| rsi \| llm \| harness | [打开原文](https://mp.weixin.qq.com/s/rlfTKyWhALsNONhAwGih1A) | 2026-09-22 |
+| 还在分开写 API/Web/App 自动化？AITS 实现测试全流程 AI 化，四类测试一键全自动，试用后我沉默（附源码 + 操作手册） | clippings \| agent-test \| eval \| AI-test | [打开原文](https://mp.weixin.qq.com/s/NlwSglaVUPWTz4iQDpSBYw?scene=1) | 2026-09-22 |
+| 输出token永久免费！爆火决策模型 Jev，两大开源替代方案来了 | clippings \| jev \| laya | [打开原文](https://mp.weixin.qq.com/s/9UmuEiNCbbfxXRnTYJ5HXw) | 2026-09-22 |
 | 让 DeepSeek Harness 接入 AgentCore 可观测与评估体系 | clippings \| eval \| agent-test \| dsh | [打开原文](https://mp.weixin.qq.com/s/mPniCPIkK_1Y8rtPTTs5-g) | 2026-09-22 |
+| 给Codex装上Jev Skill，直接起飞。 | clippings \| codex \| jev | [打开原文](https://mp.weixin.qq.com/s/obgWb4O6XGFhwlACrndGVQ) | 2026-09-22 |
+| 看懂界面、精准点击、跨端通用：sim-use 给 AI 补上移动端最后一环 | clippings \| UI-test | [打开原文](https://mp.weixin.qq.com/s/z92SeUYOfnDNUsO8ORIbXg) | 2026-09-22 |
+| 用 Jev 把测试员的直觉变成可追溯的数据 | clippings \| jev \| laya \| agent-test \| eval | [打开原文](https://mp.weixin.qq.com/s/lfoZAEq5CJWhkxr1V08Ecw) | 2026-09-22 |
 | 模型新秀 Jev 是什么，有什么用？ | clippings \| jev | [打开原文](https://mp.weixin.qq.com/s/GkMjGhTBfkWt7t66cGfJtg) | 2026-09-22 |
+| 根因分析 Skill：从问题假设走向可验证的根因结论 | clippings \| skill \| bug \| AI-test | [打开原文](https://mp.weixin.qq.com/s/N83Ll2Ik9AB7EAvHGGwZZQ) | 2026-09-22 |
+| 提效约70%！去哪儿网AI Coding驱动大型系统重构实践 | clippings \| harness \| AI-coding | [打开原文](https://mp.weixin.qq.com/s/839DUnBRBt43MKCDCKNIAg) | 2026-09-22 |
 | 推荐一个开源企业级 AI Agent 可观测平台 | clippings \| agent-test \| eval | [打开原文](https://mp.weixin.qq.com/s/E07Blku-lH81KL1TtTr6lA) | 2026-09-22 |
+| 我用AI把回归测试从3天压到3小时，提示词全公开 | clippings \| AI-test \| skill \| prompt | [打开原文](https://mp.weixin.qq.com/s/uKmRujtPZsPgwh6Mkw84LA) | 2026-09-22 |
+| 我找到了 Jev 最适合打工人的用法，把老板炼成海龟汤 | clippings \| jev | [打开原文](https://mp.weixin.qq.com/s/txdkpjcWi_pjgkN2tVaCQQ) | 2026-09-22 |
+| 开源工具｜把自己伪装成蓝牙鼠标，跨平台控制Android/iOS/鸿蒙--BlueHIDFlow开源方案 | clippings \| UI-test | [打开原文](https://mp.weixin.qq.com/s/2m7_rSvAHTE4KRj0ukzgTA) | 2026-09-22 |
+| 工具少而准：Pi 教我的agent使用观，另附我的Pi extensions推荐 | clippings \| pi \| omp | [打开原文](https://mp.weixin.qq.com/s/ge5Plkv4K3d0miOagGmK2Q) | 2026-09-22 |
+| 将 Harness 引入评测领域！HarnessEval 开启评测新时代，让 Agentic Benchmark 持续进化 | clippings \| harness \| eval | [打开原文](https://mp.weixin.qq.com/s/PpZFDg6qgvAeGY8_glY-iw) | 2026-09-22 |
+| 实验对比｜爆火的Jev能替代Rerank模型吗？ | clippings \| jev | [打开原文](https://mp.weixin.qq.com/s/w0_ylE1XJjcuIsJgpRMUvQ) | 2026-09-22 |
+| 实战Jev，别人教你订咖啡，我教你把它接进公众号工作流。 | clippings \| jev | [打开原文](https://mp.weixin.qq.com/s/q1DAkwZ8atwPsROaPeQcxA) | 2026-09-22 |
+| 字节QA并进RD：不是测试被淘汰，而是分工开始融合 | clippings \| QA \| AI-test | [打开原文](https://mp.weixin.qq.com/s/TorjNe9vcCyeq0faZUEzZg) | 2026-09-22 |
+| 基于顶级 Agent（Claude Code）的 Harness 工程搭建式业务 Agent 评测方案 | clippings \| harness \| eval | [打开原文](https://mp.weixin.qq.com/s/n9zkbKTi3Q1j-L2vgmO1Vw) | 2026-09-22 |
 | 基于阿里云 AgentLoop 的 Skill 评估与优化最佳实践 | clippings \| agent-loop \| loop \| harness | [打开原文](https://mp.weixin.qq.com/s/yqzWQVQaGxTm3AV3dh6LYg) | 2026-09-22 |
 | 基于多智能体协同的自动化软件测试框架设计与实现 | clippings \| agent-test \| eval \| todo | [打开原文](https://mp.weixin.qq.com/s/NuJJ3-gTjMAAJczy0Xr6Rg) | 2026-09-22 |
+| 基于Jev的浏览器Agent插件开源，狂揽12.1k star！ | clippings \| jev | [打开原文](https://mp.weixin.qq.com/s/t-hqq3hGlkeWlFxjBMsr2w) | 2026-09-22 |
+| 别吹 Jev 了 | clippings \| jev | [打开原文](https://mp.weixin.qq.com/s/OzGSDwrlC7jiT6kp1h-Svw) | 2026-09-22 |
+| 刚刚，全网刷屏的 Jev 模型正式开放！一手实战测评 + 保姆级教程 | clippings \| jev | [打开原文](https://mp.weixin.qq.com/s/tKzLooBWfsNQ3xcFVQOjCw) | 2026-09-22 |
+| 全网刷屏的 Jev 新模型到底是个啥？一次性讲透架构、原理、实测、争议 | clippings \| jev | [打开原文](https://mp.weixin.qq.com/s/1W1Tbji9A8hG8M2lKn4jng) | 2026-09-22 |
+| 一万字Jev 工程实践长文：把 Agent 的“判断题”从大模型里拆出来 | clippings \| jev | [打开原文](https://mp.weixin.qq.com/s/D1La4jMoVZ5Ip_RrVY1kPw) | 2026-09-22 |
+| 【Agent评测】｜ 只看 trace 已经不够了 | clippings \| agent-test \| eval | [打开原文](https://mp.weixin.qq.com/s/L8i1QYfS8PKvzTiflfN1ww) | 2026-09-22 |
+| 《Agent 评测实战》20 \| 评测框架（Harness）：可复现地把评测跑起来 | clippings \| harness \| eval | [打开原文](https://mp.weixin.qq.com/s/j23GogPsEDapxSNh4HwNkQ) | 2026-09-22 |
 | skill-up：让 Agent Skill 的评测与进化形成闭环 | clippings \| skill \| skill-up \| eval \| agent-test | [打开原文](https://mp.weixin.qq.com/s/tDyHEiwR-9kQ-P8aScv7hg) | 2026-09-22 |
+| robbietilton/Compositor: The Photoshop alternative for Mac | clippings \| github \| ps | [打开原文](https://github.com/robbietilton/Compositor) | 2026-09-22 |
+| laya-mlx 本地mac部署，比Jev 快50倍! | clippings \| jev \| laya | [打开原文](https://mp.weixin.qq.com/s/-DGXl_ixOMC5gUXeLzfN-w) | 2026-09-22 |
+| anthropics/knowledge-work-plugins: Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork | clippings \| skill | [打开原文](https://github.com/anthropics/knowledge-work-plugins) | 2026-09-22 |
 | Qwen-UI-Agent：让模型真正“会用”每一块屏幕 | clippings \| UI-test \| todo | [打开原文](https://mp.weixin.qq.com/s/xjKcjN2W82eNcb0lSrP6yQ) | 2026-09-22 |
+| Pi Agent 系列（8）-- pi 与 oh-my-pi 关系，以及omp功能介绍 | clippings \| pi \| omp | [打开原文](https://mp.weixin.qq.com/s/tXJjtnzBDhAcnrqPVg6ASA) | 2026-09-22 |
+| Laya 开源：比Jev快4倍！421M 参数，33 毫秒完成 System 1 决策 | clippings \| jev \| laya | [打开原文](https://mp.weixin.qq.com/s/9SJf3nhK25rZcZwQNTg7mw) | 2026-09-22 |
+| Jev：一个不生成文字的模型，在 Agent 里扮演什么角色？ | clippings \| jev | [打开原文](https://mp.weixin.qq.com/s/GjjFcd3KwftZKPpGQMom4Q) | 2026-09-22 |
+| Jev火爆全网后，Open Jev们扎堆开源了！精选8个项目 | clippings \| jev \| laya | [打开原文](https://mp.weixin.qq.com/s/7acEXjoq7oGymTRx_CLHoQ) | 2026-09-22 |
+| Jev 竟被开源模型 Laya 反超？两年苦熬，一夜被按在地上，真是令人哭笑不得 | clippings \| jev \| laya | [打开原文](https://mp.weixin.qq.com/s/XsC3vJgmjr19JTODCZJ3Yg) | 2026-09-22 |
+| Jev 火了，测试工程师真正该关注什么？ | clippings \| jev | [打开原文](https://mp.weixin.qq.com/s/ex4da5Rjmd33AprIYlzvKw) | 2026-09-22 |
+| Jev 判得准不准，一半取决于你怎么出题 | clippings \| jev | [打开原文](https://mp.weixin.qq.com/s/CDTWWgwfDZ8IPYokiLH6iA) | 2026-09-22 |
 | Jev 刚火两天，开源复现就来了：一个9B，一个0.5B | clippings \| jev | [打开原文](https://mp.weixin.qq.com/s/BkGEfq2sMZ10Cp6UROWDSw) | 2026-09-22 |
+| HarnessEval：用 Harness 开启新的评测时代 | clippings \| harness \| eval | [打开原文](https://mp.weixin.qq.com/s/yKWR8OcPj3Ab9tq1sKHg9g) | 2026-09-22 |
+| HarnessEval：新的评测时代，用 Harness 开启 | clippings \| harness \| eval | [打开原文](https://mp.weixin.qq.com/s/uashEZyYJiVFUuwyNqXiSg) | 2026-09-22 |
+| HarnessEval：从 LLM 评测到世界模型的全链路可观测评测范式 | clippings \| harness \| eval | [打开原文](https://mp.weixin.qq.com/s/ftMd_NVAzhzeEKTAEjQzQA) | 2026-09-22 |
 | DeepSeek+Pi王炸组合Pi创始人亲口说打法 | clippings \| dsh \| pi | [打开原文](https://mp.weixin.qq.com/s/3p1bBv-TWGyCZywLPFXCrg) | 2026-09-22 |
+| Agent版Hugging Face来了，openJiuwen发布首个开源智能体资产平台 | clippings \| agent-test \| agent | [打开原文](https://mp.weixin.qq.com/s/l4AbRsgp-2sFrecFZVi1Kg) | 2026-09-22 |
+| Agent Harness 三种范式：DSH、OpenCode、Pi | clippings \| dsh \| opencode \| pi \| harness | [打开原文](https://mp.weixin.qq.com/s/tshKjQrbxo1WtjBSTeagDA) | 2026-09-22 |
 | Agent Evals：用 Task、Trial 与 Grader 证明版本真的变好 | clippings \| agent-test \| eval \| todo | [打开原文](https://mp.weixin.qq.com/s/DHol7LMhYN7EXbZT0_1nqg) | 2026-09-22 |
 | AI 测试工具选型：一份能直接抄的四维加权评估表 | clippings \| AI-test \| agent-test \| todo \| eval | [打开原文](https://mp.weixin.qq.com/s/KyLm0AgCxpHCJo6XzCd9wg) | 2026-09-22 |
+| AI Native 下的 Eval：从一次性评测到持续质量闭环 | clippings \| eval \| agent-test \| todo | [打开原文](https://mp.weixin.qq.com/s/Gd2TZMutcYaEWwcRBPI2zg) | 2026-09-22 |
 | 阿里开源 skill-up：你写的 Skill，可能一直在裸奔！！ | clippings \| skill-up \| skill \| github | [打开原文](https://mp.weixin.qq.com/s/GM_ktTezU1TYiET21t1Pyg) | 2026-09-20 |
 | 质量流水线：评测、追踪、监控怎么串起来 | clippings \| agent \| eval | [打开原文](https://mp.weixin.qq.com/s/OfTwvJwrhI1Rk1EzuJb-iQ) | 2026-09-20 |
 | 让Agent可评、可控、可迭代：业务效果导向的评测体系与场景实践 | clippings \| agent-test \| eval \| todo \| dataset | [打开原文](https://mp.weixin.qq.com/s/gOCMe2lrO8PFGfZoKhUmfA) | 2026-09-20 |
