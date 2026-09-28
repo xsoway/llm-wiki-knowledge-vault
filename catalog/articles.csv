@@ -1,4 +1,7 @@
 title,tags,source,created
+humanlayer/12-factor-agents: What are the principles we can use to build LLM-powered software that is actually good enough to put in the hands of production customers?,clippings | agent | eval,https://github.com/humanlayer/12-factor-agents,2026-09-28
+AgentGuide/docs/04-interview/18-agent-interview-playbooks/agent-evaluation-playbook.md at main,clippings | agent | eval,https://github.com/adongwanai/AgentGuide/tree/main,2026-09-28
+AgentGuide/docs/02-tech-stack/26-agent-evaluation-harness-guide.md at main,clippings | agent | eval | github,https://github.com/adongwanai/AgentGuide/blob/main/docs/02-tech-stack/26-agent-evaluation-harness-guide.md,2026-09-28
 "这是一篇把\""Jev模型\""讲明白的科普级解读！",clippings | jev,https://mp.weixin.qq.com/s/ynHlQijihuEZ3cqkQtXvrA,2026-09-23
 修改失败恢复链：错误、重试与人工接管,clippings | AI-test | agent-test | eval,https://mp.weixin.qq.com/s/TIJCKIJmrTdvnGG4n6P6bw,2026-09-23
 freestylefly/WeChatBridge: 微信聊天记录一键转发到 AI Agent 与 Obsidian 的原生 macOS 工具,clippings | github | wechat,https://github.com/freestylefly/WeChatBridge,2026-09-23
