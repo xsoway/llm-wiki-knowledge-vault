@@ -4,9 +4,23 @@
 
 | 标题 | 标签 | 原文链接 | 收藏时间 |
 | --- | --- | --- | --- |
+| 需求评审会上，测试工作量到底该怎么估？ | clippings \| AI-test \| skill \| 工时评估 | [打开原文](https://mp.weixin.qq.com/s/WxJMhVzYqjNtdulu5myZyw) | 2026-09-28 |
+| 错误码排查从 3～8 小时到分钟级，Agent怎么做到的？ | clippings \| code-review | [打开原文](https://mp.weixin.qq.com/s/0QSAGGgffJoaG3iO6wItng) | 2026-09-28 |
+| 自己做一个 Mini Reviewer：让 AI 审到本次准备提交的代码 | clippings \| code-review | [打开原文](https://mp.weixin.qq.com/s/Z2DfBbmES7aa_azx_f5RYA) | 2026-09-28 |
+| 改善开发者工作流的 10 款现代 CLI 工具 | clippings \| github \| AI-tool | [打开原文](https://mp.weixin.qq.com/s/D-ESum0dI-veiv_Fj5lisg) | 2026-09-28 |
+| 开源 5 天斩获 6.4K Star！Jev 开源平替，1G 内存、7ms 出结果！ | clippings \| laya \| jev | [打开原文](https://mp.weixin.qq.com/s/F-c2_xNI83PS-D-uO-nWlQ) | 2026-09-28 |
+| 别再让AI猜Bug原因了：八步工作流+三个分离原则，10分钟出一份带证据链的排查报告！ | clippings \| skill \| bug | [打开原文](https://mp.weixin.qq.com/s/s6ls2DQFQs227u1fLZ0PZw) | 2026-09-28 |
+| 一文搞懂阿里巴巴 AI Native 研发范式：实践案例 + 实践中的挑战 | clippings \| AI-native | [打开原文](https://mp.weixin.qq.com/s/ItWkAUckau1rrDo13GxnDg) | 2026-09-28 |
 | humanlayer/12-factor-agents: What are the principles we can use to build LLM-powered software that is actually good enough to put in the hands of production customers? | clippings \| agent \| eval | [打开原文](https://github.com/humanlayer/12-factor-agents) | 2026-09-28 |
+| bojieli/ai-agent-book: 《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码 | clippings \| agent \| eval \| github | [打开原文](https://github.com/bojieli/ai-agent-book) | 2026-09-28 |
+| OpenRL-Text2SQL：基于 GRPO、LoRA 与 vLLM 的分布式 LLM 强化学习后训练系统 | clippings \| text2sql \| data | [打开原文](https://mp.weixin.qq.com/s/FQa7s4cFOiBdc5N3Eu0J4Q) | 2026-09-28 |
+| DataAgent 准不准，看它下面那三层 | clippings \| data \| agent \| text2sql | [打开原文](https://mp.weixin.qq.com/s/uNYWjjokcJIiXLoknZy9_Q) | 2026-09-28 |
+| Anthropic这套Agent评测体系，太牛了 | clippings \| agent-test \| eval \| todo | [打开原文](https://mp.weixin.qq.com/s/J8vNXosm1a2meqeLCGIafw) | 2026-09-28 |
 | AgentGuide/docs/04-interview/18-agent-interview-playbooks/agent-evaluation-playbook.md at main | clippings \| agent \| eval | [打开原文](https://github.com/adongwanai/AgentGuide/tree/main) | 2026-09-28 |
 | AgentGuide/docs/02-tech-stack/26-agent-evaluation-harness-guide.md at main | clippings \| agent \| eval \| github | [打开原文](https://github.com/adongwanai/AgentGuide/blob/main/docs/02-tech-stack/26-agent-evaluation-harness-guide.md) | 2026-09-28 |
+| AI提升：这款爆火的开源项目 OpenWiki，正被越来越多人使用 | clippings \| llm-wiki \| openwiki | [打开原文](https://mp.weixin.qq.com/s/saxMY-9XxfkdSbjLyEr7tw) | 2026-09-28 |
+| AI Agent 智能评测平台：给个地址，它就能帮你出题、考试、写评语 | clippings \| agent \| eval | [打开原文](https://mp.weixin.qq.com/s/98DK1tk5zAGMs8-GlbI2VQ?poc_token=HI_5uWqjiI9ycg1ocNxdpqABbgibF0PD-fPYpCtT) | 2026-09-28 |
+| AI Agent & Skill 测评方案及落地实践 | clippings \| agent-AI \| agent \| eval | [打开原文](https://mp.weixin.qq.com/s/PUbGqheJhFMmb6hGj1ZtOw?scene=1) | 2026-09-28 |
 | 这是一篇把\\"Jev模型\\"讲明白的科普级解读！ | clippings \| jev | [打开原文](https://mp.weixin.qq.com/s/ynHlQijihuEZ3cqkQtXvrA) | 2026-09-23 |
 | 修改失败恢复链：错误、重试与人工接管 | clippings \| AI-test \| agent-test \| eval | [打开原文](https://mp.weixin.qq.com/s/TIJCKIJmrTdvnGG4n6P6bw) | 2026-09-23 |
 | freestylefly/WeChatBridge: 微信聊天记录一键转发到 AI Agent 与 Obsidian 的原生 macOS 工具 | clippings \| github \| wechat | [打开原文](https://github.com/freestylefly/WeChatBridge) | 2026-09-23 |
