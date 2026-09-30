@@ -4,6 +4,7 @@
 
 | 标题 | 标签 | 原文链接 | 收藏时间 |
 | --- | --- | --- | --- |
+| 一篇讲透Agent自进化飞轮怎么搭：评测→记忆→落地→控制 | clippings \| agent \| eval \| todo | [打开原文](https://mp.weixin.qq.com/s/dM4EPSjBaJ6DzsdsRI_0Vg) | 2026-09-29 |
 | 需求评审会上，测试工作量到底该怎么估？ | clippings \| AI-test \| skill \| 工时评估 | [打开原文](https://mp.weixin.qq.com/s/WxJMhVzYqjNtdulu5myZyw) | 2026-09-28 |
 | 错误码排查从 3～8 小时到分钟级，Agent怎么做到的？ | clippings \| code-review | [打开原文](https://mp.weixin.qq.com/s/0QSAGGgffJoaG3iO6wItng) | 2026-09-28 |
 | 自己做一个 Mini Reviewer：让 AI 审到本次准备提交的代码 | clippings \| code-review | [打开原文](https://mp.weixin.qq.com/s/Z2DfBbmES7aa_azx_f5RYA) | 2026-09-28 |
