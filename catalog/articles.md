@@ -4,6 +4,35 @@
 
 | 标题 | 标签 | 原文链接 | 收藏时间 |
 | --- | --- | --- | --- |
+| 用Pi学新知识：摸底、画图、出题、写笔记，这个skill全包了 | clippings \| pi | [打开原文](https://mp.weixin.qq.com/s/kZrmVTPsd3aM3SrbnjAZcw) | 2026-10-01 |
+| 混合检索：向量 + BM25 + RRF + Rerank | clippings \| rag \| llm-wiki | [打开原文](https://mp.weixin.qq.com/s/g6lVUS__LeZjSdKOINyR_A) | 2026-10-01 |
+| 比 Appium 更轻、更稳、更跨端、零侵入：这款开源 AI UI 自动化测试工具有点东西 | clippings \| UI-test | [打开原文](https://mp.weixin.qq.com/s?__biz=MjM5NTU0MDg0MA==&mid=2651347978&idx=1&sn=11dfb77c8cea7051229e9fe0f4518048&chksm=bd0a060d8a7d8f1bb21c0605d7a9798cb5d8d563afb8def5ffab8e22edf48baafa7835c96f86&cur_album_id=3583326481113300994&scene=189#wechat_redirect) | 2026-10-01 |
+| 智能体到底应该怎么测？从哪里下手？怎么算测试通过？ | clippings \| agent \| eval | [打开原文](https://mp.weixin.qq.com/s/OAqJeC8-D7L1jh5uKg1oHw) | 2026-10-01 |
+| 开源AI工具 仓颉skill | clippings \| skill \| 蒸馏 | [打开原文](https://mp.weixin.qq.com/s/AMs-PXrVTVAVIhKyg2d6yw) | 2026-10-01 |
+| 如何测试一个你不理解的系统？从“不懂”开始的测试方法 | clippings \| AI-test \| skill \| qa \| todo | [打开原文](https://mp.weixin.qq.com/s/4j9RtQ9_eiP5qcbaxTCVlA) | 2026-10-01 |
+| 体系实战 \| 自动化测试体系建设规划 | clippings \| AI-test \| UI-test \| agent \| todo \| eval | [打开原文](https://mp.weixin.qq.com/s/juRH3yWuZaJwNYFiftOgUQ) | 2026-10-01 |
+| 从 Log、Trace、Metrics 到 Agent：聊聊车载系统的可观测性与诊断 | clippings \| agent \| eval | [打开原文](https://mp.weixin.qq.com/s/fLQjO0KfKM8vVJ6yJUC61A) | 2026-10-01 |
+| 万字FAQ：比较系统地介绍下 AI Evals | clippings \| agent \| eval | [打开原文](https://mp.weixin.qq.com/s/dnBoMOK3MM-mWxkFUo4Jqg) | 2026-10-01 |
+| 一套 Agent 评测集怎么搭：三件用例、四件制度 | clippings \| agent \| eval | [打开原文](https://mp.weixin.qq.com/s/s4vQ4NMZih3ef6aWpmIw6Q) | 2026-10-01 |
+| 【智能体评测指南大全】构建可观察、可评估、可进化的Agent质量体系 | clippings \| agent \| eval | [打开原文](https://mp.weixin.qq.com/s/nr5NXYMb_sXAEjMmlwXnsQ) | 2026-10-01 |
+| 《Agent 可观测性实战》11 \| 手把手：给多步 Agent 打通全链路追踪与多轮会话 | clippings \| agent \| eval | [打开原文](https://mp.weixin.qq.com/s/NSy9lSrbX7Evsqp8QeXy-g) | 2026-10-01 |
+| yetone/magpie: Every agent's model. One place. Codex on DeepSeek, Claude Code on Kimi, from the menu bar. | clippings \| github \| AI-tool | [打开原文](https://github.com/yetone/magpie) | 2026-10-01 |
+| fuyuxiang/echo-agent: Echo Agent 是一个可自托管、长期运行、持续学习的 AI Agent，面向个人与团队的私有自动化场景。它可以部署在自有服务器上，统一连接模型、工具、记忆、权限与消息入口。内置四层认知记忆、遗忘曲线与矛盾检测机制，能够在跨会话任务中持续沉淀上下文，并保持长期记忆的质量。针对命令执行、文件操作等高风险行为，它提供基于 LLM 的审批与解释机制，为关键操作建立可审计、可追溯的安全边界。原生支持 MCP、A2A、多模型路由、任务调度、工具调用和多通道接入，覆盖 CLI、Gateway API、微信、Telegram 等入口。它让 Agent 带着长期记忆和可进化技能，持续、安全地为你工作。 | clippings \| Agent \| eval | [打开原文](https://github.com/fuyuxiang/echo-agent) | 2026-10-01 |
+| UI自动化新范式 - AI原生驱动 | clippings \| UI-test \| jev | [打开原文](https://mp.weixin.qq.com/s/gh0IScZ2HHhPjG2lyCZq5A) | 2026-10-01 |
+| QA Workbench — A local software testing workbench plugin for DeepSeek Harness. Zero-dependency test project & iteration management with AI-assisted requirements, test cases, defects, milestones, reports, kanban and calendar. | clippings \| dsh \| plugin | [打开原文](https://github.com/naodeng/dsh-qa) | 2026-10-01 |
+| Pi 进阶指南：五款插件实现 Agent 可观测性，当 Token 账单变厚时，你需要这五双眼睛 | clippings \| pi | [打开原文](https://mp.weixin.qq.com/s/F892zZ_nNOhsCmdch5F7jw) | 2026-10-01 |
+| Pi 实用技巧系列（二）：让 Pi 说人话——日常效率微工具四种 | clippings \| pi | [打开原文](https://mp.weixin.qq.com/s/u8jWijzgtxojrr4LdxYO1A) | 2026-10-01 |
+| OpenAI 重磅发布 dots，我在 GitHub 找到了一个开源版 | clippings \| dots | [打开原文](https://mp.weixin.qq.com/s/IoEYpis7KQRm5bwt0Bdm-w) | 2026-10-01 |
+| LLM Wiki：知识编译与持续演进 | clippings \| llm-wiki | [打开原文](https://mp.weixin.qq.com/s/zKnmSTKXjTmz2AoIjgH7uA) | 2026-10-01 |
+| Dots 到底怎么用？OpenAI 这次把 ChatGPT 变成了一个“常驻 AI 助理” | clippings \| dots | [打开原文](https://mp.weixin.qq.com/s/389xnJyWaPl4vPvTusOkag) | 2026-10-01 |
+| Docs | clippings \| agent \| eval | [打开原文](https://ccnz3jgnolv7.feishu.cn/wiki/LNsmwcY5YiDd0xk3qiZcYyOLnSd) | 2026-10-01 |
+| Agent评测：评测体系、工程实践与持续演进 | clippings \| agent \| eval | [打开原文](https://mp.weixin.qq.com/s/js44vSsYOHvC4x6djNeMag) | 2026-10-01 |
+| Agent评测总翻车？3种评分器帮你稳住 | clippings \| agent \| eval | [打开原文](https://mp.weixin.qq.com/s/GpjyKwCoC_R74Sw8dlV3Ig) | 2026-10-01 |
+| Agent可观测性与评测：指标清单与落地路径 | clippings \| agent \| eval | [打开原文](https://mp.weixin.qq.com/s/WTs6vY7HlGK_M3Pk6UtZ-g) | 2026-10-01 |
+| Agent 可观测与质量评测体系：从数据采集到数据飞轮的完整实践 | clippings \| agent \| eval | [打开原文](https://mp.weixin.qq.com/s/RvdRQe_5O2ZpW8YmZaOe4w) | 2026-10-01 |
+| AI自动化测试的下半场：推理、决策与执行 | clippings \| AI-test \| agent \| eval \| todo | [打开原文](https://mp.weixin.qq.com/s/Dz6lmelLYjQ6yLxisupSvA) | 2026-10-01 |
+| AI Agent 评测 | clippings \| agent \| eval | [打开原文](https://mp.weixin.qq.com/s/5Zl083AOZPOqccTlgkhAbg) | 2026-10-01 |
+| 80.6k Star！零配置 AI 监控神器，服务器抖一下都逃不掉 | clippings \| github \| AI-tool | [打开原文](https://mp.weixin.qq.com/s/8ZUCdaQVmlxypNgr3yk1-w) | 2026-10-01 |
 | 一篇讲透Agent自进化飞轮怎么搭：评测→记忆→落地→控制 | clippings \| agent \| eval \| todo | [打开原文](https://mp.weixin.qq.com/s/dM4EPSjBaJ6DzsdsRI_0Vg) | 2026-09-29 |
 | 需求评审会上，测试工作量到底该怎么估？ | clippings \| AI-test \| skill \| 工时评估 | [打开原文](https://mp.weixin.qq.com/s/WxJMhVzYqjNtdulu5myZyw) | 2026-09-28 |
 | 错误码排查从 3～8 小时到分钟级，Agent怎么做到的？ | clippings \| code-review | [打开原文](https://mp.weixin.qq.com/s/0QSAGGgffJoaG3iO6wItng) | 2026-09-28 |
