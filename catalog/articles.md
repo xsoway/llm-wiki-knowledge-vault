@@ -4,6 +4,19 @@
 
 | 标题 | 标签 | 原文链接 | 收藏时间 |
 | --- | --- | --- | --- |
+| 阿里开源Data Agent：语义层之外补上分析方法 | clippings \| data \| agent-data | [打开原文](https://mp.weixin.qq.com/s/us_pY0F-CPB0G5hHGkhZrg) | 2026-10-05 |
+| 大多数人用AI写作，都用反了 | clippings \| write \| prompt | [打开原文](https://mp.weixin.qq.com/s/RWgZh1_7pbdIK66eG1p6OA) | 2026-10-05 |
+| 基于风险的测试 Skill：用风险证据决定测试深度与优先级 | clippings \| AI-test \| skill | [打开原文](https://mp.weixin.qq.com/s/as5RoAoDo8pIxo7c7a5-ZQ) | 2026-10-05 |
+| 刚刚，Karpathy公开私藏提示词：大模型4级玩法 | clippings \| AI-认知 | [打开原文](https://mp.weixin.qq.com/s/ts-7eEdFE0jO7usn9NvE6A) | 2026-10-05 |
+| 不用向量索引，Postgres 也能做语义过滤：pg-jev 上手 | clippings \| jev | [打开原文](https://mp.weixin.qq.com/s/FG9c3NCcbVz-6fhWhTMiug) | 2026-10-05 |
+| Anthropic工程师拆解：怎么让Agent越用越聪明 | clippings \| agent | [打开原文](https://mp.weixin.qq.com/s/WeO0DxEEiP56fajUhlhAOg) | 2026-10-05 |
+| AI语音写作法：3步让你有无穷的内容可写 | clippings \| write \| prompt | [打开原文](https://mp.weixin.qq.com/s/WEyXscy1MIopgx3XvagVhg) | 2026-10-05 |
+| AI写作：说白了，提示词就2部分 | clippings \| write \| prompt | [打开原文](https://mp.weixin.qq.com/s/LGxf0UzdQdC1xmHG8dmyeg) | 2026-10-05 |
+| AI写作：3句让AI写出满意文章 | clippings \| write \| prompt | [打开原文](https://mp.weixin.qq.com/s/z6K4-B1k2eA3qWL4eiwbpQ) | 2026-10-05 |
+| AI写作：1份提示词，查出你的文章为什么没人看 | clippings \| write \| prompt | [打开原文](https://mp.weixin.qq.com/s/DLvYTaztMouPjT6ED2dDTw) | 2026-10-05 |
+| AI写作：1个提示词，让读者把你的文章读完 | clippings \| write \| prompt | [打开原文](https://mp.weixin.qq.com/s/Rtgq-09RtBo9v-xUuZA92w) | 2026-10-05 |
+| AI 写作，魔法并非是提示词 | clippings \| write \| prompt | [打开原文](https://mp.weixin.qq.com/s/ov7wUUQIX6PPmqoQSwF4_g) | 2026-10-05 |
+| 00 序篇｜Pi Harness 怎样让 Agent 跑起来 | clippings \| pi \| harness | [打开原文](https://mp.weixin.qq.com/s/1MbNvbaAJxF2cwlm2MfDpA) | 2026-10-05 |
 | 基于风险的测试 Skill：用风险证据决定测试深度与优先级 | clippings \| AI-test \| skill | [打开原文](https://mp.weixin.qq.com/s/as5RoAoDo8pIxo7c7a5-ZQ) | 2026-10-03 |
 | eternity4719/HowToLiveBetter: 高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。 | clippings \| github | [打开原文](https://github.com/eternity4719/HowToLiveBetter/blob/main/README.md) | 2026-10-03 |
 | Agent 自进化：从评测、记忆到 Skill 更新，工程闭环怎么搭 | clippings \| agent-test \| eval \| agent | [打开原文](https://mp.weixin.qq.com/s/xLtDVJNeekDQnVF5oD9rnA) | 2026-10-03 |
