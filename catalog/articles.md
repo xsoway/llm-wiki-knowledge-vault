@@ -9,6 +9,7 @@
 | 基于风险的测试 Skill：用风险证据决定测试深度与优先级 | clippings \| AI-test \| skill | [打开原文](https://mp.weixin.qq.com/s/as5RoAoDo8pIxo7c7a5-ZQ) | 2026-10-05 |
 | 刚刚，Karpathy公开私藏提示词：大模型4级玩法 | clippings \| AI-认知 | [打开原文](https://mp.weixin.qq.com/s/ts-7eEdFE0jO7usn9NvE6A) | 2026-10-05 |
 | 不用向量索引，Postgres 也能做语义过滤：pg-jev 上手 | clippings \| jev | [打开原文](https://mp.weixin.qq.com/s/FG9c3NCcbVz-6fhWhTMiug) | 2026-10-05 |
+| mu/docs/readme/README.zh-CN.md at main | clippings \| jev | [打开原文](https://github.com/qybaihe/mu/blob/main/docs/readme/README.zh-CN.md) | 2026-10-05 |
 | Anthropic工程师拆解：怎么让Agent越用越聪明 | clippings \| agent | [打开原文](https://mp.weixin.qq.com/s/WeO0DxEEiP56fajUhlhAOg) | 2026-10-05 |
 | AI语音写作法：3步让你有无穷的内容可写 | clippings \| write \| prompt | [打开原文](https://mp.weixin.qq.com/s/WEyXscy1MIopgx3XvagVhg) | 2026-10-05 |
 | AI写作：说白了，提示词就2部分 | clippings \| write \| prompt | [打开原文](https://mp.weixin.qq.com/s/LGxf0UzdQdC1xmHG8dmyeg) | 2026-10-05 |
