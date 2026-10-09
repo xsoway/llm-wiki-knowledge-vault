@@ -4,6 +4,73 @@
 
 | 标题 | 标签 | 原文链接 | 收藏时间 |
 | --- | --- | --- | --- |
+| 让 AI 说人话还不够：从 Karpathy 一条推文，到一条完整的\\"理解链\\ | clippings \| skill \| prompt | [打开原文](https://mp.weixin.qq.com/s/JIWy6sh8b-FSZAF5hee7TQ) | 2026-10-09 |
+| 用 Agent 做测试 ②：从 PRD 到用例——让 Agent 拆需求、补边界 | clippings \| prd \| case \| AI-case | [打开原文](https://mp.weixin.qq.com/s/WR2ZZr6z_ueOlwBXQSWPoQ) | 2026-10-09 |
+| 把Bug分析路径固化成Skill后，AI带我一步步锁定根因，80%问题不用再靠猜 | clippings \| skill \| bug \| AI-test | [打开原文](https://mp.weixin.qq.com/s/PZaBOp05dNCp8QbrK7AVXA) | 2026-10-09 |
+| 技术动态 \| 2026企业AI分水岭：知识图谱管“是什么”，上下文图谱管“怎么决策” | clippings \| llm-wiki \| graph | [打开原文](https://mp.weixin.qq.com/s/kZp4445FzExXmXChIr73Qw) | 2026-10-09 |
+| 如何（以及为什么）从零开始用 Python 构建 AI Agent | clippings \| agent \| opensdk | [打开原文](https://mp.weixin.qq.com/s/KlVZMN6VVC9eak6OwTApag) | 2026-10-09 |
+| 如何构建一个自定义 Agent Harness | clippings \| harness | [打开原文](https://mp.weixin.qq.com/s/2k784nh2KMkSNZGZhQGp0A) | 2026-10-09 |
+| 变异测试分析 Skill：用代码变异检验测试的缺陷发现能力 | clippings \| skill \| AI-test | [打开原文](https://mp.weixin.qq.com/s/AcPsgBmSfDi3ne7mcLME6w) | 2026-10-09 |
+| 卡兹克开源 AI 热点站 AIHOT，你的行业也能有一个 | clippings \| AI-认知 | [打开原文](https://mp.weixin.qq.com/s/6LvV8sQpt2r82j3Jh_OOEw) | 2026-10-09 |
+| 从偶尔成功到稳定可用：AI Agent 的评测闭环 | clippings \| agent-test \| todo \| eval \| agent | [打开原文](https://mp.weixin.qq.com/s/NwGCl0llD3Rc7KRonQFY_A) | 2026-10-09 |
+| 《Agent 可观测性实战》19 \| 评估驱动开发（EDD）：把线上 badcase 变成回归用例，并接进 CI 门禁 | clippings \| agent \| eval \| agent-test | [打开原文](https://mp.weixin.qq.com/s/xtqMr5ToyWVylPRg69eAHw) | 2026-10-09 |
+| Kitta：Code Review Agent，提升代码审查质量 | clippings \| code-review \| github \| skill | [打开原文](https://mp.weixin.qq.com/s/thZD8n53iiVEeSKKzLidUQ) | 2026-10-09 |
+| Jev：从 DOOM 到自动化测试的 AI Agent 决策模型 | clippings \| jev | [打开原文](https://mp.weixin.qq.com/s/5csT7hxV5bgNG4CzhRVOpg) | 2026-10-09 |
+| Jev 决策模型（03）—— 在业务流程解决自动执行还是人工复核 | clippings \| jev | [打开原文](https://mp.weixin.qq.com/s/w6Ia5-nveTiDJVVhmKVYJA) | 2026-10-09 |
+| JEV-as-a-Judge 让大模型评估实现“极致性价比”，成本仅占 GPT-6 的 0.36%，准确率却丝毫不虚！ | clippings \| agent \| jev \| agent-test \| eval | [打开原文](https://mp.weixin.qq.com/s/_VrhA8-Uu_9iUUZGWuaELw) | 2026-10-09 |
+| Agent 天天挂在嘴边的沙箱，到底是个啥？ | clippings \| agent \| sanbox | [打开原文](https://mp.weixin.qq.com/s/WvwuzpADIhNnYYSPHoNBNA) | 2026-10-09 |
+| Agent 会越用越聪明吗？这个开源项目开始量化「自我进化」！ | clippings \| agent \| skill \| github | [打开原文](https://mp.weixin.qq.com/s/2I_eem6KwJ3hKeM9nyHSBg) | 2026-10-09 |
+| AI 测试提效-UI 自动化选型：二十多种方案，能进生产的只有一条路线 | clippings \| AI-UI \| UI-test \| AI-test | [打开原文](https://mp.weixin.qq.com/s/v5nJknVufQYWhszg8lxs1A) | 2026-10-09 |
+| 零幻觉智能测试平台发布，实现思路太棒了，免费体验 | clippings \| AI-test \| AI-case \| case | [打开原文](https://mp.weixin.qq.com/s/y2qdxoxOPenLNsxD6Ij0Dg) | 2026-10-08 |
+| 阿里云谈Agent可观测性之后，测试团队还要补一张“失败归因图” | clippings \| agent \| agent-test \| eval \| todo | [打开原文](https://mp.weixin.qq.com/s/Z1T-60Hq8yK7MBZIG_R9qg) | 2026-10-08 |
+| 这个刚开源一周的 Skill 极大的提升了 AI 的 UI 设计能力！八步设计法绝了！ | clippings \| skill \| html \| github | [打开原文](https://mp.weixin.qq.com/s/JqY_1JW1FSMQU3XAQyTRPA) | 2026-10-08 |
+| 训练 Agent 还在靠人工标注？AgentEvolver 用三招让 AI 自己“进化“ | clippings \| agent \| agent-test \| eval | [打开原文](https://mp.weixin.qq.com/s/2eN4fOqQVOBIu4TGO9U-2w) | 2026-10-08 |
+| 行覆盖增益 75.95%、变异分数增益 69.89%：Agent 测试该换一套生成方法了 | clippings \| agent \| agent-test \| eval | [打开原文](https://mp.weixin.qq.com/s/qJtd8Nae0yFyoCaORRAhSQ) | 2026-10-08 |
+| 聊聊AI agents的评测体系-理论篇 | clippings \| agent \| agent-test \| eval | [打开原文](https://mp.weixin.qq.com/s/WZmrAOyAxv1YPZIxGo-y-Q) | 2026-10-08 |
+| 耗时1h！打造属于你自己的Jev，喂饭级教程来了！ | clippings \| jev | [打开原文](https://mp.weixin.qq.com/s/F7i83rn8oDzQ-sg13MKwWA) | 2026-10-08 |
+| 美团实践：Agent评测怎么落地？ | clippings \| agent \| agent-test \| eval | [打开原文](https://mp.weixin.qq.com/s/IgYUekg78E1RwjxE0xh33Q) | 2026-10-08 |
+| 美团 Agent 评测体系技术拆解：从答案评测到行为评测的工程范式 | clippings \| agent-test \| agent \| eval \| todo | [打开原文](https://mp.weixin.qq.com/s/uvV3X03HOveY-pIrpW8i0g) | 2026-10-08 |
+| 给项目建Agent知识库，一套完整方法来了！ | clippings \| llm-wiki \| todo \| rag | [打开原文](https://mp.weixin.qq.com/s/oQSmNMoS3rSl9hADa1cQrw) | 2026-10-08 |
+| 给Jev装上眼睛！多模态Jev部署教程发布！ | clippings \| jev | [打开原文](https://mp.weixin.qq.com/s/tabPKzFy73bTmTBs9OyUVw) | 2026-10-08 |
+| 用 Agent Skills 重构测试流程：从用例生成到缺陷定位 | clippings \| skill \| AI-test \| case \| AI-case \| bug | [打开原文](https://mp.weixin.qq.com/s/tO8cjicH_ETV2uZ_QdxR8Q) | 2026-10-08 |
+| 火爆全网的 Jev，不聊天、不写代码，测试能拿来干点啥？ | clippings \| jev \| AI-test \| agent \| eval | [打开原文](https://mp.weixin.qq.com/s/QybogNfbhb5Uv8aw_nh3Ww) | 2026-10-08 |
+| 测试点总被挑刺？我用测试点结构化分析引擎skill，让评审不再扯皮 | clippings \| skill \| prd \| qa \| AI-test \| AI-case \| case | [打开原文](https://mp.weixin.qq.com/s/6FP-bmC7TEhxQQTxhCV5dg) | 2026-10-08 |
+| 测试报告也能自动写？用 Agent Skills 搞定质量周报 | clippings \| AI-test \| report \| skill \| test-report | [打开原文](https://mp.weixin.qq.com/s/2X3PItAdRlQoO2wsPyuGiQ) | 2026-10-08 |
+| 测灵智测平台-UI元素库功能介绍 | clippings \| AI-test \| UI-test \| UI | [打开原文](https://mp.weixin.qq.com/s/njIkzObgmNmHGTkGg0EPkg) | 2026-10-08 |
+| 没有标准答案，怎么测一个 AI 功能：评测集从零搭 | clippings \| agent \| agent-test \| eval | [打开原文](https://mp.weixin.qq.com/s/ywYBNHw_Qv0dAHBb9taRKA) | 2026-10-08 |
+| 普通测试团队如何补齐AI Trace：六个字段就能让失败可回放 | clippings \| agent-test \| eval \| trace \| todo | [打开原文](https://mp.weixin.qq.com/s/hcQpXf70GBC55GAcq08G-Q) | 2026-10-08 |
+| 我做了个 Skill：专治 AI 一本正经地帮你拍板 | clippings \| skill \| codex | [打开原文](https://mp.weixin.qq.com/s/JTlcAFFT4U4OK1NXNb-thA) | 2026-10-08 |
+| 字节 OpenViking × LLM-Wiki 架构深度拆解：给 Agent 加一层知识编译器 | clippings \| llm-wiki \| rag \| todo | [打开原文](https://mp.weixin.qq.com/s/AvkiJxR6Z9X1G7BuUBGgaA) | 2026-10-08 |
+| 如何使用 Jev 构建智能体运行框架（开发者指南） | clippings \| jev | [打开原文](https://mp.weixin.qq.com/s/wcY4QHzpKh9DkMssv3HqGQ) | 2026-10-08 |
+| 多模态评测系列（一）四类评测对象，仿文本测不出真本事 | clippings \| agent \| agent-test \| eval | [打开原文](https://mp.weixin.qq.com/s/g6ZA6wIH5W5dgKpN_yK7LA) | 2026-10-08 |
+| 别让写代码的 Agent 评审自己：AI 代码评审的三道闸门 | clippings \| code-review \| agent \| AI-test | [打开原文](https://mp.weixin.qq.com/s/m4TOOhrdNkgWKQn3deFOzw) | 2026-10-08 |
+| 分享神级 Skills：planning-with-files，用 3 个文件帮 Agent 记住计划、发现和进度 | clippings \| skill \| codex | [打开原文](https://mp.weixin.qq.com/s/oKRwgpdlN282hBwuedhWag) | 2026-10-08 |
+| 分享一套很好用的美团Agent评测体系 | clippings \| agent \| agent-test \| eval | [打开原文](https://mp.weixin.qq.com/s/e5t82aetMU-vEpupxa2eGg) | 2026-10-08 |
+| 你的 Agent 评测，还停在「任务成功率」？海外已经在看第 4 个维度了 | clippings \| agent \| agent-test \| eval | [打开原文](https://mp.weixin.qq.com/s/8i0M3xa10aLTZkitgVn9Bw) | 2026-10-08 |
+| 从 OpenTelemetry 到 Langfuse：企业级 Agent 可观测性实践 | clippings \| agent \| agent-test \| eval | [打开原文](https://mp.weixin.qq.com/s/0WgohQ8mcLNMGiLYlLdLNw) | 2026-10-08 |
+| 一句话出一条手绘视频，不露脸也不用学剪辑 | clippings \| skill \| github \| html | [打开原文](https://mp.weixin.qq.com/s/6rWBcRTPm4RIk6sUc4wJhg) | 2026-10-08 |
+| 《Agent 可观测性实战》16 \| 离线评估：构建你的第一套 Eval 数据集（兼谈公开基准） | clippings \| agent \| eval \| agent-test | [打开原文](https://mp.weixin.qq.com/s/dFenPFY3XcpGRKwe4zYOWA) | 2026-10-08 |
+| tester-army/e2e: Next generation e2e testing framework for web and mobile apps. | clippings \| agent \| AI-UI \| UI-test \| AI-test | [打开原文](https://github.com/tester-army/e2e) | 2026-10-08 |
+| WeWrite：开源的公众号全流程 Skill，把选题、写稿、排版、推送串成一条流水线 | clippings \| skill \| write \| github \| 公众号 | [打开原文](https://mp.weixin.qq.com/s/dRtzDv6wYVgN29_Hh-rAUw) | 2026-10-08 |
+| Unsloth 开源教程：本地训练 Qwen3.5 0.8B 决策模型，准确率从 20.7% 提升至 74.3% | clippings \| jev | [打开原文](https://aihot.news/items/y7db2ly158hip5dw1evmjw5kv) | 2026-10-08 |
+| Pi Agent Extension 开发心智模型：Events生命周期、Tool注册、Command注册、TUI | clippings \| pi | [打开原文](https://mp.weixin.qq.com/s/JxBfT5tBR96Ax14nafeK3A) | 2026-10-08 |
+| LLM-as-a-Judge：偏差、Rubric 和一致性 | clippings \| agent \| agent-test \| eval | [打开原文](https://mp.weixin.qq.com/s/ur-ZfvNSJSK1GAfU8Yw5ZA) | 2026-10-08 |
+| Jev 彻底全面开放！手把手教你把它焊进 Claude Code 与 Codex | clippings \| jev \| codex \| skill | [打开原文](https://mp.weixin.qq.com/s/qGdqGIjS5oVZvDccKzyM4g) | 2026-10-08 |
+| Agent评测怎么选？一文读懂RAGAS、DeepEval、Phoenix | clippings \| agent \| agent-test \| eval | [打开原文](https://mp.weixin.qq.com/s/-knTbguVq1dGMEbRByyHzw) | 2026-10-08 |
+| Agent到底该怎么测？这4个评测方法可以直接用 | clippings \| agent \| agent-test \| eval | [打开原文](https://mp.weixin.qq.com/s/yL3TImxUs-BssJtkykR7lw) | 2026-10-08 |
+| Agent 评测：从短程问答到长程任务，测试方法发生了什么变化？ | clippings \| agent \| agent-test \| eval | [打开原文](https://mp.weixin.qq.com/s/pCGUeCgxvMFc8XFEnqpq9g) | 2026-10-08 |
+| Agent 框架的几种驱动模式 | clippings \| agent \| agent-test | [打开原文](https://mp.weixin.qq.com/s/qFgPiIzBU-qDlT8G-m0Yrg) | 2026-10-08 |
+| Agent 改进怎么验证：数据集、基线与对照实验 | clippings \| agent \| agent-test \| eval | [打开原文](https://mp.weixin.qq.com/s/sz4WfLqNRKIOQePfPP2QfA) | 2026-10-08 |
+| Agent 上线标准怎么定：从评估指标到发布决策 | clippings \| agent \| agent-test \| eval | [打开原文](https://mp.weixin.qq.com/s/1AZpIEd6kt-K879BsM7y7Q) | 2026-10-08 |
+| Agent Sandbox 全景指南：原理、实现、工具生态与五档方案 | clippings \| agent \| agent-test \| eval \| sanbox | [打开原文](https://mp.weixin.qq.com/s/YUf15_iVbl2udedxaiEFFA) | 2026-10-08 |
+| AI时代，信息差越来越大了 | clippings \| AI-认知 | [打开原文](https://mp.weixin.qq.com/s/VA11Qk61cHi-bntHjCa9iw) | 2026-10-08 |
+| AI-Infra-Auto-Driven-SKILLS v0.1.5：给 Codex / Claude Code 的推理框架工作流 | clippings \| skill \| codex | [打开原文](https://mp.weixin.qq.com/s/tq9MteSSDmFCiEHG25KFcA) | 2026-10-08 |
+| AI for Testing 提效实战·测试设计（二）：让 AI 按等价类 + 边界值把用例补全 | clippings \| AI-test \| case \| AI-case | [打开原文](https://mp.weixin.qq.com/s/Sb55kLvocqwb9iyFzZyTOw) | 2026-10-08 |
+| AI for Testing 提效实战·测试设计（三）：让 AI 用场景法串起业务链路，多条件岔路口用判定表一次理清 | clippings \| AI-test \| AI-case \| todo \| case | [打开原文](https://mp.weixin.qq.com/s/gFe9C1n3uXvugVRiFXp58A) | 2026-10-08 |
+| AI for Testing 提效实战·测试设计（一）：喂段需求给AI，30秒铺开测试点，防漏测的第一步 | clippings \| AI-case \| case \| AI-test | [打开原文](https://mp.weixin.qq.com/s/rQMKxJe6MN7c3X2h1bHGIg) | 2026-10-08 |
+| 1.4K Star！这个开源 Agent Skill 把一屏文字墙撕成了可视化页面！一看就懂！ | clippings \| skill \| html | [打开原文](https://mp.weixin.qq.com/s/A-9ViZO69NJ30ZTsofjYeQ) | 2026-10-08 |
+| 02 组装 Pi：Tool、Context 与输出合约 | clippings \| pi | [打开原文](https://mp.weixin.qq.com/s/SBDQ12nxpt_J2eHoz7OeGg) | 2026-10-08 |
+| 01 看懂 Pi：选对开发层，跑通第一个 Agent | clippings \| pi \| agent | [打开原文](https://mp.weixin.qq.com/s/UkG4bR-vf5RLPlUF8u8QDA) | 2026-10-08 |
 | 阿里开源Data Agent：语义层之外补上分析方法 | clippings \| data \| agent-data | [打开原文](https://mp.weixin.qq.com/s/us_pY0F-CPB0G5hHGkhZrg) | 2026-10-05 |
 | 大多数人用AI写作，都用反了 | clippings \| write \| prompt | [打开原文](https://mp.weixin.qq.com/s/RWgZh1_7pbdIK66eG1p6OA) | 2026-10-05 |
 | 基于风险的测试 Skill：用风险证据决定测试深度与优先级 | clippings \| AI-test \| skill | [打开原文](https://mp.weixin.qq.com/s/as5RoAoDo8pIxo7c7a5-ZQ) | 2026-10-05 |
