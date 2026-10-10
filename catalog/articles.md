@@ -12,6 +12,8 @@
 | 如何构建一个自定义 Agent Harness | clippings \| harness | [打开原文](https://mp.weixin.qq.com/s/2k784nh2KMkSNZGZhQGp0A) | 2026-10-09 |
 | 变异测试分析 Skill：用代码变异检验测试的缺陷发现能力 | clippings \| skill \| AI-test | [打开原文](https://mp.weixin.qq.com/s/AcPsgBmSfDi3ne7mcLME6w) | 2026-10-09 |
 | 卡兹克开源 AI 热点站 AIHOT，你的行业也能有一个 | clippings \| AI-认知 | [打开原文](https://mp.weixin.qq.com/s/6LvV8sQpt2r82j3Jh_OOEw) | 2026-10-09 |
+| 别再急用才开 Codex：一套额度重置技巧，让你Codex额度翻倍 | clippings \| codex | [打开原文](https://mp.weixin.qq.com/s/s9OIA2LDtVwdeOUAk4Lqaw) | 2026-10-09 |
+| 分享一个Codex小技巧（明天额度大概率重置） | clippings \| codex | [打开原文](https://mp.weixin.qq.com/s/fQo5T-_hCOsC4UbobtaKHw) | 2026-10-09 |
 | 从偶尔成功到稳定可用：AI Agent 的评测闭环 | clippings \| agent-test \| todo \| eval \| agent | [打开原文](https://mp.weixin.qq.com/s/NwGCl0llD3Rc7KRonQFY_A) | 2026-10-09 |
 | 《Agent 可观测性实战》19 \| 评估驱动开发（EDD）：把线上 badcase 变成回归用例，并接进 CI 门禁 | clippings \| agent \| eval \| agent-test | [打开原文](https://mp.weixin.qq.com/s/xtqMr5ToyWVylPRg69eAHw) | 2026-10-09 |
 | Kitta：Code Review Agent，提升代码审查质量 | clippings \| code-review \| github \| skill | [打开原文](https://mp.weixin.qq.com/s/thZD8n53iiVEeSKKzLidUQ) | 2026-10-09 |
