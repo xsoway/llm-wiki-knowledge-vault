@@ -1,4 +1,30 @@
 title,tags,source,created
+面试官：如何设计 Agent Eval 平台，评估结果、规划、工具调用、轨迹、成本与安全？,clippings | agent | agent-test | eval,https://mp.weixin.qq.com/s/WKj6ZL37Qxgd7q3gOcP8Cw,2026-10-10
+这些照片为什么会让你多看一眼？,clippings | photo,https://mp.weixin.qq.com/s/BU8BOHjx_QswLCxpY50v9w,2026-10-10
+读完腾讯 83 页 FDE 报告：产品经理本来就该是 FDE,clippings | FDE,https://mp.weixin.qq.com/s/45_zu-Dx0GJZsqeVEfGFnw,2026-10-10
+腾讯 Agent 评测体系技术拆解：从 Harness 工程化到质量飞轮,clippings | agent | agent-test | eval | todo,https://mp.weixin.qq.com/s/QF1CaJ5HhLoCq-jlzsTS7g,2026-10-10
+测试报告越来越好看，返工却没少：DuckDB + AI 把提效变成一笔可核对的账,clippings | skill | AI-test | agent | eval | case,https://mp.weixin.qq.com/s/0TSsBUr8eqGhhl9E-dia8g,2026-10-10
+测试人实操指南｜需求残缺也敢交用例：Lemon Checkpoints 把「不确定」变资产,clippings | skill | prd | pm | qa | AI-test | case,https://mp.weixin.qq.com/s/FtW1AfxQzu8an-m6BBrgHw,2026-10-10
+有人用 AI 重建了免费开源版 Photoshop、Premiere 和 Lightroom,clippings | photo | github,https://mp.weixin.qq.com/s/Rgua-qDHfaYzOPhES2gPbA,2026-10-10
+收藏了很多文章，你为什么还是没有改变,clippings | AI-认知 | llm-wiki,https://mp.weixin.qq.com/s/NL1ICj1mjg0TaM15fnYGuw,2026-10-10
+如何设计混合型知识库（案例拆解）,clippings | llm-wiki | rag,https://mp.weixin.qq.com/s/ZtIMsxqYlhrbehuwtIYPfw,2026-10-10
+如何训练自己的Jev,clippings | jev,https://mp.weixin.qq.com/s/3xXtV0V84jliCRDxApQpHg,2026-10-10
+啥叫模型自进化？从 2 个综述看自进化怎么做、核心环节及7点挑战,clippings | agent-test | agent | eval,https://mp.weixin.qq.com/s/HIpWoi6ID7mNLbonOfEqeg,2026-10-10
+别只盯着AI Coding，真正的变化发生在整个研发流程,clippings | AI-coding | code,https://mp.weixin.qq.com/s/s_AmjWIB57b7fQY_3VNkoQ,2026-10-10
+入职 AI 评测团队第一天，我一句人话都没听懂,clippings | agent-test | agent | eval,https://mp.weixin.qq.com/s/75XTaW0_nNvfCqUKn6twlg,2026-10-10
+从脚本到平台：测试数据服务的诞生（附代码）,clippings | AI-test | case | AI-case | data,https://mp.weixin.qq.com/s/-KgwuG4z_-YNMS_OCekI9Q,2026-10-10
+"austinintelligence/android-use: Give AI agents fast, bounded access to a real Android device.",clippings | UI-test | UI | AI-test,https://github.com/austinintelligence/android-use,2026-10-10
+Jev模型介绍：用于智能体评估的新型裁判模型,clippings | jev,https://mp.weixin.qq.com/s/3stV7BAquSRFQOWPBdVdZQ,2026-10-10
+Jev 判断模型能放进 Agent Loop 的哪一层？从工具路由到停止条件,clippings | jev,https://mp.weixin.qq.com/s/FCsdf4AAv60qWzEpn_9SSg?scene=1,2026-10-10
+Humanize RLCR：自动编程时代的「判断工程」,clippings | humanize | agent | eval | agent-test,https://mp.weixin.qq.com/s/mpfGyb6NtOGLHF1MxOt_tQ,2026-10-10
+Harbor 实战：Agent 评测从任务到轨迹,clippings | agent-test | agent | eval | harbor,https://mp.weixin.qq.com/s/rDKShWjZTvlaZHbWylBJqw,2026-10-10
+Agent上线后效果不佳？6个维度+12项指标搭建项目级评测体系,clippings | agent | agent-test | eval,https://mp.weixin.qq.com/s/xjvZSlKFlPhgz4if0ZZUSA,2026-10-10
+Agent 可观测性怎么理解：从测试结果到执行证据,clippings | agent | agent-test | eval,https://mp.weixin.qq.com/s/-j3CEfL3DfrAnhK2tY43Cg,2026-10-10
+AI 生成UI质量差？开源项目 ui‑skills 能直接改善！,clippings | skill | html | github,https://mp.weixin.qq.com/s/LK7NG1y_d323ZtUk0ughqQ,2026-10-10
+AI 测试提效-写用例提示词：拆成三段，数量锚在功能点上,clippings | case | AI-test | AI-case,https://mp.weixin.qq.com/s/2IWYg8cy_N1vO0M3qf-tCg,2026-10-10
+AI 测试提效-不让 Agent 自己说通过：5 条立刻能加的护栏,clippings | agent | agent-test | eval,https://mp.weixin.qq.com/s/kkOHLsgZUE5-WLBWSm2BlA?scene=1,2026-10-10
+AI 智能化测试：从测试用例生成到自动执行的工程实践,clippings | case | AI-case | AI-test,https://mp.weixin.qq.com/s/PQnpEzwqK10OwlP6hbLHVQ,2026-10-10
+18.3k Star 的 DeepEval，适合把大模型评测写成单元测试吗？,clippings | deepeval | agent-test | eval,https://mp.weixin.qq.com/s/TYWDUPqmAOZntvo5CxUXQQ,2026-10-10
 "让 AI 说人话还不够：从 Karpathy 一条推文，到一条完整的\""理解链\",clippings | skill | prompt,https://mp.weixin.qq.com/s/JIWy6sh8b-FSZAF5hee7TQ,2026-10-09
 用 Agent 做测试 ②：从 PRD 到用例——让 Agent 拆需求、补边界,clippings | prd | case | AI-case,https://mp.weixin.qq.com/s/WR2ZZr6z_ueOlwBXQSWPoQ,2026-10-09
 把Bug分析路径固化成Skill后，AI带我一步步锁定根因，80%问题不用再靠猜,clippings | skill | bug | AI-test,https://mp.weixin.qq.com/s/PZaBOp05dNCp8QbrK7AVXA,2026-10-09
