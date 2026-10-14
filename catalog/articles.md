@@ -4,6 +4,9 @@
 
 | 标题 | 标签 | 原文链接 | 收藏时间 |
 | --- | --- | --- | --- |
+| 指标语义、维度语义、业务术语：智能问数到底需要什么语义？ | clippings \| bi \| data-agent \| text2sql | [打开原文](https://mp.weixin.qq.com/s/u4os8CJsHi1W53x8cEHSUw) | 2026-10-14 |
+| 如何评估AI Agent：面向不同业务方向不一样哦 | clippings \| agent-test \| agent \| eval \| todo | [打开原文](https://mp.weixin.qq.com/s/lWw2Xmwk-veq6b_P-Z_h1A) | 2026-10-14 |
+| AI Agent & Skill 测评方案及落地实践 | clippings \| agent-test \| agent \| eval \| todo | [打开原文](https://mp.weixin.qq.com/s/PUbGqheJhFMmb6hGj1ZtOw) | 2026-10-14 |
 | 面试官：如何设计 Agent Eval 平台，评估结果、规划、工具调用、轨迹、成本与安全？ | clippings \| agent \| agent-test \| eval | [打开原文](https://mp.weixin.qq.com/s/WKj6ZL37Qxgd7q3gOcP8Cw) | 2026-10-10 |
 | 这些照片为什么会让你多看一眼？ | clippings \| photo | [打开原文](https://mp.weixin.qq.com/s/BU8BOHjx_QswLCxpY50v9w) | 2026-10-10 |
 | 读完腾讯 83 页 FDE 报告：产品经理本来就该是 FDE | clippings \| FDE | [打开原文](https://mp.weixin.qq.com/s/45_zu-Dx0GJZsqeVEfGFnw) | 2026-10-10 |
