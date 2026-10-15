@@ -4,9 +4,64 @@
 
 | 标题 | 标签 | 原文链接 | 收藏时间 |
 | --- | --- | --- | --- |
+| 零基重构，让 68% 的需求由 AI 端到端交付 | clippings \| AI-code \| pm | [打开原文](https://mp.weixin.qq.com/s/W0rdMYUeBwrki9foG4ctVQ) | 2026-10-14 |
+| 跨平台Agent怎么做的？Hermes深度拆解展开 | clippings \| agent \| loop \| harness \| agent-test | [打开原文](https://mp.weixin.qq.com/s/rbybfVn1Pxbup9pkfPwMWg) | 2026-10-14 |
+| 让 Agent 学会判断：从 JEV 接入到完整 Harness 决策流程 | clippings \| jev | [打开原文](https://mp.weixin.qq.com/s/XEZN19EJD-zneoX3NSwDDw) | 2026-10-14 |
+| 装完这几个插件，Pi Agent 才算真正\\"满血\\"：一个极简编程 Agent 的正确打开方式 | clippings \| pi | [打开原文](https://mp.weixin.qq.com/s/PFQgP-I9ElPZKmcsavo5Ww) | 2026-10-14 |
+| 简单概述DataAgent评测体系 | clippings \| bi \| data-agent \| eval \| text2sql | [打开原文](https://mp.weixin.qq.com/s/lR5B2IgcSmC19vUZLtpR9Q) | 2026-10-14 |
+| 用 AI 定位生产环境 Bug 的 5 个实战套路 | clippings \| skill \| bug \| AI-test | [打开原文](https://mp.weixin.qq.com/s/C1QDT1hdAcuyaQZOQWAIGA) | 2026-10-14 |
+| 爆火！新一代e2e AI测试框架，单日狂揽1500 star！ | clippings \| AI-UI \| UI | [打开原文](https://mp.weixin.qq.com/s/7pL7QK228QwW1OHApHytkg) | 2026-10-14 |
+| 淘宝AI购物助手在线评测落地实践 | clippings \| agent-test \| agent \| eval | [打开原文](https://mp.weixin.qq.com/s/blMjReLQZUuSK6bl6Bt3yA) | 2026-10-14 |
+| 测试用例生成Skill：统一PRD、Swagger、Postman、截图输入，输出多格式测试用例资产（附完整源码） | clippings \| skill \| case \| prd \| pm \| AI-test | [打开原文](https://mp.weixin.qq.com/s/nF1NzSt6TEe52jUHNNO_uA) | 2026-10-14 |
+| 测试周报以前写2小时，现在10分钟：我用AI自动化了这个流程 | clippings \| skill \| AI-test \| report | [打开原文](https://mp.weixin.qq.com/s/6-uYxnclTCDoLCHNABTlAw) | 2026-10-14 |
+| 智能问数都在卷的语义层，说穿了就是三张表格 | clippings \| text2sql \| data-agent \| eval \| bi | [打开原文](https://mp.weixin.qq.com/s/uaVmHwT2RPviIpRwLuacAg) | 2026-10-14 |
+| 智能问数如何从 Demo 走向生产：建设路线、评测体系与运营闭环 | clippings \| bi \| data-agent \| eval \| data | [打开原文](https://mp.weixin.qq.com/s/9h5atvKykATvypD9sPaVEg) | 2026-10-14 |
+| 智能问数四条路线横评——准确率从50%到98%，你的企业该选哪条 | clippings \| text2sql \| data-agent \| eval \| bi | [打开原文](https://mp.weixin.qq.com/s/RMqJBJpw2pkFVMwpt6y8nA) | 2026-10-14 |
+| 揭秘大模型测试面试｜套路化考题整理 | clippings \| agent \| eval | [打开原文](https://mp.weixin.qq.com/s/EpGUSqhl2ACNt3fteUKeiw) | 2026-10-14 |
+| 接口录制 + 上下文自动关联：让\\"回放\\"变成\\"可执行的 YAML 用例\\ | clippings \| AI-test \| api-test \| api \| AI-api | [打开原文](https://mp.weixin.qq.com/s/H511_K1-jjeC1lm8ARbliA) | 2026-10-14 |
 | 指标语义、维度语义、业务术语：智能问数到底需要什么语义？ | clippings \| bi \| data-agent \| text2sql | [打开原文](https://mp.weixin.qq.com/s/u4os8CJsHi1W53x8cEHSUw) | 2026-10-14 |
+| 指标语义、维度语义、业务术语：智能问数到底需要什么语义？ | clippings \| bi \| data-agent \| eval \| text2sql | [打开原文](https://mp.weixin.qq.com/s/u4os8CJsHi1W53x8cEHSUw) | 2026-10-14 |
+| 拆完10个高星 Agent：从最小 Loop 到完整 Agent，我总结出一套搭建方法 | clippings \| agent \| loop \| harness | [打开原文](https://mp.weixin.qq.com/s/cFwh60aemTWyyC4KdW6qEA) | 2026-10-14 |
+| 我靠，完蛋 ？1.9K Star SoL-Pi～～～～ | clippings \| pi | [打开原文](https://mp.weixin.qq.com/s/_qWO3WEaaRpCFfz_E6d96w) | 2026-10-14 |
+| 我开始测试自己的测试 Skill：qa-test-planner Eval 实战 | clippings \| skill \| qa \| case | [打开原文](https://mp.weixin.qq.com/s/eeCspkxlnhVA6dXsnSQjFg) | 2026-10-14 |
+| 我准备把测试工作拆成 3 个 Agent：需求分析、测试设计、执行分析 | clippings \| skill \| case \| prd \| pm | [打开原文](https://mp.weixin.qq.com/s/-VoIAph5PAOTqElCRuSZPw) | 2026-10-14 |
+| 如何评估AI Agent：面向不同业务方向不一样哦 | clippings \| agent-test \| eval \| agent | [打开原文](https://mp.weixin.qq.com/s/lWw2Xmwk-veq6b_P-Z_h1A) | 2026-10-14 |
 | 如何评估AI Agent：面向不同业务方向不一样哦 | clippings \| agent-test \| agent \| eval \| todo | [打开原文](https://mp.weixin.qq.com/s/lWw2Xmwk-veq6b_P-Z_h1A) | 2026-10-14 |
+| 团队经验都在老测试脑子里，离职就断层？我用知识库把经验留住了 | clippings \| llm-wiki | [打开原文](https://mp.weixin.qq.com/s/T-0OqnXSUnQHlgJ5oFhAAw) | 2026-10-14 |
+| 别让自愈把红灯洗绿：自动化测试失败治理中的隔离观察与修复策略 | clippings \| AI-test \| AI-api \| agent-test \| eval | [打开原文](https://mp.weixin.qq.com/s/E130TsWwSgsa27Rhh_fGGg) | 2026-10-14 |
+| 别裸面 AI 测试岗！该背的一定要背熟 | clippings \| agent-test \| AI-test | [打开原文](https://mp.weixin.qq.com/s/voFED_TKZQioD3oOEHBVOg) | 2026-10-14 |
+| 从 Claude Code 搬到 Pi：我装了这 6 个扩展，把熟悉的体验补了回来 | clippings \| pi | [打开原文](https://mp.weixin.qq.com/s/hniMbQDpHgbzuNQGTYJ3rA) | 2026-10-14 |
+| 什么是 Data Agent？判断它是不是智能体四个标准 | clippings \| data-agent \| bi \| eval | [打开原文](https://mp.weixin.qq.com/s/6w4-UJWdfTdcNyo7eeTgsA) | 2026-10-14 |
+| 一文讲透 Agent 测评：测什么、看哪些指标、数据从哪来 | clippings \| agent-test \| eval \| todo | [打开原文](https://mp.weixin.qq.com/s/SremtS_dunQ6HmDAwmixIA) | 2026-10-14 |
+| 一天暴涨2.5万Star，软件逆向复刻AI神器登顶GitHub趋势榜！ | clippings \| rea \| github | [打开原文](https://mp.weixin.qq.com/s/wAfQn2gzLvAOE6-D0KzKpA) | 2026-10-14 |
+| 【揭秘】淘宝AI购物技术：AI替用户下单，付款链路怎么测？ | clippings \| agent-test \| eval \| agent | [打开原文](https://mp.weixin.qq.com/s/buvUG7W6zh4y0T0V44of2g) | 2026-10-14 |
+| 【momo-code】 Star 破 1.1K！｜ 重大升级 V2.0.0 ： JEV 决策 × RSI 自进化 × Pi 集成 | clippings \| jev | [打开原文](https://mp.weixin.qq.com/s/OLHrDtMx7igzfm8X5-QUUg) | 2026-10-14 |
+| 《Agent 可观测性实战》21 \| 主流可观测平台横评：Langfuse / Arize Phoenix | clippings \| agent-test \| agent \| eval \| langfuse | [打开原文](https://mp.weixin.qq.com/s/uDlqH0WQhqVcQyboG371QQ) | 2026-10-14 |
+| 《Agent 可观测性实战》20 \| 轨迹评估 vs 结果评估：多步 Agent 的正确打开方式 | clippings \| eval \| harness | [打开原文](https://mp.weixin.qq.com/s/r-_RfACdgkp6GPpbi4Q74w) | 2026-10-14 |
+| “智能问数Agent”的两种设计框架 | clippings \| text2sql \| bi \| data-agent \| eval | [打开原文](https://mp.weixin.qq.com/s/CQ-ytVjgb06v4O4EwA9HkA) | 2026-10-14 |
+| openai/openai-cs-agents-demo: Demo of a customer service use case implemented with the OpenAI Agents SDK | clippings \| openai-sdk \| agent-test \| eval \| agent \| codex | [打开原文](https://github.com/openai/openai-cs-agents-demo) | 2026-10-14 |
+| hand-drawn-styles：给 AI Agent 的一套手绘画风提示词配方库 | clippings \| skill \| github \| html | [打开原文](https://mp.weixin.qq.com/s/KLnwmA0znUjWVuLX4yzmtg) | 2026-10-14 |
+| UI 智能遍历测试：状态识别、路径规划与覆盖率评估 | clippings \| AI-UI \| UI | [打开原文](https://mp.weixin.qq.com/s/dnsVWTzPEuXS6Eg8PSyBwA) | 2026-10-14 |
+| Ontology 工程化实战：别再把 Ontology 当知识图谱，真正难的是让 AI 安全地\\"动起来\\ | clippings \| Ontology | [打开原文](https://mp.weixin.qq.com/s/6ZrytzfXFXYgZnwnvPJ81Q) | 2026-10-14 |
+| Loop Engineering循环工程，十张图带你吃透 | clippings \| agent \| loop \| harness \| agent-test | [打开原文](https://mp.weixin.qq.com/s/vuuLQJSeKdepiAz0XW-9rw) | 2026-10-14 |
+| LangGraph Agent + OpenTelemetry 生产级完整落地方案 | clippings \| agent \| eval \| langGraph | [打开原文](https://mp.weixin.qq.com/s/0bx_tNuvtS7x0tblVUcxiw) | 2026-10-14 |
+| GitHub 实战课｜功能测试顺带做安全：抓流量 → 转 OpenAPI → 接安全扫描 | clippings \| github \| AI-test | [打开原文](https://mp.weixin.qq.com/s/mJmBeSNzOqdibFiKtQ8UCQ) | 2026-10-14 |
+| Better Codex：在 Codex Desktop 里补一层任务看板与多角色 Agent | clippings \| codex | [打开原文](https://mp.weixin.qq.com/s/uAUsg1jKVcqmwd-0CQvfVQ) | 2026-10-14 |
+| Agent评测漫谈 —— 由浅入深讲解Agent评测 | clippings \| agent-test \| eval \| agent | [打开原文](https://mp.weixin.qq.com/s/gZKWRqznB8sNBFf69fBIvw) | 2026-10-14 |
+| Agent工作流怎么设计？5大核心环节串联实战：从意图识别到结果校验的完整指南 | clippings \| agent-test \| eval \| agent | [打开原文](https://mp.weixin.qq.com/s/ufDy-2RjoXVUdMupkQA0fw) | 2026-10-14 |
+| Agent、MCP、Skill、Cli、Model 一次讲透：老系统接入 AI 的概念地图与三条路径 | clippings \| agent | [打开原文](https://mp.weixin.qq.com/s/mUA-UziZPe0L1IfiMBss8w) | 2026-10-14 |
+| Agent 评测：方法论与体系设计 | clippings \| agent-test \| eval \| agent | [打开原文](https://mp.weixin.qq.com/s/7a2L-GatYYwI6s1uK9mTjA) | 2026-10-14 |
+| AI项目中，Eval（评测）的设计原则 | clippings \| eval | [打开原文](https://mp.weixin.qq.com/s/TbDiz2gZEuwrHVlJBeAwpA) | 2026-10-14 |
+| AI-Native评估层｜评估层的搭建以及数据飞轮的实战笔记 | clippings \| eval \| agent-test \| agent | [打开原文](https://mp.weixin.qq.com/s/Pn-rBJ3wWP4o8byQKxY-Zg?poc_token=HPB_z2qj_vDXT9a9Nbt_9w9RzVVZmpQ0KdQJsLzj) | 2026-10-14 |
+| AI 辅助鸿蒙 APP UI 自动化实践：基于 Hypium + HDC 打通探索、生成、执行和修复 | clippings \| AI-UI \| UI | [打开原文](https://mp.weixin.qq.com/s/b7h3-K4w24dsfMRZ8YT5Ig) | 2026-10-14 |
+| AI 开始自己花钱，测试兜底：付款链路该怎么回归？ | clippings \| agent-test \| eval \| agent | [打开原文](https://mp.weixin.qq.com/s/spEuJSGGktQ8brtNv9-Bvg) | 2026-10-14 |
+| AI for Testing 提效实战·执行自动化（一）：别让AI凭空写脚本，让它在你的框架里写，产出才能直接合入 | clippings \| AI-UI \| UI | [打开原文](https://mp.weixin.qq.com/s/lnYoYwgV_7hnSvoVfd7FDA) | 2026-10-14 |
+| AI Builder：小模型通用训练Harness系统 | clippings \| agent \| harness \| llm | [打开原文](https://mp.weixin.qq.com/s/AYrP6pv_JwR9DMmqwrCU2w) | 2026-10-14 |
+| AI Agent分层架构怎么做？ | clippings \| agent \| loop \| harness \| agent-test | [打开原文](https://mp.weixin.qq.com/s/Y6pu5wgKVUWq_fMSOzfSlA) | 2026-10-14 |
+| AI Agent & Skill 测评方案及落地实践 | clippings \| agent-test \| eval \| agent | [打开原文](https://mp.weixin.qq.com/s/PUbGqheJhFMmb6hGj1ZtOw) | 2026-10-14 |
 | AI Agent & Skill 测评方案及落地实践 | clippings \| agent-test \| agent \| eval \| todo | [打开原文](https://mp.weixin.qq.com/s/PUbGqheJhFMmb6hGj1ZtOw) | 2026-10-14 |
+| 10分钟掌握Pi：90%功能、和7 个定制改造点 | clippings \| pi | [打开原文](https://mp.weixin.qq.com/s/KQkXc0i79wWzkvmclEfVXg) | 2026-10-14 |
+| 0.6B起！Jev对手模型来了，开源多模态，登上全球测评榜一 | clippings \| jev | [打开原文](https://mp.weixin.qq.com/s/eHLq5VezHjPZA_hveu8qBw) | 2026-10-14 |
 | 面试官：如何设计 Agent Eval 平台，评估结果、规划、工具调用、轨迹、成本与安全？ | clippings \| agent \| agent-test \| eval | [打开原文](https://mp.weixin.qq.com/s/WKj6ZL37Qxgd7q3gOcP8Cw) | 2026-10-10 |
 | 这些照片为什么会让你多看一眼？ | clippings \| photo | [打开原文](https://mp.weixin.qq.com/s/BU8BOHjx_QswLCxpY50v9w) | 2026-10-10 |
 | 读完腾讯 83 页 FDE 报告：产品经理本来就该是 FDE | clippings \| FDE | [打开原文](https://mp.weixin.qq.com/s/45_zu-Dx0GJZsqeVEfGFnw) | 2026-10-10 |
