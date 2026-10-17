@@ -1,4 +1,27 @@
 title,tags,source,created
+重构AI研发流程(1) —— 7 层架构：AI 研发平台的骨架,clippings | AI-native | github | agent-test | AI-test,https://mp.weixin.qq.com/s/I6iqcZ_VjyjW-K7tMA_wgA,2026-10-16
+聊聊 REA及相关项目—Agent 正在重写逆向工程工作流,clippings | rea,https://mp.weixin.qq.com/s/DR4h-PuoE70gZbvE9gXEPA,2026-10-16
+玩了一天 REA，我号差点没了。,clippings | rea,https://mp.weixin.qq.com/s/s9Q-oiuZwxs291cD_3t45g,2026-10-16
+深势科技基于 AgentLoop 构建科研 Agent 运行观测体系的实践,clippings | agent | loop | harness,https://mp.weixin.qq.com/s/vvxHK1sar0j-ls1SC6Z4mg,2026-10-16
+测试团队如何把 AI 接入发版流程,clippings | case | prd | AI-test | AI-tool | code | skill,https://mp.weixin.qq.com/s/V_JyIa0tP5B86GC33Knd5w,2026-10-16
+测试全流程提效！18个Skills覆盖需求、用例、自动化、性能、缺陷与报告（附完整Skill）,clippings | skill | prd | pm | case | AI-test,https://mp.weixin.qq.com/s/Fue4c0GlmQrX6WGsIKMVUw,2026-10-16
+构建可靠 AI Agent 的五层评测体系与工程飞轮,clippings | agent-test | eval | agent | todo,https://mp.weixin.qq.com/s/EUjOQIPUbzDa5avU-f6cpg,2026-10-16
+智能问数应该怎么做？这个开源Data Agent，也许可以为你提供新思路,clippings | data-agent,https://mp.weixin.qq.com/s/aPyG6IsXiiJEfoCElBzGbA,2026-10-16
+手工造数到凌晨三点，我把测试数据构造做成了Skill，一句话生成上万条合规数据（附完整配置）,clippings | data-agent | case | AI-test | agent-test | eval,https://mp.weixin.qq.com/s/tdvP_Cf9EdMOZoUJ4APP6Q,2026-10-16
+同一条Agent评测跑两次结果不同，问题可能根本不在模型,clippings | agent | eval | agent-test,https://mp.weixin.qq.com/s/IL3b7tL0CDOswSZ8-6NuXQ,2026-10-16
+不是所有需求都适合AI！产品经理必学的7步评估法，帮你避开AI项目选型陷阱,clippings | pm,https://mp.weixin.qq.com/s/A0KdfdxnnzdVCcn-_uOpLw,2026-10-16
+xiaour/yolo-data: 先进且稳定的企业级智能分析平台；面向企业问数、洞察分析的Data Agent，基于数据分析方法论打造可审计、可治理、可复现workflow,clippings | 智能问数 | github | data | agent | bi | text2sql,https://github.com/xiaour/yolo-data/,2026-10-16
+kubeshop/testkube: ☸️ The Open Testing Platform for AI-Driven Engineering Teams,clippings | github | agent-test | AI-test | AI-tool | todo,https://github.com/kubeshop/testkube,2026-10-16
+LangChain 详解 Deep Agents 的上下文工程：如何记住信息而不塞满上下文窗口,clippings | agent | deep-agent,https://aihot.news/items/za03v9avbq4fpb2y5b1ql1t27,2026-10-16
+Jev + TrueForge：40 次决策准确率持平 Opus，成本为何更低？,clippings | jev,https://mp.weixin.qq.com/s/YxCsrx2dNgGvWS_o5AuPQw,2026-10-16
+Ghost Job：开源的 BOSS 直聘智能投递助手，AI 筛岗位、简历匹配、自动回复 HR,clippings | github | AI-tool | boss,https://mp.weixin.qq.com/s/NyJTecI34cjStrK2VURu3g,2026-10-16
+Generative UI 实战：让 Agent 输出可交互界面,clippings | front,https://mp.weixin.qq.com/s/tQBn8MqYuVhIxG3eSDqSoA,2026-10-16
+Agent 缺的不是记忆，是“教训”：causal-memory 的设计与实战,clippings | agent-test | agent | eval | mem | memory,https://mp.weixin.qq.com/s/hsRucmrbY8h98di-rXVzww,2026-10-16
+AI大咖观点｜Andrej Karpathy：AI时代最大的鸿沟，不是技术差距，而是认知差距,clippings | AI-认知,https://mp.weixin.qq.com/s/B2xqei1aBibqJu3eNfh3oQ,2026-10-16
+AI 时代我们要如何玩转抓包测试：Reqable + AI Agent,clippings | tool | AI-test | github | 抓包,https://mp.weixin.qq.com/s/VygOI406B8SOjrfLhRGleQ,2026-10-16
+AI Agent 自进化：自进化的概念和技术版图,clippings | agent | agent-code | code | eval,https://mp.weixin.qq.com/s/_em5DQ5UBVrdM99AbYKz1Q,2026-10-16
+AI Agent 自进化：和传统 Agent 的区别,clippings | agent | agent-test | eval | todo,https://mp.weixin.qq.com/s/A26Gv4Z-iI1U_Hmpd3nksg,2026-10-16
+3天12万 Star 的 REA，架构到底牛在哪？,clippings | rea,https://mp.weixin.qq.com/s/slVKco6GsedRsb39NRCdrw,2026-10-16
 零基重构，让 68% 的需求由 AI 端到端交付,clippings | AI-code | pm,https://mp.weixin.qq.com/s/W0rdMYUeBwrki9foG4ctVQ,2026-10-14
 跨平台Agent怎么做的？Hermes深度拆解展开,clippings | agent | loop | harness | agent-test,https://mp.weixin.qq.com/s/rbybfVn1Pxbup9pkfPwMWg,2026-10-14
 让 Agent 学会判断：从 JEV 接入到完整 Harness 决策流程,clippings | jev,https://mp.weixin.qq.com/s/XEZN19EJD-zneoX3NSwDDw,2026-10-14
