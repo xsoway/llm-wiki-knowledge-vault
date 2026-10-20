@@ -1,4 +1,18 @@
 title,tags,source,created
+百度 Agent 评测体系技术拆解,clippings | agent-test | eval | agent,https://mp.weixin.qq.com/s/eTxLKK-g0QzjnOBpY7r7fQ,2026-10-20
+用 Agent 做测试 ⑤：失败日志的自动判读——bug、环境、脚本问题，一条条分清,clippings | agent | bug | AI-test | agent-test,https://mp.weixin.qq.com/s/CyMkCQ-LQ5ED6dw8Wa6Hhw,2026-10-20
+测试提效 Skill：基于需求文档自动生成测试计划,clippings | skill | prd | case | plan | AI-test,https://mp.weixin.qq.com/s/ypm9kgOc-vGz4rUMo5PRFA,2026-10-20
+智能体为找一行报错烧上万token，开源Headroom约7.6万星先压再送,clippings | headroom | agent | github,https://mp.weixin.qq.com/s/UX6chV2_xHL7KeNT2dHvEw,2026-10-20
+意图路由一错，Agent全盘皆输？7个设计要点+4个避坑清单，一次讲透,clippings | agent-code | agent,https://mp.weixin.qq.com/s/Ez_-BPMJMw8Oh2_yKdMPSQ,2026-10-20
+从 BERT、GPT 到 Jev：一文看懂大模型架构的演进与分化,clippings | jev,https://mp.weixin.qq.com/s/AciT5C6ypT35FaGOoEum5Q,2026-10-20
+"一款免费、开源的 AI 求职流水线,69 份定制简历换来 20 场面试和 1 份 offer,Star 52K+ !",clippings | job | github,https://mp.weixin.qq.com/s/bFGGUNGoVAihhg_el_Z4bQ,2026-10-20
+【报告】功能测试报告内容形式——报告推进,clippings | AI-test | report,https://mp.weixin.qq.com/s/fjIFCNuOVAlwmTJ08RvkjA,2026-10-20
+skill 串联评测：状态污染上下文错序,clippings | skill | AI-test | skill-test,https://mp.weixin.qq.com/s/a0TCr5b-07Z5f-LMU5BxDg,2026-10-20
+HiRoute：Jev 模型智能路由实践,clippings | jev,https://mp.weixin.qq.com/s/nk811DZ5L5BWRBOrLJIvrQ,2026-10-20
+Agent 评测全流程拆解：数据集、Worker、评分器、发布门禁,clippings | agent | agent-eval | agent-test | eval,https://mp.weixin.qq.com/s/K0adf0a5fjePcYDiEdtFcA,2026-10-20
+2026年安全测试工具大全，15款主流工具一次看懂！,clippings | AI-test | 安全,https://mp.weixin.qq.com/s/FQPLFiOxxqq1VmO48UaWpw,2026-10-20
+AI 检索效果到底好不好？研发必备的 5 个评估指标：召回率、命中率、答案一致性一次讲清,clippings | llm-wiki | rag,https://mp.weixin.qq.com/s/XyrxZ59LytHh_KAAUdMobA,2026-10-19
+3 个月用Harness重构90万行旧项目：实战经验与踩坑总结,clippings | harness | code | agent-code,https://mp.weixin.qq.com/s/WK8AoYuk23T9yRJ0GPj4qQ,2026-10-19
 重构AI研发流程(1) —— 7 层架构：AI 研发平台的骨架,clippings | AI-native | github | agent-test | AI-test,https://mp.weixin.qq.com/s/I6iqcZ_VjyjW-K7tMA_wgA,2026-10-16
 聊聊 REA及相关项目—Agent 正在重写逆向工程工作流,clippings | rea,https://mp.weixin.qq.com/s/DR4h-PuoE70gZbvE9gXEPA,2026-10-16
 玩了一天 REA，我号差点没了。,clippings | rea,https://mp.weixin.qq.com/s/s9Q-oiuZwxs291cD_3t45g,2026-10-16
