@@ -4,6 +4,7 @@
 
 | 标题 | 标签 | 原文链接 | 收藏时间 |
 | --- | --- | --- | --- |
+| REA + Reverse-skill + PentAGI复刻任何软件 | clippings \| rea | [打开原文](https://mp.weixin.qq.com/s/dK_p1fHAQA3u-zbn5er7ZA) | 2026-10-21 |
 | 百度 Agent 评测体系技术拆解 | clippings \| agent-test \| eval \| agent | [打开原文](https://mp.weixin.qq.com/s/eTxLKK-g0QzjnOBpY7r7fQ) | 2026-10-20 |
 | 用 Agent 做测试 ⑤：失败日志的自动判读——bug、环境、脚本问题，一条条分清 | clippings \| agent \| bug \| AI-test \| agent-test | [打开原文](https://mp.weixin.qq.com/s/CyMkCQ-LQ5ED6dw8Wa6Hhw) | 2026-10-20 |
 | 测试提效 Skill：基于需求文档自动生成测试计划 | clippings \| skill \| prd \| case \| plan \| AI-test | [打开原文](https://mp.weixin.qq.com/s/ypm9kgOc-vGz4rUMo5PRFA) | 2026-10-20 |
