@@ -1,5 +1,44 @@
 title,tags,source,created
+用Jev给multi-agent降本：4层判断法,clippings | jev,https://mp.weixin.qq.com/s/2HsznZIDakRVEpeFn3LMIg,2026-10-22
+意图路由的四层分流：能不用大模型，就不用大模型,clippings | agent | agent-test | 意图 | 意图识别,https://mp.weixin.qq.com/s/AuPnInCk-r7wWzwbH0s-zQ,2026-10-22
+开源 Agent Harness 四大流派：OpenHands / DSH / Pi,clippings | agent | agent-test | harness,https://mp.weixin.qq.com/s/hTMbo3yQinpMD6kXwxhAPA,2026-10-22
+Wiki Graph把长文本编译成带公开实体的知识,clippings | llm-wiki,https://mp.weixin.qq.com/s/PytcOVHunk2loCMnhj45vA,2026-10-22
+Skill 也需要测试：从能用走向质量可信,clippings | skill | skill-test,https://mp.weixin.qq.com/s/uXraYZv9h8GbhqSSsmtHqw,2026-10-22
+JevEval：Jev作为LLM的裁判评估模型,clippings | jev | jeveval | agent-test | eval,https://mp.weixin.qq.com/s/O-kPHtVreexmcxC7TK5nzw,2026-10-22
+DeepEval 实践：覆盖 LLM、RAG、Agent、Trace的测试框架,clippings | deepeval | agent-test | eval,https://mp.weixin.qq.com/s/GQtmd_CLcQm7xKOp2OHshw,2026-10-22
+AI生成测试用例（二）·召回历史篇,clippings | AI-test | case | skill,https://mp.weixin.qq.com/s/_fbcZfoCRBp-CD6Am-_FzA,2026-10-22
+AI 测试 Skill 大全！做自动化测试的赶紧收藏！,clippings | skill | AI-test | github | skill-test,https://mp.weixin.qq.com/s/YN3EFDu50Ykd2nK91w5tfw,2026-10-22
+2026 Agent 年中总结：从整体架构到关键细节,clippings | agent,https://mp.weixin.qq.com/s/cX3-i0N7HmV5aS3zNsCTsg,2026-10-22
+阿里速卖通技术：【从固定巡检到可信测新，AI驱动的UI 测试实践】,clippings | AI-UI | UI-test | UI,https://mp.weixin.qq.com/s/dL3hwwWBAvbQUyBx_3LJIw,2026-10-21
+美团一面：Skill中需要放代码吗？他当时的回答是：不一定，要看 Skill 的用途。随后我给他分析了一波，他频频点头,clippings | skill | boss,https://mp.weixin.qq.com/s/NaBmeekhqaspyfWJu5ox2A,2026-10-21
+第9讲｜刹车清单：让 AI 别乱下结论的 5 条铁律,clippings | agent | skill,https://mp.weixin.qq.com/s/1Akz0OFGlB17NgSdJXQsCg,2026-10-21
+第4篇 Agent评测学习： 《Agent Evaluation: A Detailed Guide》,clippings | agent-test | agent | eval,https://mp.weixin.qq.com/s/Gpy4gp4PDrinVl_3Ejo8Kg,2026-10-21
+理想汽车 Agent 评测体系技术拆解：从事故复盘到世界模型考场,clippings | agent-test | eval | agent,https://mp.weixin.qq.com/s/mvaysS_nDN1mG92BbORuow,2026-10-21
+爆了！最新 e2e AI测试框架 ！,clippings | e2e | UI | AI-test | UI-test | github,https://mp.weixin.qq.com/s/fHTQv01W6UQumCwlQuXPEQ,2026-10-21
+深度解析 Pi Durable：个性化 Agent 的地基是怎么打的,clippings | pi | agent,https://mp.weixin.qq.com/s/fnzfAfL-mnJATv4bVv_MxQ,2026-10-21
+测试左移的四个误区：别把“早点介入”做成“提前兜底”,clippings | AI-test | 测试 | 测试左移 | pm,https://mp.weixin.qq.com/s/5woTsCAFCvEetHs-zDwhTA,2026-10-21
+没有标准答案的幻觉和安全，怎么进回归,clippings | agent | agent-test | eval | datasets | data,https://mp.weixin.qq.com/s/kVx0vZgkcJ71tbx-j_ifig,2026-10-21
+服务拆分的测试计划，如何真正落地？,clippings | plan | AI-test | prd | case | skill,https://mp.weixin.qq.com/s/R9Oe9P9WoYYbgReVleY_cg,2026-10-21
+数字员工 or 数字分身？研发端到端交付提效的实践,clippings | AI-code | coding,https://mp.weixin.qq.com/s/6sO4cLsaUBZnqHKvya0Ueg,2026-10-21
+数字员工 or 数字分身？研发端到端交付提效的实践,clippings | harness | agent | AI-code | coding,https://mp.weixin.qq.com/s/6sO4cLsaUBZnqHKvya0Ueg,2026-10-21
+完整实战：UI 自动化 + 网络证据 + MCP，跑通一条 Android 测试链路,clippings | UI | UI-test | AI-test,https://mp.weixin.qq.com/s/nGGSE9wx08m-yrZ5fhKA4A,2026-10-21
+太强了！GitHub上开源了一款AI自动化测试框架，0代码搞定前后端测试！,clippings | AI-test | api | UI | agent-test | api-test,https://mp.weixin.qq.com/s/MIj5Jwf8YGO8UzVCZFVyFw,2026-10-21
+从一个业务场景开始，让 Data Agent 持续创造价值,clippings | agent | data-agent,https://mp.weixin.qq.com/s/zG2I39S2mZcshawzRgW1Zg,2026-10-21
+一文搞懂 Agent 分层架构：模型、Harness 与 Loop 如何协同,clippings | agent | loop | harness,https://mp.weixin.qq.com/s/q3JnS0rLIcgRPkskMlnpsA,2026-10-21
+Requestly：不改后端，也能把真实页面的异常分支测出来,clippings | AI-test | api | api-test | eval | agent,https://mp.weixin.qq.com/s/NdeKqxlzJRudmMNnQWHt9g,2026-10-21
 REA + Reverse-skill + PentAGI复刻任何软件,clippings | rea,https://mp.weixin.qq.com/s/dK_p1fHAQA3u-zbn5er7ZA,2026-10-21
+Pytest 验收 AI 用例：把断言有效性做成机械门禁,clippings | AI | api | AI-test | api-test | pytest,https://mp.weixin.qq.com/s/HKB6ktlhr9IttIh1zU5vTQ,2026-10-21
+LongHorizon-Harness：任务状态移出上下文 + 只读审计器，不动权重把 Qwen 3.7-Plus 拉高 30 分的「harness > checkpoint」证据,clippings | harness | agent,https://mp.weixin.qq.com/s/3CxT1gfY633x07OOjqe4sA,2026-10-21
+LLM wiki实战：用20篇文章做一个“管理数字分身”,clippings | llm-wiki,https://mp.weixin.qq.com/s/K5kiRoInoTGG02RfZR1bCA,2026-10-21
+DeepSeek Harness 沙箱机制原理解析,clippings | dsh | harness | 沙箱,https://mp.weixin.qq.com/s/gw4bH7bOAAauvDjJ0PYZKQ,2026-10-21
+Codex+Obsidian，多平台同步，一键分发，太香了！,clippings | codex | obsidian,https://mp.weixin.qq.com/s/DNRI_Bfx8LdW8fy1kEVXZQ,2026-10-21
+Articles,clippings | test | blog,https://juliapottinger.com/articles/,2026-10-21
+Agent评测题集怎么造？ 从任务设计到环境构建,clippings | agent-eval | eval | data | datasets | dataset | agent-test,https://mp.weixin.qq.com/s/_N9N4Ehuu_chQihMRpAabA,2026-10-21
+Agent 越自主，沙箱越刚需：AI 基础设施正在成形的新一层,clippings | agent | 沙箱,https://mp.weixin.qq.com/s/DhnyXx_oT6fFsu-c1RW_og,2026-10-21
+API 版本兼容性测试 Skill：从版本变更到消费者兼容性验证,clippings | api | skill | AI-test,https://mp.weixin.qq.com/s/tE5QL4q6EzJdECjHO6JMsQ,2026-10-21
+AI 时代的测试自动化策略,clippings | AI-test | api-test | test | agent-test,https://mp.weixin.qq.com/s/hDorZMSUU5_giUg3CBDFIg,2026-10-21
+AI Agent 评测：到底要测什么、新手怎么测？（附完整流程）,clippings | agent | eval | agent-test,https://mp.weixin.qq.com/s/DifFOF2N13QikJEoSVeCXQ,2026-10-21
+A Modern Test Automation Strategy for the AI Era,clippings | AI-test | blog | test,https://juliapottinger.com/modern-test-automation-strategy-for-ai-era/,2026-10-21
 百度 Agent 评测体系技术拆解,clippings | agent-test | eval | agent,https://mp.weixin.qq.com/s/eTxLKK-g0QzjnOBpY7r7fQ,2026-10-20
 用 Agent 做测试 ⑤：失败日志的自动判读——bug、环境、脚本问题，一条条分清,clippings | agent | bug | AI-test | agent-test,https://mp.weixin.qq.com/s/CyMkCQ-LQ5ED6dw8Wa6Hhw,2026-10-20
 测试提效 Skill：基于需求文档自动生成测试计划,clippings | skill | prd | case | plan | AI-test,https://mp.weixin.qq.com/s/ypm9kgOc-vGz4rUMo5PRFA,2026-10-20
