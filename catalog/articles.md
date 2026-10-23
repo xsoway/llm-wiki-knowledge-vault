@@ -5,6 +5,7 @@
 | 标题 | 标签 | 原文链接 | 收藏时间 |
 | --- | --- | --- | --- |
 | 用Jev给multi-agent降本：4层判断法 | clippings \| jev | [打开原文](https://mp.weixin.qq.com/s/2HsznZIDakRVEpeFn3LMIg) | 2026-10-22 |
+| 用 Agent 做测试 ⑦：搭一个自己的测试 Agent 助手——工具注册 + 记忆 + 流程 | clippings \| agent-tool \| agent \| tool | [打开原文](https://mp.weixin.qq.com/s/U-Hazt4GRiBygy4ftBlo7Q) | 2026-10-22 |
 | 意图路由的四层分流：能不用大模型，就不用大模型 | clippings \| agent \| agent-test \| 意图 \| 意图识别 | [打开原文](https://mp.weixin.qq.com/s/AuPnInCk-r7wWzwbH0s-zQ) | 2026-10-22 |
 | 开源 Agent Harness 四大流派：OpenHands / DSH / Pi | clippings \| agent \| agent-test \| harness | [打开原文](https://mp.weixin.qq.com/s/hTMbo3yQinpMD6kXwxhAPA) | 2026-10-22 |
 | Wiki Graph把长文本编译成带公开实体的知识 | clippings \| llm-wiki | [打开原文](https://mp.weixin.qq.com/s/PytcOVHunk2loCMnhj45vA) | 2026-10-22 |
