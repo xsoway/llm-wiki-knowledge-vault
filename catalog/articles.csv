@@ -1,4 +1,41 @@
 title,tags,source,created
+快速入门 | Zed 代码编辑器文档，Zed 中文网,clippings | zed,https://zedhub.org/,2026-10-25
+Release Zed Globalization zh-CN v1.25.3,clippings | zed,https://github.com/x6nux/zed-globalization/releases/tag/v1.25.3,2026-10-25
+用 Agent 做测试 ⑤：失败日志的自动判读——bug、环境、脚本问题，一条条分清,clippings | agent-tool | agent-test | AI-test | eval,https://mp.weixin.qq.com/s/CyMkCQ-LQ5ED6dw8Wa6Hhw,2026-10-24
+用 Agent 做测试 ④：让 Agent 写自动化——从 0 到能跑，怎么验证它写的代码是对的,clippings | agent-tool | agent-test | AI-test | eval | agent,https://mp.weixin.qq.com/s/AdtkTbmA_CEaJpuOZQSDyg,2026-10-24
+用 Agent 做测试 ③：造数据不再 copy-paste——让 Agent 按约束稳定地造数据,clippings | agent-tool | agent-test | AI-test | eval | agent,https://mp.weixin.qq.com/s/lTSDBX5uEF5HjTyTYVt4MQ,2026-10-24
+用 Agent 做测试 ②：从 PRD 到用例——让 Agent 拆需求、补边界,clippings | agent-tool | agent-test | AI-test | eval | agent,https://mp.weixin.qq.com/s/WR2ZZr6z_ueOlwBXQSWPoQ,2026-10-24
+用 Agent 做测试 ①：别指望 Agent 替你全自动测试，它真正能帮你的是这五件事,clippings | agent-tool | agent-test | AI-test | eval | agent,https://mp.weixin.qq.com/s/Wqy3OPpzO7dYSigDzrfVKw,2026-10-24
+从零造一个AI Agent（四）：给Agent配上工具箱——多工具怎么管、怎么选、怎么不翻车,clippings | agent-tool | agent-test | AI-test | eval | agent | harness | loop,https://mp.weixin.qq.com/s/V9jEWzNpqt6gy_1eBE-XeA,2026-10-24
+从零造一个AI Agent（六）：生产级的工程问题——错误、评估、边界,clippings | agent-tool | agent-test | AI-test | eval | agent | harness | loop,https://mp.weixin.qq.com/s/7R3iqyQ8RdSvgY6uI1nobA,2026-10-24
+从零造一个AI Agent（五）：Agent的记忆系统——记住你说了什么、做到哪了、什么改了,clippings | agent-tool | agent-test | AI-test | eval | agent | harness | loop,https://mp.weixin.qq.com/s/my-LSQ0KRLySlmtPiDYcJw,2026-10-24
+"从零造一个AI Agent（二）：Function Calling 拆解——大模型是怎么\""伸手\""的？",clippings | agent-tool | agent-test | AI-test | eval | agent | harness | loop,https://mp.weixin.qq.com/s/bu5f_t7FZsJUkTkPLjEMeQ,2026-10-24
+从零造一个AI Agent（三）：ReAct 循环——Agent 的心跳,clippings | agent-tool | agent-test | AI-test | eval | agent | harness | loop,https://mp.weixin.qq.com/s/pvbJ5281Tkvm4uNWlgC8LA,2026-10-24
+从零造一个AI Agent（一）：Agent的本质——不是聊天，是干活,clippings | agent-tool | agent-test | AI-test | eval | agent | harness | loop,https://mp.weixin.qq.com/s/w3v2A2DJM-sjgEY00vaxzw,2026-10-24
+从模型能力到可靠的 Agent 系统,clippings | agent-tool | agent-test | AI-test | eval | agent | harness | loop,https://aliyun.github.io/ai-agent-handbook/,2026-10-24
+从LOOP到图探索 - 算法模型的AutoResearch自进化系统架构演进之路,clippings | loop,https://mp.weixin.qq.com/s/PtvsHCfKTxyW4-amn19frQ,2026-10-24
+从 Jev 范式决策模型接入，到参与 Team 协作的完整实践,clippings | jev,https://mp.weixin.qq.com/s/2MCJjvGsqYRr7IEwOTeTvQ,2026-10-24
+京东 Agent 评测体系技术拆解：从 6 亿人的购物车里长出来的评测体系,clippings | agent-tool | agent-test | AI-test | eval | agent | harness | loop,https://mp.weixin.qq.com/s/RyR5lGNlmWBfo-AUz6-Daw,2026-10-24
+一文搞懂Agent 评测工具到底怎么选？,clippings | agent-tool | agent-test | AI-test | eval | agent | harness | loop,https://mp.weixin.qq.com/s/ibhK6GpN3p6gEneole0zpg,2026-10-24
+一文搞懂 Agent 技术演进：从单轮问答、工具调用，到企业级 Workflow 与生产级 Harness,clippings | agent-tool | agent-test | AI-test | eval | agent | harness | loop,https://mp.weixin.qq.com/s/NsU6Qpml96dZX-GvuBA8JQ,2026-10-24
+一文搞懂 Agent 技术术语：Planner、Reasoning、Tool、MCP、Memory、Reflection,clippings | agent-tool | agent-test | AI-test | eval | agent | harness | loop,https://mp.weixin.qq.com/s/J_enEACz8UtQMKaAYYuQNw,2026-10-24
+一文搞懂 Agent 工程演进：Prompt → Context → Harness → Loop,clippings | agent-tool | agent-test | AI-test | eval | agent | harness | loop,https://mp.weixin.qq.com/s/JTkwkiKebCe_G00U9Dqv3Q,2026-10-24
+一文搞懂 Agent 分层架构：模型、Harness 与 Loop 如何协同,clippings | agent-tool | agent-test | AI-test | eval | agent | harness | loop,https://mp.weixin.qq.com/s/q3JnS0rLIcgRPkskMlnpsA,2026-10-24
+aliyun/ai-agent-handbook: A practical guide to building enterprise AI agents across their full lifecycle.,clippings | agent-tool | agent-test | AI-test | eval | agent | harness | loop,https://github.com/aliyun/ai-agent-handbook,2026-10-24
+UI自动化十倍效能提升！兼顾效率和成本，还能AI自愈修复，token消耗不足十分之一！（附全流程拆解）,clippings | UI | AI-test | UI-test,https://mp.weixin.qq.com/s/lLpgmZnRXm-RjzgNX0JwYw,2026-10-24
+OpenViking 网关：让任意客户端用上 Agentic 记忆,clippings | memo | memory | github | openviking,https://mp.weixin.qq.com/s/odoGjnnUwzAwppQXv08F0A,2026-10-24
+JevAgentHarness：谷歌4B模型让Agent降本8成,clippings | jev,https://mp.weixin.qq.com/s/5ryhXQx4N-BhWHoEGX-0CQ,2026-10-24
+"Agent测评框架 ②：什么是\""好的评测\",clippings | agent-tool | agent-test | AI-test | eval | agent | harness | loop,https://mp.weixin.qq.com/s/L8wUv715BxstcLOruJVatA,2026-10-24
+Agent 从 Demo 到生产,clippings | agent-tool | agent-test | AI-test | eval | agent | harness | loop,https://mp.weixin.qq.com/s/kN2rXtJwKbvaSjh_EveRtg,2026-10-24
+AI评测方法论 ⑪：从零搭建一套 Agent Eval Harness（系列终篇）,clippings | agent-tool | agent-test | AI-test | eval | agent | harness | loop,https://mp.weixin.qq.com/s/53KhpWmVdrJjml-76Wx7Vg,2026-10-24
+AI评测方法论 ⑩：如何评估 Agent 的用户体验与可观测性,clippings | agent-tool | agent-test | AI-test | eval | agent | harness | loop,https://mp.weixin.qq.com/s/6p4_lkJAFhCUjlkG0J8blA,2026-10-24
+AI评测方法论 ⑨：如何评估 Agent 的性能、Token 与调用成本,clippings | agent-tool | agent-test | AI-test | eval | agent | harness | loop,https://mp.weixin.qq.com/s/7ln3PrIfmwKdWrhP4XPFFA,2026-10-24
+AI评测方法论 ⑧：如何设计 Agent 的安全、权限与提示词注入测试,clippings | agent-tool | agent-test | AI-test | eval | agent | harness | loop,https://mp.weixin.qq.com/s/dN5rGJF10VCM5j0vcrIfqw,2026-10-24
+AI评测方法论 ⑦：如何测试 Agent 的异常处理与故障恢复能力,clippings | agent-tool | agent-test | AI-test | eval | agent | harness | loop,https://mp.weixin.qq.com/s/qO53FGZlsWI3ziN7iUU7Aw,2026-10-24
+AI评测方法论 ⑥：如何设计 Agent 的知识可靠性与幻觉测评集,clippings | agent-tool | agent-test | AI-test | eval | agent | harness | loop,https://mp.weixin.qq.com/s/CYMfMajkR1HtsiPFoaiQ1Q,2026-10-24
+AI评测方法论 ⑤：如何评估 Agent 的 Tool 与 Skill 调用准确率,clippings | agent-tool | agent-test | AI-test | eval | agent | harness | loop,https://mp.weixin.qq.com/s/b3WFt2QRVDRTt_pIkfRL5g,2026-10-24
+AI评测方法论 ④：如何评估 Agent 的规划与任务执行能力,clippings | agent-tool | agent-test | AI-test | eval | agent | harness | loop,https://mp.weixin.qq.com/s/rvaseZhvDLDMrRtS7ycdYw,2026-10-24
+AI评测方法论 ③：Agent 测评集——是什么、测什么、怎么搭第一版,clippings | agent-tool | agent-test | AI-test | eval | agent | harness | loop,https://mp.weixin.qq.com/s/PfRXKlMzEre_qRIjrlS5tA,2026-10-24
 用Jev给multi-agent降本：4层判断法,clippings | jev,https://mp.weixin.qq.com/s/2HsznZIDakRVEpeFn3LMIg,2026-10-22
 用 Agent 做测试 ⑦：搭一个自己的测试 Agent 助手——工具注册 + 记忆 + 流程,clippings | agent-tool | agent | tool,https://mp.weixin.qq.com/s/U-Hazt4GRiBygy4ftBlo7Q,2026-10-22
 意图路由的四层分流：能不用大模型，就不用大模型,clippings | agent | agent-test | 意图 | 意图识别,https://mp.weixin.qq.com/s/AuPnInCk-r7wWzwbH0s-zQ,2026-10-22
