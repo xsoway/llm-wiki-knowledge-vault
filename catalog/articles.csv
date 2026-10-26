@@ -1,5 +1,19 @@
 title,tags,source,created
+许愿式编程上线前，把这段话复制给你的AI,clippings | skill | AI-code,https://mp.weixin.qq.com/s/RURNTQi-DJ2WNcvyF-ZsDA,2026-10-26
+知识正在被榨成汁,clippings | AI-认知 | skill,https://mp.weixin.qq.com/s/QBYMRzRbAIfZpcMX1yDQTg,2026-10-26
+两个理发店,clippings | AI-认知,https://mp.weixin.qq.com/s/g9Ss90D7pSEy3qRQRiJ0cA,2026-10-26
+一个开源的解压缩工具，让你不用腾地方也能把压缩包完整解开，断了解、解了断都能续上。,clippings | github | tool | AI-tool,https://mp.weixin.qq.com/s/0Ch12c25tBT7r_jnyRaQEw,2026-10-26
+higress-group/HiRoute: Make Codex and Claude Code subscriptions go further: a local model router that gives routine agent work to economical models and keeps your strongest model for the hard parts.,clippings | AI-tool | github | tool,https://github.com/higress-group/HiRoute,2026-10-26
+braintrustdata/autoevals: AutoEvals is a tool for quickly and easily evaluating AI model outputs using best practices.,clippings | skill | agent-test | eval | agent,https://github.com/braintrustdata/autoevals,2026-10-26
+OpenAI Evals技术拆解：Agent评测的入门教科书,clippings | agent-test | agent | eval,https://mp.weixin.qq.com/s/_m7x5KPazF5jQX9z8ew9xg,2026-10-26
+Langfuse Eval：Agent 评测原理与落地实践,clippings | eval | langfuse | agent-test | agent,https://mp.weixin.qq.com/s/OHDxK9E-cv2rZrWgHOlf-g,2026-10-26
+Claude Code极简入门：3条铁律让你告别代码屎山,clippings | skill | code,https://mp.weixin.qq.com/s/jQRB9B9Nt0-_5QPgq4_6TA,2026-10-26
+Agent 双轨评测3步搭起来，避免上线就失控,clippings | agent | agent-test | eval,https://mp.weixin.qq.com/s/2nyBMMi-82BwOBKF6yst1A,2026-10-26
+AI Agent 数据飞轮：让每个 Bad Case 自动长成资产,clippings | agent-test | bug | case | eval | agent,https://mp.weixin.qq.com/s/LNuVNow63FTwls8RJZhM9Q,2026-10-26
+10 个让终端像超级能力一样强大的 CLI 工具,clippings | cli,https://mp.weixin.qq.com/s/LhB2QtIopEA4rF1YivuhRw,2026-10-26
+10 个真正改变程序员终端工作流的 CLI 工具,clippings | cli,https://mp.weixin.qq.com/s/LdGE8cy742q8URC5peL1gw,2026-10-26
 快速入门 | Zed 代码编辑器文档，Zed 中文网,clippings | zed,https://zedhub.org/,2026-10-25
+open-wxa/wxa-runner: 在浏览器中用微信官方基础库运行小程序，支持 Chrome DevTools 调试与 Playwright E2E 测试,clippings | UI-test | UI | e2e | 小程序 | AI-test,https://github.com/open-wxa/wxa-runner,2026-10-25
 Release Zed Globalization zh-CN v1.25.3,clippings | zed,https://github.com/x6nux/zed-globalization/releases/tag/v1.25.3,2026-10-25
 用 Agent 做测试 ⑤：失败日志的自动判读——bug、环境、脚本问题，一条条分清,clippings | agent-tool | agent-test | AI-test | eval,https://mp.weixin.qq.com/s/CyMkCQ-LQ5ED6dw8Wa6Hhw,2026-10-24
 用 Agent 做测试 ④：让 Agent 写自动化——从 0 到能跑，怎么验证它写的代码是对的,clippings | agent-tool | agent-test | AI-test | eval | agent,https://mp.weixin.qq.com/s/AdtkTbmA_CEaJpuOZQSDyg,2026-10-24
