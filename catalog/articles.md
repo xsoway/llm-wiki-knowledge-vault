@@ -4,6 +4,24 @@
 
 | 标题 | 标签 | 原文链接 | 收藏时间 |
 | --- | --- | --- | --- |
+| 终端里的 Pi， 怎样变成自己的 AI 工具？ | clippings \| pi \| agent | [打开原文](https://mp.weixin.qq.com/s/nzTloMY8nc2FVQaB9mWlbg) | 2026-10-27 |
+| 用 Pi 重构一个真实项目：一次全程复盘 | clippings \| pi | [打开原文](https://mp.weixin.qq.com/s/o6ttky7xByfP_0i9HKojCw) | 2026-10-27 |
+| 推荐5个AI画架构图的神级skill | clippings \| skill \| github \| html | [打开原文](https://mp.weixin.qq.com/s/RshQZMa_cPZtj4SnPJu7LA) | 2026-10-27 |
+| 如何避免 LLM 裁判的四种偏见 | clippings \| agent \| agent-test \| eval \| judge | [打开原文](https://mp.weixin.qq.com/s/6lQ2UAQ8tiUQQWho44v5IA) | 2026-10-27 |
+| 天猫数字员工（效能篇）- 多角色场景下的 AI 研发流转效能分析 | clippings \| pm \| prd | [打开原文](https://mp.weixin.qq.com/s/G62bCiHf1rkhKvZIsijEMw) | 2026-10-27 |
+| 你的Personal Agent 如何真正跑起来？Agent实战指南 | clippings \| agent \| p-agent \| personal-agent | [打开原文](https://mp.weixin.qq.com/s/Nh-uiZ4N5C1qO9Uf9Im4bg) | 2026-10-27 |
+| oraios/serena: A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent | clippings \| codex \| github | [打开原文](https://github.com/oraios/serena) | 2026-10-27 |
+| kill -9之后，Agent还能继续吗？实测 Pi的三种运行方式 | clippings \| pi | [打开原文](https://mp.weixin.qq.com/s/2MFag0YLZJpqHv16nkW23g) | 2026-10-27 |
+| claude-howto/zh/README.md at main | clippings \| cc \| claude \| github | [打开原文](https://github.com/luongnv89/claude-howto/blob/main/zh/README.md) | 2026-10-27 |
+| better-harness/README.zh-CN.md at main | clippings \| harness \| github \| agent | [打开原文](https://github.com/QoderAI/better-harness/blob/main/README.zh-CN.md) | 2026-10-27 |
+| Pi实战 17：把 Pi 打造成 Claude Code——插件清单 + 配置全流程 | clippings \| pi | [打开原文](https://mp.weixin.qq.com/s/5kV4tFLlVE3Ov_lrm_dJZg) | 2026-10-27 |
+| Pi 编程 Agent 热门插件推荐：7 个装上就能开挂的扩展 | clippings \| pi | [打开原文](https://mp.weixin.qq.com/s/-0v4wOy4-uNwhyiNK9mMvA) | 2026-10-27 |
+| Pi 桌面端上手指南：接上终端里的会话（从\\"终端里看 Pi 太累\\"到\\"窗口里接着用\\"） | clippings \| pi \| cli | [打开原文](https://mp.weixin.qq.com/s/Q0ov-q7E-os5rBzZV6NZJg) | 2026-10-27 |
+| Pi 工作流自动化：把它当批处理引擎用 | clippings \| pi | [打开原文](https://mp.weixin.qq.com/s/lStGu9uP92a9fQZZW6M3Aw) | 2026-10-27 |
+| Kero：为智能体编程而生的终端 | clippings \| cli \| github \| AI-tool | [打开原文](https://mp.weixin.qq.com/s/XtST6vaJWX2rmJnpmp43aA) | 2026-10-27 |
+| GitHub 3.2万 Star，又一款开源的 Agent 记忆系统火出圈了 | clippings \| mem \| memory \| agent \| github | [打开原文](https://mp.weixin.qq.com/s/BqT6TtcFetEikgpqyBygfw) | 2026-10-27 |
+| Codex、Pi、OpenCode、DeepSeek Harness 深度体验后的使用心得 | clippings \| codex \| pi \| harness \| dsh \| opencode | [打开原文](https://mp.weixin.qq.com/s/wTEr6ND4f_sZxkw2QpCr_g) | 2026-10-27 |
+| AI SDK：别拿真实模型反复试，把应用处理逻辑先测稳 | clippings \| agent \| agent-test \| eval \| sdk | [打开原文](https://mp.weixin.qq.com/s/O9ju3LsikFVeuRxDpKU9Gw) | 2026-10-27 |
 | 许愿式编程上线前，把这段话复制给你的AI | clippings \| skill \| AI-code | [打开原文](https://mp.weixin.qq.com/s/RURNTQi-DJ2WNcvyF-ZsDA) | 2026-10-26 |
 | 知识正在被榨成汁 | clippings \| AI-认知 \| skill | [打开原文](https://mp.weixin.qq.com/s/QBYMRzRbAIfZpcMX1yDQTg) | 2026-10-26 |
 | 两个理发店 | clippings \| AI-认知 | [打开原文](https://mp.weixin.qq.com/s/g9Ss90D7pSEy3qRQRiJ0cA) | 2026-10-26 |
