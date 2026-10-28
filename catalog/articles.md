@@ -4,6 +4,9 @@
 
 | 标题 | 标签 | 原文链接 | 收藏时间 |
 | --- | --- | --- | --- |
+| 深夜看本体语义层用于Agent查数：AutoOntology开源项目的3大点观察 | clippings \| data-agent \| eval \| bi \| text2sql \| data | [打开原文](https://mp.weixin.qq.com/s/IhX85Ahg6dpFZXwYo_MEEA) | 2026-10-28 |
+| 接口自动化的「灵魂」：让机器自己看懂上下游依赖 | clippings \| api \| api-test \| AI-test | [打开原文](https://mp.weixin.qq.com/s/s-T6GyEHFyOIAsko9A_jAQ) | 2026-10-28 |
+| 夯爆了！分享几个我在用的，基于业务场景接口串联测试Skill ！ | clippings \| api \| AI-test \| api-test | [打开原文](https://mp.weixin.qq.com/s/U4mc_3aVkx57ETyo2c5Uaw) | 2026-10-28 |
 | 终端里的 Pi， 怎样变成自己的 AI 工具？ | clippings \| pi \| agent | [打开原文](https://mp.weixin.qq.com/s/nzTloMY8nc2FVQaB9mWlbg) | 2026-10-27 |
 | 用 Pi 重构一个真实项目：一次全程复盘 | clippings \| pi | [打开原文](https://mp.weixin.qq.com/s/o6ttky7xByfP_0i9HKojCw) | 2026-10-27 |
 | 推荐5个AI画架构图的神级skill | clippings \| skill \| github \| html | [打开原文](https://mp.weixin.qq.com/s/RshQZMa_cPZtj4SnPJu7LA) | 2026-10-27 |
