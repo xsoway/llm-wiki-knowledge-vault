@@ -1,7 +1,34 @@
 title,tags,source,created
+拆解爆火的 JEV（下）：在 Agent 系统中的 8 类典型应用场景。,clippings | jev,https://mp.weixin.qq.com/s/AUA_MamZECbBQzAq7f8m7A,2026-10-29
+告别AI黑盒：Prompt、Tool Call、Trace、Token全链路可观测实战,clippings | agent-test | langfuse | eval | agent,https://mp.weixin.qq.com/s/w--fEGHzsdOYZy8ul9RzqA,2026-10-29
+不同Harness的Agent Loop怎么做？Claude Code、Codex等6套方案详解,clippings | agentloop | loop | agent | harness,https://mp.weixin.qq.com/s/GryGhL7SLCPwDQF0VjsPeg,2026-10-29
+一键生成 YAML 用例：从抓包到 CI 的最后一公里,clippings | yaml | api | api-test | AI-test,https://mp.weixin.qq.com/s/1cf-kFb4UeVhSS4qznjyOA,2026-10-29
+unreallabsai/unreal-agent：异步优先代理框架 --- unreallabsai/unreal-agent: Async-first agent harness,clippings | agent | github | agent框架,https://github.com/unreallabsai/unreal-agent,2026-10-29
+Qoder × AgentLoop：智能体规模化应用，敏感数据保护如何跟上？,clippings | agentloop | loop | harness | agent,https://mp.weixin.qq.com/s/pTUDmmQ8OIUjNgH5xy9FMQ,2026-10-29
+OpenAI Sandbox Agents 深度解析：让 Agent 拥有工作区、执行与长期记忆,clippings | openai | sanbox | agent,https://mp.weixin.qq.com/s/la145YwP7vUUsEb_FejWcA,2026-10-29
+AI问数架构详解,clippings | bi | text2sql | 问数 | data-agent,https://mp.weixin.qq.com/s/jcgt-cN6XdD79461NEG6kw,2026-10-29
+AI 测试工作台，测试人自用提效神器来啦,clippings | AI-test | agent,https://mp.weixin.qq.com/s/ThNv9vCocChVOuO5fAJ7ZQ,2026-10-29
+4 款评测框架横评：选错等于白干,clippings | agent-test | eval | agent,https://mp.weixin.qq.com/s/DQT0qDULpqEzlGs22pufEQ,2026-10-29
+释放 Pi 全部潜力：扩展开发与分发实战,clippings | pi,https://mp.weixin.qq.com/s/xVHlkWRyD6xiFVvzgZ8V1w,2026-10-28
+用 Opik 可视化 Agent 执行图：让复杂流程一目了然,clippings | agent-test | eval | agent,https://mp.weixin.qq.com/s/QREyPgxARHVWGar0ZIFSqw,2026-10-28
 深夜看本体语义层用于Agent查数：AutoOntology开源项目的3大点观察,clippings | data-agent | eval | bi | text2sql | data,https://mp.weixin.qq.com/s/IhX85Ahg6dpFZXwYo_MEEA,2026-10-28
 接口自动化的「灵魂」：让机器自己看懂上下游依赖,clippings | api | api-test | AI-test,https://mp.weixin.qq.com/s/s-T6GyEHFyOIAsko9A_jAQ,2026-10-28
+把Bug分析路径固化成Skill后，AI带我一步步锁定根因，90%问题不用再靠猜（附完整模板）,clippings | bug | skill | AI-test,https://mp.weixin.qq.com/s/UBEZZTZwPal_YX0vGQw55w,2026-10-28
+开源小工具：给终端装了一片星空，顺便教它阴阳怪气,clippings | cli | ghostty,https://mp.weixin.qq.com/s/VMsL9riOCvBcslfecUEfXQ,2026-10-28
 夯爆了！分享几个我在用的，基于业务场景接口串联测试Skill ！,clippings | api | AI-test | api-test,https://mp.weixin.qq.com/s/U4mc_3aVkx57ETyo2c5Uaw,2026-10-28
+做一套完美的自我进化个人智能系统,clippings | agent | agent-test | eval | harness,https://mp.weixin.qq.com/s/1HLd9bAXaEFa-25JQu3Ijw,2026-10-28
+以测破难，迭代精进！AI智能问答项目攻坚之路,clippings | agent-test | eval | data-agent | bi,https://mp.weixin.qq.com/s/hYPhGWWpeQqiCcco3m1V5A,2026-10-28
+starfield-terminal/README.zh-CN.md at main,clippings | cli | ghostty,https://github.com/yimleunggggg/starfield-terminal/blob/main/README.zh-CN.md,2026-10-28
+Starship: Cross-Shell Prompt,clippings | cli | ghostty,https://starship.rs/,2026-10-28
+Pi 扩展开发完全手册：事件、工具、UI 到分发的系统性指南,clippings | pi,https://mp.weixin.qq.com/s/mSktnyybipOU89f9lW5_nw,2026-10-28
+Pi 实用技巧系列（十一）：API 与后端开发——用 api-design、pi-web-access、supi 做接口设计与外部集成,clippings | pi,https://mp.weixin.qq.com/s/Qv7XzvjR0XB4aTN7LRIP6w,2026-10-28
+Pi 二次开发这件事，一篇讲透：5 层定制，把极简 Agent 变成你自己的产品,clippings | pi,https://mp.weixin.qq.com/s/3XcWGXiMmyNVCABTgfX6UQ,2026-10-28
+Jev发布一周，社区已经玩出了这些神级项目,clippings | jev,https://mp.weixin.qq.com/s/QzMjkzsjLP4us_O5S6nEww,2026-10-28
+Jev 实战：为AI工作流引入轻量决策层 x10倍提速｜得物技术,clippings | jev,https://mp.weixin.qq.com/s/FHOMmXxMT4pbebkGR2iVyA,2026-10-28
+Agent开发：13 · 评估（Evals）与可观测性,clippings | agent-test | eval | agent,https://mp.weixin.qq.com/s/zzeIp6a3J2PakykUz21gpQ,2026-10-28
+Agent 能跑完，不等于跑对了：从 Trace 到 Eval，建立一套观测闭环,clippings | agent-test | eval | trace | agent,https://mp.weixin.qq.com/s/P425675XXOLkzFh2cgbkpQ,2026-10-28
+AI 测试提效-让编码 Agent 自己跑回归：三个字段，缺一个就得人接,clippings | agent-test | eval | agent | api | api-test,https://mp.weixin.qq.com/s/aCfJLILctjNRBKCCFKWTBQ,2026-10-28
+AI 出错时不会报错：Agent 追踪、链路调试与可观测，一次讲透,clippings | agent-test | eval | agent,https://mp.weixin.qq.com/s/C_kqz6rVhkKZoyKtVvYwyQ,2026-10-28
 终端里的 Pi， 怎样变成自己的 AI 工具？,clippings | pi | agent,https://mp.weixin.qq.com/s/nzTloMY8nc2FVQaB9mWlbg,2026-10-27
 用 Pi 重构一个真实项目：一次全程复盘,clippings | pi,https://mp.weixin.qq.com/s/o6ttky7xByfP_0i9HKojCw,2026-10-27
 推荐5个AI画架构图的神级skill,clippings | skill | github | html,https://mp.weixin.qq.com/s/RshQZMa_cPZtj4SnPJu7LA,2026-10-27
