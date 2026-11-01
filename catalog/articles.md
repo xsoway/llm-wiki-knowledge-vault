@@ -9,16 +9,21 @@
 | 评测集建好了，怎么真正用起来（四） | clippings \| datasets \| data-case \| eval \| agent-test | [打开原文](https://mp.weixin.qq.com/s/LvvFNSjn3-R6QUyPdZPYAA) | 2026-10-31 |
 | 评测集不版本化，3 次回滚全靠猜 | clippings \| datasets \| data-case \| eval \| agent-test | [打开原文](https://mp.weixin.qq.com/s/sYGieW2XKnBsUSGnVMiyOQ) | 2026-10-31 |
 | 评测专题——怎么构建大模型评测体系？ | clippings \| datasets \| data-case \| eval \| agent-test | [打开原文](https://mp.weixin.qq.com/s/agUojUW3DisbGf8r-SViJA) | 2026-10-31 |
+| 让公众号选题源源不断的3个实用方法 | clippings \| AI-认知 | [打开原文](https://mp.weixin.qq.com/s/CIYaT7YFG2DiLl408S65kg) | 2026-10-31 |
 | 自动化评测的九九归一——评测agent | clippings \| datasets \| data-case \| eval \| agent-test | [打开原文](https://mp.weixin.qq.com/s/5ytev_RLKutH9S6mgmMQpw) | 2026-10-31 |
+| 用 Agent 做测试 ⑥：探索式测试——让 Agent 自己去逛系统，能发现什么、会漏什么 | clippings \| agent-test \| eval | [打开原文](https://mp.weixin.qq.com/s/5GXL9h924bvNDKvO-gNPyw) | 2026-10-31 |
+| 最小 Agent 实战 6：Agent 可观测体系，日志、指标、链路追踪、告警与成本监控 | clippings \| agent-test \| eval \| traceid | [打开原文](https://mp.weixin.qq.com/s/k-SxnjuGDhgTeUxWBLDYeQ) | 2026-10-31 |
 | 智能体测评数据集设计最佳实践(含源码) | clippings \| datasets \| data-case \| eval \| agent-test | [打开原文](https://mp.weixin.qq.com/s/XC8fBMLL8swVwC4oQU_m6g) | 2026-10-31 |
 | 我的SDD-Skill-V2 - 飞书云文档 | clippings \| datasets \| data-case \| eval \| agent-test | [打开原文](https://ccnz3jgnolv7.feishu.cn/wiki/PQEywarUFiB33ckhVTkcMh7AnMh) | 2026-10-31 |
 | 我常用的三个 Pi Agent 拓展：多窗口协作、代码诊断和联网搜索 | clippings \| pi | [打开原文](https://mp.weixin.qq.com/s/xjbgQJal2fF1v4EQU2-nJw) | 2026-10-31 |
 | 干货｜评测也很酷，数据智能体（Data Agent）自动化评测的三层框架与实战 | clippings \| datasets \| data-case \| eval \| agent-test | [打开原文](https://mp.weixin.qq.com/s/Vgz0whGFXSsqKyWG6M7OmA) | 2026-10-31 |
 | 大模型能力评估、测试平台开源！提供测试集管理、自动化测试引擎、AI 评分模块、可视化报告和版本对比。 | clippings \| clippings \| datasets \| data-case \| eval \| agent-test | [打开原文](https://mp.weixin.qq.com/s/KUAOc0xw7Kblq9JqlF1tPQ) | 2026-10-31 |
 | 别再手写评测框架了——这次我直接给你一个能跑的！Vue3 + FastAPI + Harness，评测集 / 指标 / 评估器 / 流水线 / 报告全链路可演示 | clippings \| datasets \| data-case \| eval \| agent-test | [打开原文](https://mp.weixin.qq.com/s/_SVbVAETPVf22zgdfiTfBg) | 2026-10-31 |
+| 一文搞懂 Agent 知识库：RAG、GraphRAG、LLM-Wiki、PageIndex 与 Ontology | clippings \| rag \| llm-wiki | [打开原文](https://mp.weixin.qq.com/s/jVL2WEnvPLL3vbw-uxSuZA) | 2026-10-31 |
 | 一套 Agent 评测集怎么搭：三件用例、四件制度 | clippings \| datasets \| data-case \| eval \| agent-test | [打开原文](https://mp.weixin.qq.com/s/s4vQ4NMZih3ef6aWpmIw6Q) | 2026-10-31 |
 | 【评测第三节】评测集建设：数据是评测的护城河 | clippings \| datasets \| data-case \| eval \| agent-test | [打开原文](https://mp.weixin.qq.com/s/w1U7JswGJ7GspRPgxq2ftA) | 2026-10-31 |
 | OsgEarth For GIS Server Agent - 飞书云文档 | clippings \| datasets \| data-case \| eval \| agent-test | [打开原文](https://ccnz3jgnolv7.feishu.cn/wiki/UqFWwyLE6isGVPkVz1kcr6NQn3f) | 2026-10-31 |
+| Jev 在 Agent 应用里的十大用法 | clippings \| jev | [打开原文](https://mp.weixin.qq.com/s/Z_EyHAgRt0ojxw1iW70g4g) | 2026-10-31 |
 | 聊聊GPT和Claude的性格差异。 | clippings \| AI认知 | [打开原文](https://mp.weixin.qq.com/s/jN5WcKbaqJLropuCTSx_gw) | 2026-10-30 |
 | 用了五个月，我把 Pi 配成了自己的日常工具 | clippings \| pi | [打开原文](https://mp.weixin.qq.com/s/crxwdB3zkXtdLHCiXwaR-Q) | 2026-10-30 |
 | 我终于找到了最适合玩AI的终端——cmux完整教程 | clippings \| cmux | [打开原文](https://mp.weixin.qq.com/s/yHdg8ZVE3hD-J13F7edTKg) | 2026-10-30 |
