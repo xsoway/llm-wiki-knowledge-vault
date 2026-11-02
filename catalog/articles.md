@@ -4,6 +4,10 @@
 
 | 标题 | 标签 | 原文链接 | 收藏时间 |
 | --- | --- | --- | --- |
+| 评测工程LLM裁判占6成，成本如何降 | clippings \| agent-test \| eval \| agent | [打开原文](https://mp.weixin.qq.com/s/_kRvB0f4c450A9rkg-1Wsg) | 2026-11-02 |
+| 拼多多三面实录：为什么Code Agent 用 ReAct范式，不用 Plan-Execute、Multi-Agent、CoT、ReWOO、LLMCompiler？ | clippings \| code-agent \| react \| agent | [打开原文](https://mp.weixin.qq.com/s/vs8i-ZL9zfQxs6_Cs2Anxg) | 2026-11-02 |
+| 京东二面被问：为什么用Jev这种决策模型，传统的Bert模型不能做决策吗？这不就是个概念吗？我愣了一下，不知道怎么回。 | clippings \| jev | [打开原文](https://mp.weixin.qq.com/s/1nwyHn51i3C-riTegzf4mw) | 2026-11-02 |
+| AI Agent 持续工作的底层引擎：Agent Runtime -- Loop、Context、Memory与Checkpoint | clippings \| harness \| loop \| mem \| agent | [打开原文](https://mp.weixin.qq.com/s/xqZeKVG-ymAAfZW2FJFDxQ) | 2026-11-02 |
 | 面向业务落地的AI产品评测体系设计与平台实现 | clippings \| datasets \| data-case \| eval \| agent-test | [打开原文](https://mp.weixin.qq.com/s/vwGjdNkz-hktHXWZ3MjyDA) | 2026-10-31 |
 | 货拉拉业务 Agent 评测平台的工程实践与深度思考 | clippings \| datasets \| data-case \| eval \| agent-test | [打开原文](https://mp.weixin.qq.com/s/KnPWPfb6YEKmbGNgLniAMg) | 2026-10-31 |
 | 评测集建好了，怎么真正用起来（四） | clippings \| datasets \| data-case \| eval \| agent-test | [打开原文](https://mp.weixin.qq.com/s/LvvFNSjn3-R6QUyPdZPYAA) | 2026-10-31 |
