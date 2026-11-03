@@ -4,6 +4,11 @@
 
 | 标题 | 标签 | 原文链接 | 收藏时间 |
 | --- | --- | --- | --- |
+| 让大模型调用规则校验器，测试用例生成后如何自动检查？ | clippings \| agent \| agent-test \| eval | [打开原文](https://mp.weixin.qq.com/s/vi2AzSgiVFMPHq4SrUYe4g) | 2026-11-03 |
+| 关于智能体评估（Agent Evals）最常见的那些问题 | clippings \| agent-eval \| eval \| agent-test \| agent | [打开原文](https://mp.weixin.qq.com/s/cAXN6oNJ9LCEpa7NHardJA) | 2026-11-03 |
+| 公众号排版 API、CLI 与 Agent Skill | clippings \| wechat \| 公众号 \| github \| skill | [打开原文](https://www.md2wechat.cn/) | 2026-11-03 |
+| mu源码阅读：agent 的流程决定，交给一个小模型当裁判 | clippings \| mu \| jev | [打开原文](https://mp.weixin.qq.com/s/nlxQTThHYbjPbS37f79wxA) | 2026-11-03 |
+| eagleking (qatech) | clippings \| AI-test \| github | [打开原文](https://gitee.com/qatech) | 2026-11-03 |
 | 评测工程LLM裁判占6成，成本如何降 | clippings \| agent-test \| eval \| agent | [打开原文](https://mp.weixin.qq.com/s/_kRvB0f4c450A9rkg-1Wsg) | 2026-11-02 |
 | 拼多多三面实录：为什么Code Agent 用 ReAct范式，不用 Plan-Execute、Multi-Agent、CoT、ReWOO、LLMCompiler？ | clippings \| code-agent \| react \| agent | [打开原文](https://mp.weixin.qq.com/s/vs8i-ZL9zfQxs6_Cs2Anxg) | 2026-11-02 |
 | 京东二面被问：为什么用Jev这种决策模型，传统的Bert模型不能做决策吗？这不就是个概念吗？我愣了一下，不知道怎么回。 | clippings \| jev | [打开原文](https://mp.weixin.qq.com/s/1nwyHn51i3C-riTegzf4mw) | 2026-11-02 |
