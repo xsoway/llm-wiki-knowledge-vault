@@ -1,9 +1,59 @@
 title,tags,source,created
+自己动手做一个 Jev：100% 本地运行的 LLM 决策引擎,clippings | jev,https://mp.weixin.qq.com/s/OMcb7TXn6o30e9TcsZHe0A,2026-11-04
+梁文锋再次成为梁圣！DeepSeek开源Super-agent，人类内存不足成最大短板,clippings | dsh | super-agent,https://mp.weixin.qq.com/s/w95o_xBqx-xqlgVOgk19MQ,2026-11-04
+手把手搭建你的  公众号写作工作流：从选题到发布,clippings | wechat | 公众号,https://mp.weixin.qq.com/s/DovcJFAIEuQzKshvk4zR_Q,2026-11-04
+从 Pi 中，我领悟了 Agent Loop 的绝对奥义,clippings | pi | agentloop | loop,https://mp.weixin.qq.com/s/cA9mOSW3C6kSyqiqdDfbiQ,2026-11-04
+为什么Agent需要Ontology？,clippings | Ontology,https://mp.weixin.qq.com/s/F7rA893-5fyQfHBCuHatvA,2026-11-04
+wangzan101/wechat-radar: 微信聊天情报看板：聚合群聊信号、话题、链接和趋势,clippings | wechat | github,https://github.com/wangzan101/wechat-radar,2026-11-04
+Mika/docs/readme/README.zh-CN.md at main,clippings | UI | AI-test | github | apk,https://github.com/wangzan101/Mika/blob/main/docs/readme/README.zh-CN.md,2026-11-04
+DeepSeek 的 Super-agent 设计，和我们的工程实践,clippings | dsh | super-agent,https://mp.weixin.qq.com/s/0g3hvgr6QNXezjZ5GWIrTw,2026-11-04
+Agent可观测性与 Evals（评测）：每一步留痕，Agent 才敢上线,clippings | agent | eval | agent-test | trace | 可观测,https://mp.weixin.qq.com/s/iJQ1DFEeqKcu6lhEG8IHFQ,2026-11-04
+AI 生成 HTML 文档：值得收藏的 GitHub 开源项目,clippings | html | skill | github,https://mp.weixin.qq.com/s/KQNsmv_zByWxK03n7qTzUA,2026-11-04
+评测工程基线如何构建,clippings | eval | agent-test | agent,https://mp.weixin.qq.com/s/icpTNTXH9ySKbkSyXb_12w,2026-11-03
 让大模型调用规则校验器，测试用例生成后如何自动检查？,clippings | agent | agent-test | eval,https://mp.weixin.qq.com/s/vi2AzSgiVFMPHq4SrUYe4g,2026-11-03
+装完 Pi 只是开始：两个月冒出来的 5 个工具，最狠的一个来自 JetBrains,clippings | pi,https://mp.weixin.qq.com/s/RGKEUleCEiedANXDNYSYNg,2026-11-03
+被AI带进终端，先研究了半天怎么把它变好看,clippings | cli | ghostty,https://mp.weixin.qq.com/s/XSoXhgY1Zhp6w-PXkhh3fw,2026-11-03
+第五十七课：多Agent系统埋点、指标看板、评测指标体系,clippings | agent | agent-test | eval,https://mp.weixin.qq.com/s/cBpsbnLhSdu1cSYMnPYJzA,2026-11-03
+第三十三课：Agent 自动化评测体系,clippings | agent-test | eval | agent,https://mp.weixin.qq.com/s/YxcBssg3hmoKkpT1MUoMag,2026-11-03
+用 Agent 做测试 ⑨：测 Agent 的框架全景——DeepEval、promptfoo、LangSmith……先挑对工具,clippings | agent | eval | agent-test,https://mp.weixin.qq.com/s/D6GTmIhO7UloS6hTd2sy8w,2026-11-03
+折腾了整整1年，毫无保留地分享一下我这套Agent自动化系统。,clippings | agent | agent-test | eval,https://mp.weixin.qq.com/s/2R9xtPdgYr3kF6L-LGr8aA,2026-11-03
+决策模型Jev + RAG知识库：改变生成之前发生的事情,clippings | jev | rag,https://mp.weixin.qq.com/s/ivTc2HSDe7s6ltpt4M-0Wg,2026-11-03
 关于智能体评估（Agent Evals）最常见的那些问题,clippings | agent-eval | eval | agent-test | agent,https://mp.weixin.qq.com/s/cAXN6oNJ9LCEpa7NHardJA,2026-11-03
+公众号文章可视化编辑器 · 有一云风格,clippings | wechat | 公众号,https://zhuopengzhixu.github.io/wechat-article-studio/,2026-11-03
 公众号排版 API、CLI 与 Agent Skill,clippings | wechat | 公众号 | github | skill,https://www.md2wechat.cn/,2026-11-03
+代码改了测什么（下）：映射表怎么建、AI 怎么执行,clippings | code-review,https://mp.weixin.qq.com/s/_0UPeDj__GO699MDNGuLUg,2026-11-03
+一篇讲透本体（Ontology）：概念、建模、知识图谱与企业AI落地,clippings | ontology,https://mp.weixin.qq.com/s/T-jZBoN1pxXKigxQjypokQ,2026-11-03
+一文讲明白Agent 评测，从任务完成到稳定交付,clippings | agent | eval,https://mp.weixin.qq.com/s/WD7nYDCZ3sTFlWlzNNciug,2026-11-03
+【AI评测-第五节】谁说幻觉不能量化打分？,clippings | eval | agent | judge,https://mp.weixin.qq.com/s/ZsShxIfHIqzyR9Ua5QNGAw,2026-11-03
 mu源码阅读：agent 的流程决定，交给一个小模型当裁判,clippings | mu | jev,https://mp.weixin.qq.com/s/nlxQTThHYbjPbS37f79wxA,2026-11-03
+hongqun/we-article,clippings | wechat | github,https://github.com/hongqun/we-article,2026-11-03
 eagleking (qatech),clippings | AI-test | github,https://gitee.com/qatech,2026-11-03
+TraceVista/README.zh-CN.md at main,clippings | agent | trace,https://github.com/Superone77/TraceVista/blob/main/README.zh-CN.md,2026-11-03
+Pi实战 15：分析代码 & 写代码的利器——插件/技能工具箱,clippings | pi,https://mp.weixin.qq.com/s/2JgLiYrCAJdeJLWd_VqXOw,2026-11-03
+Pi实战 06：日常实战 · 模式,clippings | pi,https://mp.weixin.qq.com/s/H5jMdYhJXR3QxdFBsy9QHA,2026-11-03
+Pico：Kolya带你读懂Pi V2最有价值的部分,clippings | pi,https://mp.weixin.qq.com/s/oSq82Epo7wDJ6JtbYlyDGg,2026-11-03
+Pi 实用技巧系列（十五）：代码库理解与知识图谱——用 Pi（graphify/supi）把读不完的代码变成能提问的架构图,clippings | pi,https://mp.weixin.qq.com/s/3TtNmk0Fgx9CdH6XUzIulg,2026-11-03
+Pi 保姆级教程：7000 字手把手从 0 到 1，把扩展生态一起打通,clippings | pi,https://mp.weixin.qq.com/s/jLDgnYOymoIjrZTduazyyg,2026-11-03
+Pi 三个进阶玩法：数据不进上下文，账单省 44%,clippings | pi,https://mp.weixin.qq.com/s/iQRC9Hs0mY14v8nn4A9vCQ,2026-11-03
+"Nanako0129/sepia: De-AI writing skill for any Agent Skills-compatible agent (77+ via the Skills CLI), with native plugins for Claude Code, Codex, Grok Build, and Antigravity. Narrative-architecture repair for fiction, venue-matched rules for professional prose. Based on StoryScope (arXiv:2604.03136).",clippings | skill | 去AI | AI味,https://github.com/Nanako0129/sepia,2026-11-03
+Jev 应用案例:用 Pi 搭一个有人把关的自定义 Agent Harness,clippings | pi | jev,https://mp.weixin.qq.com/s/5O12krrgwk2wusbX6dnBug,2026-11-03
+Jev AI 的17个应用场景,clippings | jev,https://mp.weixin.qq.com/s/15BxWi3KAA67CVWC65wdAw,2026-11-03
+Jev + LLM：Agent 架构里的新范式,clippings | jev,https://mp.weixin.qq.com/s/JI-24HtoU5GqOmGOhUh7oQ,2026-11-03
+FastAPI+LangGraph+Milvus+ES+Redis+MySQL 企业级智能中台：同一底座，问答走 LangGraph，商城导购为何独立链路,clippings | agent,https://mp.weixin.qq.com/s/B1uEnPRec1qSlLzSw1IwXg,2026-11-03
+Eval 系列 2：rubric 把大模型输出的不确定性确定化,clippings | agent | eval | agent-test | judge | llm-as-a-judge,https://mp.weixin.qq.com/s/X1t_nPpV3ZW-WV4NMeI7fQ,2026-11-03
+Eval 系列 1：AI 评估全景，十种方法和三个轴,clippings | judge | agent-test | eval | agent,https://mp.weixin.qq.com/s?__biz=MzY4MzI2ODMwMg==&mid=2247485838&idx=1&sn=166cc99b25777ce69b1432f027953a1a&chksm=f3b4882fc4c301394389cf56d52a70d0707b7a32b4b8ddcfe7b43125175a49d6a305cd49191d&cur_album_id=4699231292352020482&scene=189#wechat_redirect,2026-11-03
+Chinese-Jev：颜水成团队提出中文 Jev 的数据、训练、评测与量化全链路闭环,clippings | jev,https://mp.weixin.qq.com/s/C9OS7cfw4s5SbuulUq5uyQ,2026-11-03
+Agent写得出代码，写不出测试,clippings | AI-test | agent | eval,https://mp.weixin.qq.com/s/EJ4_zDb_bAnc7P37LMBmvQ,2026-11-03
+Agent 评测数据工厂：从非结构化文档到数据集的自动化生成流水线设计,clippings | agent | datasets | data | eval,https://mp.weixin.qq.com/s/KbJnlb-2C2oun_Jdkrb2Rw,2026-11-03
+Agent 评测实战10: Agent 评测别全塞进 CI：Fast / Slow Suite 与 Delta Gate 怎么设计,clippings | agent-test | eval | agent,https://mp.weixin.qq.com/s/ciyJ8G79IE1oN8BWuLsu9w,2026-11-03
+Agent 可观测性：从 Trace 到任务失败归因——基于 Go、Java、OpenTelem)etry 与 Kubernetes 的生产级设计、实现与验证,clippings | 可观测 | trace | eval | agent-test,https://mp.weixin.qq.com/s/55J0Q-DYuDy3gi0P3VcJAg,2026-11-03
+Agent 可观测性 Tracing,clippings | 可观测 | trace | agent-test | eval,https://mp.weixin.qq.com/s/Qyohj0vVZShWdMM3FcNHcQ,2026-11-03
+AI 评测体系建设（十九）：Prompt 驱动的自动化评测与数据生成,clippings | eval | agent-test | data | datasets | prompt,https://mp.weixin.qq.com/s/TE-6PROJ11-xCIXZ03g9Pw,2026-11-03
+AI 评测体系建设（八）：从 Badcase 到数据进化的闭环实践,clippings | eval | badcase | case | agent-test,https://mp.weixin.qq.com/s/tdYDlZB0SJ7IB-RykGMh_Q,2026-11-03
+AI 评测体系建设（二十）：LLM-as-Judge 与框架设计,clippings | judge | eval | jev | agent-test | agent,https://mp.weixin.qq.com/s/usPDXXmiRCn1TAUxQkRIUg,2026-11-03
+AI Agent可观测性设计,clippings | 可观测 | agent | eval | agent-test | trace,https://mp.weixin.qq.com/s/Jmy_PsDATABc-BYVpK2xGw,2026-11-03
+5 个终端命令行工具: 让你告别 Ctrl-R 和一地鸡毛的配置文件,clippings | cli | 终端,https://mp.weixin.qq.com/s/p3HV5m9MPiHLpZs2tMM6Qw,2026-11-03
+11.7k Star 的 Phoenix：评测分数出来后，谁来检查裁判,clippings | agent | eval | trace,https://mp.weixin.qq.com/s/9lwKbLD1oYi36NX-egMAvg,2026-11-03
 评测工程LLM裁判占6成，成本如何降,clippings | agent-test | eval | agent,https://mp.weixin.qq.com/s/_kRvB0f4c450A9rkg-1Wsg,2026-11-02
 拼多多三面实录：为什么Code Agent 用 ReAct范式，不用 Plan-Execute、Multi-Agent、CoT、ReWOO、LLMCompiler？,clippings | code-agent | react | agent,https://mp.weixin.qq.com/s/vs8i-ZL9zfQxs6_Cs2Anxg,2026-11-02
 京东二面被问：为什么用Jev这种决策模型，传统的Bert模型不能做决策吗？这不就是个概念吗？我愣了一下，不知道怎么回。,clippings | jev,https://mp.weixin.qq.com/s/1nwyHn51i3C-riTegzf4mw,2026-11-02
