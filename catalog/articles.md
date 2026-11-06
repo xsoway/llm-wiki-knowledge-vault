@@ -4,6 +4,18 @@
 
 | 标题 | 标签 | 原文链接 | 收藏时间 |
 | --- | --- | --- | --- |
+| 如何做笔记 3.0 | clippings \| wechat \| AI-认知 | [打开原文](https://mp.weixin.qq.com/s/ACaqC2aqV9b3EYVOeuQL_g) | 2026-11-06 |
+| 用 Agent 做测试 ⑨：测 Agent 的框架全景——DeepEval、promptfoo、LangSmith……先挑对工具 | clippings \| agent \| eval \| 可观测 | [打开原文](https://mp.weixin.qq.com/s/D6GTmIhO7UloS6hTd2sy8w) | 2026-11-05 |
+| 今天看到Github上这10个AI仓库绝了 | clippings \| github | [打开原文](https://mp.weixin.qq.com/s/vsdQCT8FydtEdibgg27rnQ) | 2026-11-05 |
+| 一篇讲透 Agent 评估与可观测性 | clippings \| 可观测 \| trace \| agent-test \| eval \| agent | [打开原文](https://mp.weixin.qq.com/s/EpCyZAQGmh5rm8AiZu8SzA) | 2026-11-05 |
+| xxtdxshine/DM-gzh-cover: 摄影风格公众号封面制作技能：自动选图、自然扩图、中文排版。 \| A Codex skill for photo-based WeChat covers: automatic photo selection, natural outpainting, and Chinese typography. | clippings \| skill \| wechat \| github | [打开原文](https://github.com/xxtdxshine/DM-gzh-cover) | 2026-11-05 |
+| sharkdp/hyperfine: A command-line benchmarking tool | clippings \| AI-test \| skill \| github | [打开原文](https://github.com/sharkdp/hyperfine) | 2026-11-05 |
+| s1dashu/quiet-md: Blazing-fast native notes app for macOS & Windows. Rust + GPUI, local-first, compatible with Feishu/Lark DocxXML. 高性能本地笔记，兼容飞书文档格式。 | clippings \| md \| github | [打开原文](https://github.com/s1dashu/quiet-md) | 2026-11-05 |
+| Wilfred/difftastic: a structural diff that understands syntax 🟥🟩 | clippings \| diff \| AI-test \| github | [打开原文](https://github.com/Wilfred/difftastic) | 2026-11-05 |
+| PrimeIntellect-ai/prime-agent: A self-improving RLM agent for coding workflows and long-running autonomous tasks. | clippings \| agent \| github \| prime | [打开原文](https://github.com/PrimeIntellect-ai/prime-agent) | 2026-11-05 |
+| LC044/TrailSnap: TrailSnap (行影集) \| AI-Powered open-source photo album for travel & life memories.（AI赋能的开源相册工具，珍藏旅行与生活点滴） | clippings \| photo \| github | [打开原文](https://github.com/LC044/TrailSnap) | 2026-11-05 |
+| D4Vinci/Scrapling: 🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev | clippings \| html \| github \| skill | [打开原文](https://github.com/D4Vinci/Scrapling) | 2026-11-05 |
+| Agent可观测性与 Evals（评测）：每一步留痕，Agent 才敢上线 | clippings \| 可观测 \| agent-test \| agent \| eval | [打开原文](https://mp.weixin.qq.com/s/iJQ1DFEeqKcu6lhEG8IHFQ) | 2026-11-05 |
 | AI测试44：需求→用例→自动化，用 Skill 串起来 | clippings \| skill \| AI-test \| prd \| case | [打开原文](https://mp.weixin.qq.com/s/eH-kmWnD6_SHXCBjvaeX4g) | 2026-11-05 |
 | 自己动手做一个 Jev：100% 本地运行的 LLM 决策引擎 | clippings \| jev | [打开原文](https://mp.weixin.qq.com/s/OMcb7TXn6o30e9TcsZHe0A) | 2026-11-04 |
 | 梁文锋再次成为梁圣！DeepSeek开源Super-agent，人类内存不足成最大短板 | clippings \| dsh \| super-agent | [打开原文](https://mp.weixin.qq.com/s/w95o_xBqx-xqlgVOgk19MQ) | 2026-11-04 |
