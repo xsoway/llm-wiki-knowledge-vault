@@ -4,6 +4,7 @@
 
 | 标题 | 标签 | 原文链接 | 收藏时间 |
 | --- | --- | --- | --- |
+| 共建开源新生态！ | clippings \| gihub \| AI-tool \| AI-test | [打开原文](https://code.exmay.com/exmay/cms/article/category/119) | 2026-11-07 |
 | 如何做笔记 3.0 | clippings \| wechat \| AI-认知 | [打开原文](https://mp.weixin.qq.com/s/ACaqC2aqV9b3EYVOeuQL_g) | 2026-11-06 |
 | 用 Agent 做测试 ⑨：测 Agent 的框架全景——DeepEval、promptfoo、LangSmith……先挑对工具 | clippings \| agent \| eval \| 可观测 | [打开原文](https://mp.weixin.qq.com/s/D6GTmIhO7UloS6hTd2sy8w) | 2026-11-05 |
 | 今天看到Github上这10个AI仓库绝了 | clippings \| github | [打开原文](https://mp.weixin.qq.com/s/vsdQCT8FydtEdibgg27rnQ) | 2026-11-05 |
