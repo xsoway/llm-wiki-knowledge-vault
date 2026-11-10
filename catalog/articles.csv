@@ -1,4 +1,35 @@
 title,tags,source,created
+给我的pi-go加了一层决策大脑，实现上下文可组装,clippings | pi | jev,https://mp.weixin.qq.com/s/a99lrTvAKb41onZ3G7Pv9g,2026-11-10
+用 Agent 做测试 ⑩：DeepEval 实战——metric 驱动 + G-Eval + 自定义指标，接进 pytest,clippings | agent | eval | agent-test | deepeval | g-eval,https://mp.weixin.qq.com/s/jyD_-JsVG2g5SWVmEl9dmw,2026-11-10
+深夜阅读：Jev模型是否可用及如何用于时序预测类任务？关键数据转换,clippings | jev,https://mp.weixin.qq.com/s/hKn_ntHJax5-nlI_DDOrjA,2026-11-10
+智能问数为什么不准：语义层五件套与 90 天落地顺序,clippings | text2sql | agent | bi | 智能问数,https://mp.weixin.qq.com/s/FO-VY_MNCVFcLmTooEFG0A,2026-11-10
+技术封面图生成器 · 免费做公众号封面,clippings | wechat,https://tech-cover-maker-97993.app.workbuddy.host/cover.html?sharecode=R2SBUHFWVL,2026-11-10
+我靠仿写，一篇文章冲到110万+，分享保姆级写作教程（建议收藏）,clippings | wechat,https://mp.weixin.qq.com/s/Ms_WYe9MiwVYCwW-SZpKRg,2026-11-10
+我靠仿写，一篇文章428万，告诉你6个开头公式，直接抄！,clippings | wechat,https://mp.weixin.qq.com/s/kQHWGW1_sJvYoTjFIXW8dg,2026-11-10
+怎么给客户讲清楚本体论、知识图谱和大模型的关系？,clippings | llm | graphy | rag | 本体论,https://mp.weixin.qq.com/s/cngyHeBkTZnjGzoils-LPw,2026-11-10
+发文前先测一遍：怎么判断你的文章有没有爆款潜质？,clippings | wechat,https://mp.weixin.qq.com/s/YyCPNqbaquajGKV7aOWKog,2026-11-10
+单日收入2392.28，写公众号不靠天赋，一定是大量仿写和7个干货支持，让你的文字更有力量。,clippings | wechat,https://mp.weixin.qq.com/s/zaFHd1FyqNgmWllTirjF6A,2026-11-10
+内容越垂直，死的越快,clippings | wechat,https://mp.weixin.qq.com/s/l6MN8pOMZ0X2gT62JEOeIg,2026-11-10
+公众号加上这三个字，阅读量直接翻倍！我实测了30天，结果惊人,clippings | wechat,https://mp.weixin.qq.com/s/CKC23d1Ey1drxcKKE2cAbQ,2026-11-10
+从规则判断到真实 AI：给精准回归测试工具接入大模型,clippings | agent | todo | eval,https://mp.weixin.qq.com/s/0QZocT2G0X34QjpjuNa1TA,2026-11-10
+从 Demo 到工程化落地：完整复盘 AI 精准回归测试系统,clippings | agent | todo | eval,https://mp.weixin.qq.com/s/UEx4PH6NvohsR3iv-ihcSQ,2026-11-10
+不需要文笔，只要发文就有收入的4个平台，对新手很友好！,clippings | wechat,https://mp.weixin.qq.com/s/qK9QY2cR9iYsHara8TxiXw,2026-11-10
+"conorbronsdon/avoid-ai-writing: Skill that audits and rewrites content to remove AI writing patterns. Use it with your favorite agents including Claude Code, OpenClaw, Codex, and Hermes.",clippings | github | wechat,https://github.com/conorbronsdon/avoid-ai-writing,2026-11-10
+"conorbronsdon/avoid-ai-writing: Skill that audits and rewrites content to remove AI writing patterns. Use it with your favorite agents including Claude Code, OpenClaw, Codex, and Hermes.",clippings | skill | gitub | 去AI味,https://github.com/conorbronsdon/avoid-ai-writing,2026-11-10
+caodoris471/self-media-content-base: 🔥 自媒体素材收集 → 选题、改写稿与飞书素材库：面向持续更新账号的创作者和内容团队，串联日常链接、对标博主视频与行业资讯，按人设改写并写入飞书。可配置赛道、栏目、信源与筛选规则，内置八平台视频采集引擎（WorkBuddy Skill）。,clippings | wechat | github,https://github.com/caodoris471/self-media-content-base,2026-11-10
+caodoris471/blogger-video-pipeline: 🔥 对标博主视频批量采集 → 逐字稿与改写脚本：面向自媒体创作者、编导和内容运营，按时间与互动指标筛选视频，批量下载、Whisper 转写并改写。提供视频号、小红书、抖音、B站、快手、YouTube、TikTok、Instagram 八平台流程（AI Skill）。,clippings | wechat | github,https://github.com/caodoris471/blogger-video-pipeline,2026-11-10
+Pi实战 11：上手陌生代码库篇——用 Pi 快速吃透一个新项目,clippings | pi,https://mp.weixin.qq.com/s/12kQOuOyubhJlfSApM3bQA,2026-11-10
+"Leonxlnx/taste-skill: Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",clippings | html | github | skill,https://github.com/Leonxlnx/taste-skill,2026-11-10
+AI-Native-QA-Workbench/README.zh-CN.md at main,clippings | agent | eval | todo | github,https://github.com/AI-Native-QA-Lab/AI-Native-QA-Workbench/blob/main/README.zh-CN.md,2026-11-10
+"AI-Native-QA-Lab/ai-native-qa-agents: Reference blueprint for building AI-native software quality agents. Includes requirement analysis, test engineering, test quality review, failure investigation and release quality intelligence.",clippings | github | agent | eval,https://github.com/AI-Native-QA-Lab/ai-native-qa-agents/tree/main,2026-11-10
+AI Agent 软件测试实战（06）：失败重试与异常恢复，让 Agent 具备更可靠的执行能力,clippings | agent | todo | eval,https://mp.weixin.qq.com/s/gy5zD7ZTe-0jzzn_9B_2PA,2026-11-10
+AI Agent 软件测试实战（05）：任务规划与状态管理，让 Agent 学会拆解复杂测试任务,clippings | agent | todo | eval,https://mp.weixin.qq.com/s/iQOc4GCk1dlo1PhxN5t51w,2026-11-10
+AI Agent 软件测试实战（05）：任务规划与状态管理，让 Agent 学会拆解复杂测试任务,clippings | agent | todo | eval,https://mp.weixin.qq.com/s/iQOc4GCk1dlo1PhxN5t51w,2026-11-10
+AI Agent 软件测试实战（04）：构建 Agent Loop，让 AI 学会多步骤测试任务执行,clippings | agent | todo | eval,https://mp.weixin.qq.com/s/ImMJyK9H6gxzCyvT0ZFBvQ,2026-11-10
+AI Agent 软件测试实战（03）：Tool Calling 实战，让 Agent 学会动态调用测试工具,clippings | agent | todo | eval,https://mp.weixin.qq.com/s/qA5X88F2HNneFYMuhXyHHA,2026-11-10
+AI Agent 软件测试实战（02）：接入大模型，让 AI 真正理解测试任务,clippings | agent | todo | eval,https://mp.weixin.qq.com/s/4QziaFBx-Ggo8X3-RUR6aA,2026-11-10
+AI Agent 软件测试实战（01）：从零搭建 AI Test Agent，先实现一个能运行的智能测试助手,clippings | agent | todo | eval,https://mp.weixin.qq.com/s/iv_FzIa97Ks5El6FQ-OI2w,2026-11-10
+15.5k Star 的 Ragas：RAG 测试不能只看回答对不对,clippings | ragas | rag | eval,https://mp.weixin.qq.com/s/5ONuLTl4PGVX-snuofh6aw,2026-11-10
 共建开源新生态！,clippings | gihub | AI-tool | AI-test,https://code.exmay.com/exmay/cms/article/category/119,2026-11-07
 如何做笔记 3.0,clippings | wechat | AI-认知,https://mp.weixin.qq.com/s/ACaqC2aqV9b3EYVOeuQL_g,2026-11-06
 用 Agent 做测试 ⑨：测 Agent 的框架全景——DeepEval、promptfoo、LangSmith……先挑对工具,clippings | agent | eval | 可观测,https://mp.weixin.qq.com/s/D6GTmIhO7UloS6hTd2sy8w,2026-11-05
