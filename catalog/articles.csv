@@ -1,4 +1,21 @@
 title,tags,source,created
+质量 Agent 五级进阶:L3 才是分水岭,clippings | agent | code | skill | eval,https://mp.weixin.qq.com/s/omYY_CLZII6m36JT8sPmgA,2026-11-12
+让 Agent 听懂「支付成功」:数据查询 Skill 三层 Ontology 全拆解,clippings | Ontology | agent | eval | skill | bi | text2sql,https://mp.weixin.qq.com/s/h-ceL_t-r1Lp86Wi0ir3mg,2026-11-12
+"组了支 AI 需求评审小队:4 个互相看不见的智能体,评出 9 万字系分的 69 个问题",clippings | prd | skill | agent,https://mp.weixin.qq.com/s/kUC57xNbmJP8voauVgYtag,2026-11-12
+本地测试Agent小队搭建实战,clippings | agent | eval | code,https://mp.weixin.qq.com/s/9S7p0IFomIxlOiVZQBwRcA,2026-11-12
+本地大模型与 AI 工作室：一键部署、画图、视频与 Agent,clippings | llm | github,https://locmodel.com/#image,2026-11-12
+"智能体评测落地记(一):16,710 条流量灌进来的第一晚",clippings | agent | eval | agent-test,https://mp.weixin.qq.com/s/KtZv0mFNIC6ealh3OKOAsQ,2026-11-12
+"智能体评测(六):平台是壳,用例集才是核",clippings | agent | eval | agent-test,https://mp.weixin.qq.com/s/SOBVg99jWW8jD49FczZO5Q,2026-11-12
+微信里的变现新玩法,clippings | wechat,https://mp.weixin.qq.com/s/fDuPGz2VR_4ypbEB1BD4eQ,2026-11-12
+开源 Agent 评测工具横向对比：附 5 套可直接抄的组合选型方案,clippings | agent | eval | agent-test,https://mp.weixin.qq.com/s/J-g6z6FjUPYx1FpQ9fcwRQ,2026-11-12
+应聘AI测试岗， 先准备这8项,clippings | boss | AI-test,https://mp.weixin.qq.com/s/kjUdPigCKEXIJRAD9FvWEA,2026-11-12
+"上来就搭平台,是评测改造最常见的死法",clippings | AI-test | prd,https://mp.weixin.qq.com/s/mxDzy2vl8XqmKnGkgyptyg,2026-11-12
+gitcoffee-os/postbot: PostBot 内容同步助手 一款开源的多平台内容同步分发生产力工具。 支持将文章、笔记、动态、图片、视频、音频等内容，一键同步发布至主流媒体平台。覆盖微信/微博/今日头条/小红书/知乎/百家号/企鹅号/视频号/抖音/快手/哔哩哔哩（B站）等国内主流媒体平台，可轻松扩展兼容 X（Twitter）、Facebook、Instagram、TikTok、YouTube、LinkedIn 等国际媒体平台。,clippings | wechat | github,https://github.com/gitcoffee-os/postbot,2026-11-12
+Agent 研发工作系统：面向多需求并行端到端开发的设计与实践,clippings | agent | eval | code,https://mp.weixin.qq.com/s/qjtI6FyU9MJlmL9argGaTQ,2026-11-12
+"Agent 总写错 SQL?我们推倒重写了查询 Skill,效率提升 4 倍",clippings | agent | skill | sql | eval | code,https://mp.weixin.qq.com/s/EKGIYvZAcXVPbMzlO5JgiA,2026-11-12
+Agent 一轮排查要调 20 次工具?我们把 Skill 从 MCP 编排改成脚本驱动,clippings | agent | mcp | skill | eval | code,https://mp.weixin.qq.com/s/rpPOjoglBY_WC5KtCLhAew,2026-11-12
+31w Star 项目作者强烈推荐的 TDD Skill：让 AI 写的测试，经得起代码重构,clippings | clippings | agent | eval | agent-test | skill,https://mp.weixin.qq.com/s/q0QJFB0F5l59HYVdBIo-Yw,2026-11-12
+suyuan2022 - Overview,clippings | github,https://github.com/suyuan2022,2026-11-11
 给我的pi-go加了一层决策大脑，实现上下文可组装,clippings | pi | jev,https://mp.weixin.qq.com/s/a99lrTvAKb41onZ3G7Pv9g,2026-11-10
 用 Agent 做测试 ⑩：DeepEval 实战——metric 驱动 + G-Eval + 自定义指标，接进 pytest,clippings | agent | eval | agent-test | deepeval | g-eval,https://mp.weixin.qq.com/s/jyD_-JsVG2g5SWVmEl9dmw,2026-11-10
 深夜阅读：Jev模型是否可用及如何用于时序预测类任务？关键数据转换,clippings | jev,https://mp.weixin.qq.com/s/hKn_ntHJax5-nlI_DDOrjA,2026-11-10
