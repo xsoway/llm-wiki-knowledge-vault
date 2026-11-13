@@ -14,11 +14,17 @@
 | 微信里的变现新玩法 | clippings \| wechat | [打开原文](https://mp.weixin.qq.com/s/fDuPGz2VR_4ypbEB1BD4eQ) | 2026-11-12 |
 | 开源 Agent 评测工具横向对比：附 5 套可直接抄的组合选型方案 | clippings \| agent \| eval \| agent-test | [打开原文](https://mp.weixin.qq.com/s/J-g6z6FjUPYx1FpQ9fcwRQ) | 2026-11-12 |
 | 应聘AI测试岗， 先准备这8项 | clippings \| boss \| AI-test | [打开原文](https://mp.weixin.qq.com/s/kjUdPigCKEXIJRAD9FvWEA) | 2026-11-12 |
+| 又一个神级Skill：把 AI 的 Logo 设计拉到专业水准 | clippings \| logo \| github \| skill | [打开原文](https://mp.weixin.qq.com/s/Nwy9F1xADqZge_gJt8C0NQ) | 2026-11-12 |
 | 上来就搭平台,是评测改造最常见的死法 | clippings \| AI-test \| prd | [打开原文](https://mp.weixin.qq.com/s/mxDzy2vl8XqmKnGkgyptyg) | 2026-11-12 |
+| threerocks/article2media: 把一篇文章或一条视频（抖音、B 站、YouTube，先转逐字稿）一键做成小红书图文、杂志长图、公众号排版和 AI 配音口播短视频的开源 Claude Code / Codex Skill。21 套主题，自动验收，零 npm 依赖。 | clippings \| wechat \| github \| skill | [打开原文](https://github.com/threerocks/article2media) | 2026-11-12 |
 | gitcoffee-os/postbot: PostBot 内容同步助手 一款开源的多平台内容同步分发生产力工具。 支持将文章、笔记、动态、图片、视频、音频等内容，一键同步发布至主流媒体平台。覆盖微信/微博/今日头条/小红书/知乎/百家号/企鹅号/视频号/抖音/快手/哔哩哔哩（B站）等国内主流媒体平台，可轻松扩展兼容 X（Twitter）、Facebook、Instagram、TikTok、YouTube、LinkedIn 等国际媒体平台。 | clippings \| wechat \| github | [打开原文](https://github.com/gitcoffee-os/postbot) | 2026-11-12 |
+| awesome-telegram/README.zh-CN.md at main | clippings \| telegram \| github | [打开原文](https://github.com/TGrpg/awesome-telegram/blob/main/README.zh-CN.md) | 2026-11-12 |
 | Agent 研发工作系统：面向多需求并行端到端开发的设计与实践 | clippings \| agent \| eval \| code | [打开原文](https://mp.weixin.qq.com/s/qjtI6FyU9MJlmL9argGaTQ) | 2026-11-12 |
+| Agent 测试别只看最终回答：Invariant testing 把工具调用 Trace 变成可定位断言 | clippings \| agent \| eval \| agent-test | [打开原文](https://mp.weixin.qq.com/s/26oVna6LF13hTkocD0s0tw) | 2026-11-12 |
 | Agent 总写错 SQL?我们推倒重写了查询 Skill,效率提升 4 倍 | clippings \| agent \| skill \| sql \| eval \| code | [打开原文](https://mp.weixin.qq.com/s/EKGIYvZAcXVPbMzlO5JgiA) | 2026-11-12 |
 | Agent 一轮排查要调 20 次工具?我们把 Skill 从 MCP 编排改成脚本驱动 | clippings \| agent \| mcp \| skill \| eval \| code | [打开原文](https://mp.weixin.qq.com/s/rpPOjoglBY_WC5KtCLhAew) | 2026-11-12 |
+| AI Agent 软件测试实战（08）：AI Agent 自动生成测试用例：从需求分析到测试执行 | clippings \| agent \| eval \| agent-test | [打开原文](https://mp.weixin.qq.com/s/KOfiVH58phXXsmEhRj6t4Q) | 2026-11-12 |
+| 6k星的ip-as-logo-skill，轻松画出可爱头像 | clippings \| skill \| github \| wechat \| html | [打开原文](https://mp.weixin.qq.com/s/1kaY6bsuouTXpGApcfTn0g) | 2026-11-12 |
 | 31w Star 项目作者强烈推荐的 TDD Skill：让 AI 写的测试，经得起代码重构 | clippings \| clippings \| agent \| eval \| agent-test \| skill | [打开原文](https://mp.weixin.qq.com/s/q0QJFB0F5l59HYVdBIo-Yw) | 2026-11-12 |
 | suyuan2022 - Overview | clippings \| github | [打开原文](https://github.com/suyuan2022) | 2026-11-11 |
 | 给我的pi-go加了一层决策大脑，实现上下文可组装 | clippings \| pi \| jev | [打开原文](https://mp.weixin.qq.com/s/a99lrTvAKb41onZ3G7Pv9g) | 2026-11-10 |
