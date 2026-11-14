@@ -4,6 +4,8 @@
 
 | 标题 | 标签 | 原文链接 | 收藏时间 |
 | --- | --- | --- | --- |
+| 我靠仿写，一篇文章挣297，拆一篇一步步教会你 | clippings \| wechat | [打开原文](https://mp.weixin.qq.com/s/_w98sT9D5VraP915_v3nYg) | 2026-11-14 |
+| 公众号10万+大爆款都去哪找？分享5个快速查找方法（新手必看） | clippings \| wechat | [打开原文](https://mp.weixin.qq.com/s/HedFW42bkpF89LnWJyajUA) | 2026-11-14 |
 | 质量 Agent 五级进阶:L3 才是分水岭 | clippings \| agent \| code \| skill \| eval | [打开原文](https://mp.weixin.qq.com/s/omYY_CLZII6m36JT8sPmgA) | 2026-11-12 |
 | 让 Agent 听懂「支付成功」:数据查询 Skill 三层 Ontology 全拆解 | clippings \| Ontology \| agent \| eval \| skill \| bi \| text2sql | [打开原文](https://mp.weixin.qq.com/s/h-ceL_t-r1Lp86Wi0ir3mg) | 2026-11-12 |
 | 组了支 AI 需求评审小队:4 个互相看不见的智能体,评出 9 万字系分的 69 个问题 | clippings \| prd \| skill \| agent | [打开原文](https://mp.weixin.qq.com/s/kUC57xNbmJP8voauVgYtag) | 2026-11-12 |
