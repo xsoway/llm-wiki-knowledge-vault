@@ -4,8 +4,49 @@
 
 | 标题 | 标签 | 原文链接 | 收藏时间 |
 | --- | --- | --- | --- |
+| 黄仁勋出轨：女主角是崩老头天花板？ | clippings \| md | [打开原文](https://mp.weixin.qq.com/s/JakegRnjYpwmgGtYn28ZQQ) | 2026-11-14 |
+| 黄仁勋不干了，就为咱股民兜里这仨瓜俩枣？ | clippings \| md | [打开原文](https://mp.weixin.qq.com/s/CJG3sRS_LUCdqqm987aA_w) | 2026-11-14 |
+| 阿里《ai-agent-handbook》从架构到实践 | clippings \| github \| agent \| handbook | [打开原文](https://mp.weixin.qq.com/s/fiKMLe6k9QU7AFFTsmzZgA) | 2026-11-14 |
+| 还是得来线下，有价值的东西都在线下 | clippings \| md | [打开原文](https://mp.weixin.qq.com/s/UeftrGkAshLkwcc_DZptow) | 2026-11-14 |
+| 说说那个被AI逼死的女程序员 | clippings \| md | [打开原文](https://mp.weixin.qq.com/s/o1LGBt5_WvWkkYPT9Fi36Q) | 2026-11-14 |
+| 给 Hermes 装上一群同事：Oh My Hermes 把 agent 编排做成了基础设施 | clippings \| hermes | [打开原文](https://mp.weixin.qq.com/s/SB4w_LYUuEFrljX_HoQzdw) | 2026-11-14 |
+| 线上找工作，就像下地狱？？ | clippings \| md | [打开原文](https://mp.weixin.qq.com/s/4GJU1TcJKEBX7e_nzKU5tg) | 2026-11-14 |
+| 理解 Harness 工程：从 Agent 循环到上下文、沙箱、验证与长时运行 | clippings \| harness | [打开原文](https://mp.weixin.qq.com/s/QhOCvzrsZEowpwECcyCIBg) | 2026-11-14 |
+| 状态改成「待测试」，测试就自己跑完了：用 Hermes 打通自动化测试闭环 | clippings \| hermes \| AI-test \| agent \| eval | [打开原文](https://mp.weixin.qq.com/s/eLSwkuxRjWsp5lI2tTs9eQ) | 2026-11-14 |
+| 法国暴乱专拔内存条？这届劫匪太聪明了。。。 | clippings \| md | [打开原文](https://mp.weixin.qq.com/s/NdrtEryr-rBUqWTsYaN5bA) | 2026-11-14 |
+| 气笑了，现在上门维修咋跟开盲盒一样…… | clippings \| md | [打开原文](https://mp.weixin.qq.com/s/4LEEVFU3wzuUY-TyblsqjA) | 2026-11-14 |
+| 智能用例生成算法：需求分析 | clippings \| case \| skill \| todo \| AI-test \| agent | [打开原文](https://mp.weixin.qq.com/s/d2Iw3Uypq5McN14pfgUZzA) | 2026-11-14 |
+| 智能用例生成算法：场景设计 | clippings \| case \| skill \| agent | [打开原文](https://mp.weixin.qq.com/s?__biz=Mzg2MTgyNjU5OA==&mid=2247484450&idx=1&sn=0ad09e6cb3ffe68e20840d61815625b2&chksm=ce107f6bf967f67db010f46b5492cbbb1433f5532a5bccaf1b0b0dc1ced3aa83d730109724c1&cur_album_id=2489075586242691073&scene=189#wechat_redirect) | 2026-11-14 |
+| 星巴克终于不挤了。。。 | clippings \| md | [打开原文](https://mp.weixin.qq.com/s/mfZZe244iMEf4R1ztXQkhA) | 2026-11-14 |
+| 星巴克一立牌，瑞幸霸王茶姬遭老罪了？？ | clippings \| md | [打开原文](https://mp.weixin.qq.com/s/hmovDK9t7ee90KesR6bOFQ) | 2026-11-14 |
+| 携程订酒店，就能被前台当祖宗供着？ | clippings \| md | [打开原文](https://mp.weixin.qq.com/s/L6s9hThDtotQ3kdeqDuptA) | 2026-11-14 |
+| 把范围写成事实：用 Hermes 守住范围管理的六个环节 | clippings \| hermes \| agent \| AI-test | [打开原文](https://mp.weixin.qq.com/s/2SrKYYc9ekRMEHTZ-jmUzg?poc_token=HF7E92qjj2sK6d__s3lRDVaVS_BgAZeqEzBZ7OGW) | 2026-11-14 |
+| 批判性看了三天红果短剧，批判不动了。。。。 | clippings \| md | [打开原文](https://mp.weixin.qq.com/s/6w_QqtQPeLXD_INS89ww_A) | 2026-11-14 |
 | 我靠仿写，一篇文章挣297，拆一篇一步步教会你 | clippings \| wechat | [打开原文](https://mp.weixin.qq.com/s/_w98sT9D5VraP915_v3nYg) | 2026-11-14 |
+| 如何做笔记 2.0 | clippings \| wechat \| md | [打开原文](https://mp.weixin.qq.com/s/Ts8QU5sThVn9cwH0W0KoPw) | 2026-11-14 |
+| 好物推荐系列\|Horizon  开源项目替你读高质量信息简报 | clippings \| wechat \| github | [打开原文](https://mp.weixin.qq.com/s/LG2y5x0Agu84DNnMd1t-_Q) | 2026-11-14 |
+| 多模型分级路由与可观测评测：日志、埋点、RAGAS 与 bad case 回流 | clippings \| agent \| eval \| 可观测 \| agent-test | [打开原文](https://mp.weixin.qq.com/s/cMWVl8S3l4jCnBibC15esg) | 2026-11-14 |
+| 卖2万5的美国电脑，闲鱼平替只要3000块？ | clippings \| md | [打开原文](https://mp.weixin.qq.com/s/g-YMs9Gddj52xdvShsX7Ng) | 2026-11-14 |
+| 千问Go！这名字我有意见。。。 | clippings \| md | [打开原文](https://mp.weixin.qq.com/s/rhZ54brsElheDKlw_ItK0g) | 2026-11-14 |
+| 冷知识，老板最常用的AI是豆包。。。 | clippings \| md | [打开原文](https://mp.weixin.qq.com/s/VtVRS72bFYB3yG_RSO8Xgw) | 2026-11-14 |
 | 公众号10万+大爆款都去哪找？分享5个快速查找方法（新手必看） | clippings \| wechat | [打开原文](https://mp.weixin.qq.com/s/HedFW42bkpF89LnWJyajUA) | 2026-11-14 |
+| refactoringhq/tolaria: Desktop app to manage markdown knowledge bases | clippings \| github \| notion \| obsidian | [打开原文](https://github.com/refactoringhq/tolaria) | 2026-11-14 |
+| oh-my-hermes/README.zh.md at main | clippings \| github \| hermes \| omyhermes | [打开原文](https://github.com/rlaope/oh-my-hermes/blob/main/README.zh.md) | 2026-11-14 |
+| Skill驱动｜AI测试用例全生命周期管理 | clippings \| AI-test \| case \| skill | [打开原文](https://mp.weixin.qq.com/s/WPBLwtGdjiJ45Rz9-8WLng) | 2026-11-14 |
+| Skill 自进化：基于执行轨迹与评测反馈的多代优化实践 | clippings \| skill \| loop \| skillopt \| todo \| agent | [打开原文](https://mp.weixin.qq.com/s/_QaPvXBKy56EScrY9j_50A) | 2026-11-14 |
+| Offer8停播，比翟天临更狠的人出现了？ | clippings \| md | [打开原文](https://mp.weixin.qq.com/s/R0UF20lchS_ZvMZkQhGEfQ) | 2026-11-14 |
+| LoopForge/README.zh-CN.md at main | clippings \| github \| agent \| loop | [打开原文](https://github.com/Tencent/LoopForge/blob/main/README.zh-CN.md) | 2026-11-14 |
+| Hindsight 凭什么拿下智能体记忆基准第一？ | clippings \| github \| mem \| agent | [打开原文](https://mp.weixin.qq.com/s/nM9vB5W4KU7GOx43OOtjoA) | 2026-11-14 |
+| Hermes 定时任务：四个研发平台的状态，每天九点自己走进项目群 | clippings \| hermes | [打开原文](https://mp.weixin.qq.com/s/IPURGvHGVZkianP5tW7K2Q) | 2026-11-14 |
+| Chinese Decision 0.8B 开源：基于 Qwen 的中文决策模型来了 | clippings \| jev \| llm | [打开原文](https://mp.weixin.qq.com/s/RrwfoJ2ID2IJG4wUEe74bw) | 2026-11-14 |
+| AI驱动“自动化测试后周期”诊治体系升级 | clippings \| agent \| agent-test \| eval \| AI-test | [打开原文](https://mp.weixin.qq.com/s/8XRRTdqML7X9wzakGN1Wnw) | 2026-11-14 |
+| AI 带来的噪音太多了，，， | clippings \| md | [打开原文](https://mp.weixin.qq.com/s/54OQXy-OexDNU5Usc1CtMA) | 2026-11-14 |
+| AI Testing 测试体系（八）AI 测试体系整体落地方案简述 | clippings \| llm-wiki \| wiki \| agent | [打开原文](https://mp.weixin.qq.com/s/v_5jkgziho23D3SAgAnWjw) | 2026-11-14 |
+| AI Testing 测试体系（九）产品测试知识库落地整体方案 | clippings \| agent \| 知识库 \| llm-wiki \| wiki | [打开原文](https://mp.weixin.qq.com/s/-M1yxBtbIrENmquNKE3X_Q) | 2026-11-14 |
+| 4块钱的蜜雪冰城，咋偷偷用上悦鲜活了？ | clippings \| md | [打开原文](https://mp.weixin.qq.com/s/WdVH4sFDTnUJzkucpg4oNg) | 2026-11-14 |
+| 2000一根的布带，咋成中产装逼利器了？ | clippings \| md | [打开原文](https://mp.weixin.qq.com/s/yqRAiU5XDUQJY5u0YN6OYw) | 2026-11-14 |
+| 1000多一晚的五星酒店，不如半价的亚朵？ | clippings \| md | [打开原文](https://mp.weixin.qq.com/s/gtuHSS0UgezXcA8JyHJEYQ) | 2026-11-14 |
+| 1.1 万星 loop-engineering：让编码 Agent 自己转起来的 8 个循环模式 | clippings \| loop \| agent \| harness \| github | [打开原文](https://mp.weixin.qq.com/s/FaHDTgWml669-CSyESQ-zQ) | 2026-11-14 |
 | 质量 Agent 五级进阶:L3 才是分水岭 | clippings \| agent \| code \| skill \| eval | [打开原文](https://mp.weixin.qq.com/s/omYY_CLZII6m36JT8sPmgA) | 2026-11-12 |
 | 让 Agent 听懂「支付成功」:数据查询 Skill 三层 Ontology 全拆解 | clippings \| Ontology \| agent \| eval \| skill \| bi \| text2sql | [打开原文](https://mp.weixin.qq.com/s/h-ceL_t-r1Lp86Wi0ir3mg) | 2026-11-12 |
 | 组了支 AI 需求评审小队:4 个互相看不见的智能体,评出 9 万字系分的 69 个问题 | clippings \| prd \| skill \| agent | [打开原文](https://mp.weixin.qq.com/s/kUC57xNbmJP8voauVgYtag) | 2026-11-12 |
