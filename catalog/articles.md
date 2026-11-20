@@ -4,14 +4,28 @@
 
 | 标题 | 标签 | 原文链接 | 收藏时间 |
 | --- | --- | --- | --- |
+| 这样搭配，轻松实现 Token 自由：Magpie + AIHOT | clippings \| token | [打开原文](https://mp.weixin.qq.com/s/WpZX5YLSyXNwedSTpnmTMQ) | 2026-11-19 |
 | 评测体系：自动化与人工 | clippings \| agent-test \| eval \| trace | [打开原文](https://mp.weixin.qq.com/s/smpQW3yqHbqy5Vt23HxKwA) | 2026-11-19 |
 | 自进化 Skill 工程实操指南（darwin-skill 实操） | clippings \| agent-test \| eval \| trace | [打开原文](https://mp.weixin.qq.com/s/bW4E0yq5KzzxiPG0LtRaCQ) | 2026-11-19 |
+| 每天白嫖 3 亿 Token！这个工具能一键签到 17 家 AI 平台 | clippings \| token | [打开原文](https://mp.weixin.qq.com/s/96Z7EI97L2zc302F-GBmBg) | 2026-11-19 |
+| 文章内容没啥赞，排版倒被夸了好几次：分享 6 个免费公众号排版工具 | clippings \| wechat | [打开原文](https://mp.weixin.qq.com/s/4OV-NEQf147bbefOxlns_Q) | 2026-11-19 |
 | 我把 HTML 的 Skill 全搜了一遍，能用的就这五个 | clippings \| html \| github \| report | [打开原文](https://mp.weixin.qq.com/s/47jfpKJP8QTxMghbhwbtww) | 2026-11-19 |
+| 别只对AI说\\"好看点\\"了 进来看看设计黑话 | clippings \| html \| prompt \| skill | [打开原文](https://mp.weixin.qq.com/s/aglOItkGJFIb0XEPf8Qvlg) | 2026-11-19 |
+| 五个常被混用的概念：本体、分类法、知识图谱、语义层、上下文图谱 | clippings \| 本体 \| wiki | [打开原文](https://mp.weixin.qq.com/s/eSIq0GCCERMSJNHggES5eQ) | 2026-11-19 |
 | xiaolai/vmark: An AI friendly markdown editor. | clippings \| md \| github | [打开原文](https://github.com/xiaolai/vmark) | 2026-11-19 |
 | voidtools/voidImageViewer: Lightweight image viewer for Windows with animated GIF/WEBP support | clippings \| tool \| github | [打开原文](https://github.com/voidtools/voidImageViewer) | 2026-11-19 |
+| sorrycc/Mayoi: A small, fast code editor written in Go, with a native GPU-drawn UI (no webview, no Electron) | clippings \| ADE \| tool \| gihub \| cli | [打开原文](https://github.com/sorrycc/Mayoi) | 2026-11-19 |
+| poster-generator-skill/README.zh.md at main | clippings \| html \| github | [打开原文](https://github.com/howardz27/poster-generator-skill/blob/main/README.zh.md) | 2026-11-19 |
+| obsidian告别Markdown语法记忆，一键呼出菜单！ | clippings \| obsidian | [打开原文](https://mp.weixin.qq.com/s/TygaznoOXLq884ycclchHA) | 2026-11-19 |
 | firecrawl/anydoc: Convert Word, PowerPoint, Excel, OpenDocument, RTF, EPUB, CSV, and PDF to clean Markdown. Built in Rust, with Node.js and Python bindings. | clippings \| github \| md \| anydoc | [打开原文](https://github.com/firecrawl/anydoc) | 2026-11-19 |
+| fastfetch-cli/fastfetch: A maintained, feature-rich and performance oriented, neofetch like system information tool. | clippings \| github \| tool \| cli | [打开原文](https://github.com/fastfetch-cli/fastfetch) | 2026-11-19 |
+| cmiscm/leonsansfont | clippings \| github \| html \| 字体 | [打开原文](https://github.com/cmiscm/leonsansfont) | 2026-11-19 |
+| clixad cli：每天 600 万 Claude Haiku 5.5 Token免费用 | clippings \| token | [打开原文](https://mp.weixin.qq.com/s/xRPgKOhA8CUXEx7P2g_zXQ) | 2026-11-19 |
 | agent-html/README.zh-CN.md at main | clippings \| html \| github | [打开原文](https://github.com/QingYunA/agent-html/blob/main/README.zh-CN.md) | 2026-11-19 |
 | PmEvolution/prd-self-check-skill: PRD 自查审计 skill：按整体/异常/页面状态/正常流程/交互/通知/权限七维度扫描 PRD 缺口 | clippings \| AI-test \| prd \| case | [打开原文](https://github.com/PmEvolution/prd-self-check-skill) | 2026-11-19 |
+| GitHub 2万 Star 的进程溯源工具，用一条命令回答「这个进程是谁开的」 | clippings \| github \| cli | [打开原文](https://mp.weixin.qq.com/s/b1mDhAlBNJa1zUMN_oy8yw) | 2026-11-19 |
+| AI 进了测试全链路后，杠杆其实不在执行 | clippings \| agent-test \| eval \| AI-test | [打开原文](https://mp.weixin.qq.com/s/hNiwseVPJR--4ICcBxxnLQ) | 2026-11-19 |
+| 38岁测试工程师自研AI工作台，一站式完成用例、日志与Bug分析，效率提升5倍 | clippings \| AI-test | [打开原文](https://mp.weixin.qq.com/s/7QIxUASgMcs1ZIs4jo18xg) | 2026-11-19 |
 | 12-ai-observability-AI可观测性上线监控 | clippings \| trace \| 可观测 | [打开原文](https://mp.weixin.qq.com/s/BEKfV0DZIAq9ntXEUcrMLg) | 2026-11-19 |
 | 黄仁勋出轨：女主角是崩老头天花板？ | clippings \| md | [打开原文](https://mp.weixin.qq.com/s/JakegRnjYpwmgGtYn28ZQQ) | 2026-11-14 |
 | 黄仁勋不干了，就为咱股民兜里这仨瓜俩枣？ | clippings \| md | [打开原文](https://mp.weixin.qq.com/s/CJG3sRS_LUCdqqm987aA_w) | 2026-11-14 |
