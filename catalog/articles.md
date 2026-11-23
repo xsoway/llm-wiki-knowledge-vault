@@ -4,6 +4,26 @@
 
 | 标题 | 标签 | 原文链接 | 收藏时间 |
 | --- | --- | --- | --- |
+| 零代码，我用 Claude Code 做小程序（保姆级教学） | clippings \| 小程序 | [打开原文](https://mp.weixin.qq.com/s/_9oQXXE13ppUVhdMyqfzDQ) | 2026-11-22 |
+| 雨雪冷寂，天地归于无声 | clippings \| html \| skill \| prompt | [打开原文](https://mp.weixin.qq.com/s/Xe2d_w-Oci96KtWrMvrkZw) | 2026-11-22 |
+| 这个 skills 画架构图，图标终于是官方原版了 | clippings \| 架构图 \| skill \| html \| github | [打开原文](https://mp.weixin.qq.com/s/ss-aeaSKIdtzfUciFNkCrw) | 2026-11-22 |
+| 超实用高级感法式复古配色 | clippings \| skill \| html \| prompt | [打开原文](https://mp.weixin.qq.com/s/wHHcIZsXQ2yyWDBgqds-WA) | 2026-11-22 |
+| 让Agent执行测试，可以开始了 | clippings \| agent \| skill \| eval \| agent-test | [打开原文](https://mp.weixin.qq.com/s/orjCrn-sEjl_pcsjoM9dVQ) | 2026-11-22 |
+| 让AI做的网页立马高级：记住这15种设计风格名字！ | clippings \| html \| report | [打开原文](https://mp.weixin.qq.com/s/gQNE6W68G9BHmimqJoRksw) | 2026-11-22 |
+| 自己动手:搭一个最小可用的 Agent 评测脚本 | clippings \| agent-test \| eval | [打开原文](https://mp.weixin.qq.com/s?__biz=Mzg3ODE4MTA4Mw==&mid=2247487576&idx=1&sn=f0fa34e4a8ac1daeb1b4338bc12929fc&chksm=cf16ffecf86176fa3da838c20a2a2a883a8e769f7e3751551d7ff54ee09ca68eeb8a05552ddb&cur_album_id=4785583347756646406&scene=189#wechat_redirect) | 2026-11-22 |
+| 真实案例：美团怎么把 Agent 评测从\\"测出来\\"做到\\"改进去\\ | clippings \| agent-test \| eval | [打开原文](https://mp.weixin.qq.com/s/OWCeh34OLDG96YKmWi-kOQ) | 2026-11-22 |
+| 真实案例：淘宝怎么用\\"大模型裁判\\"给 Agent 做日级评测 | clippings \| agent-test \| eval | [打开原文](https://mp.weixin.qq.com/s/U_dt7UQcMVAQN9RywGdFpw) | 2026-11-22 |
+| 真实案例:小红书怎么让\\"评测现场\\"可复查、可下钻 | clippings \| agent-test \| eval | [打开原文](https://mp.weixin.qq.com/s?__biz=Mzg3ODE4MTA4Mw==&mid=2247487548&idx=1&sn=695c2cf4f59d840f3176b92d57744e98&chksm=cf16ff88f861769e7b22a5cc01c4614421a4439cbe15ee4aa98915de7da838c507dfff13498d&cur_album_id=4785583347756646406&scene=189#wechat_redirect) | 2026-11-22 |
+| 架构图别再乱画：八类架构图，到底是什么关系？ | clippings \| html \| 架构图 \| mermaid \| prompt | [打开原文](https://mp.weixin.qq.com/s/bIKBQV7XcEuvLLUzkk1MPQ) | 2026-11-22 |
+| 大模型与 Agent 评测的 Rubric 构建 | clippings \| agent-test \| eval \| rubric | [打开原文](https://mp.weixin.qq.com/s/qIBUjlnFNNEYvK4iA92-yw) | 2026-11-22 |
+| 做了七年功能测试，现在该往哪走 | clippings \| agent-test \| eval | [打开原文](https://mp.weixin.qq.com/s?__biz=Mzg3ODE4MTA4Mw==&mid=2247487599&idx=1&sn=8ce68a38028dec4aabcc688a8caacaf7&chksm=cf16ffdbf86176cd0d9000c5b074a101d92a46421c0e7a4e458fb7f364efb3f8f6bb7a30c6b9&cur_album_id=4785583347756646406&scene=189#wechat_redirect) | 2026-11-22 |
+| 做 UI/UX，可以试试这 5 个 Skill | clippings \| html \| skill \| ui \| ux | [打开原文](https://mp.weixin.qq.com/s/VgnEHctBeR1g_kXfWeFVew) | 2026-11-22 |
+| nyaterm/README.zh-CN.md at main | clippings \| gihtub \| cli \| tool | [打开原文](https://github.com/nyakang/nyaterm/blob/main/README.zh-CN.md) | 2026-11-22 |
+| mambo-wang/CodeWiki-Plus: CodeWiki-Plus is a repository knowledge engine driven entirely by the AI IDE's own model via MCP (Model Context Protocol): zero LLM configuration for Wiki generation, plus a full knowledge management engine on top — retrieval, notes, task memory, and team telemetry. | clippings \| wiki \| llm-wiki \| github | [打开原文](https://github.com/mambo-wang/CodeWiki-Plus) | 2026-11-22 |
+| isalicema/skill-doctor: 🩺 A bilingual meta-skill for Claude Code: health-check your other skills and review agent-workflow architecture - runtime reality, ownership, scaffolding, recovery. Diagnose-only. Built on Matt Pocock's method. | clippings \| skill \| skill-doctor | [打开原文](https://github.com/isalicema/skill-doctor) | 2026-11-22 |
+| Winc：Rust 原生代码编辑器，更轻，更快，更顺手 | clippings \| html \| skill | [打开原文](https://winc.si/zh-cn/) | 2026-11-22 |
+| Agent 评估 | clippings \| agent-test \| eval | [打开原文](https://mp.weixin.qq.com/s/OqHYCHNQNqlHGMRN3AK5Sg) | 2026-11-22 |
+| AI做UI丑？ 这12个设计Skill，让它秒变设计总监！ | clippings \| html \| skill \| github | [打开原文](https://mp.weixin.qq.com/s/TRbpBbr2QTG8tDvu-1DhuQ) | 2026-11-22 |
 | 这样搭配，轻松实现 Token 自由：Magpie + AIHOT | clippings \| token | [打开原文](https://mp.weixin.qq.com/s/WpZX5YLSyXNwedSTpnmTMQ) | 2026-11-19 |
 | 评测体系：自动化与人工 | clippings \| agent-test \| eval \| trace | [打开原文](https://mp.weixin.qq.com/s/smpQW3yqHbqy5Vt23HxKwA) | 2026-11-19 |
 | 自进化 Skill 工程实操指南（darwin-skill 实操） | clippings \| agent-test \| eval \| trace | [打开原文](https://mp.weixin.qq.com/s/bW4E0yq5KzzxiPG0LtRaCQ) | 2026-11-19 |
