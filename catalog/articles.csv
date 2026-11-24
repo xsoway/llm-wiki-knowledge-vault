@@ -1,4 +1,12 @@
 title,tags,source,created
+测试周报怎么写 5块模板，让领导看见你的价值,clippings | report | html,https://mp.weixin.qq.com/s/pK0Xku3bUlBWfpd945K7RQ,2026-11-24
+智能体运行过程的可观测性——Trace、Turn 与 Session 的数据模型、采集实现与分析方法从模型调用，到人机交互，再到可审计的业务会话,clippings | 可观测 | eval | agent-test,https://mp.weixin.qq.com/s/3CZvzgXhwNAGc53v9atJZQ,2026-11-24
+从 0 做一个 Agent：我把它训练成了公众号主笔,clippings | wechat | 公众号,https://mp.weixin.qq.com/s/3jhg2UQIfQTW0QQqnhZo9w,2026-11-24
+ai-agent-guide/README.zh.md at main,clippings | agent | github,https://github.com/qufei1993/ai-agent-guide/blob/main/README.zh.md,2026-11-24
+Agent Eval：如何构建评估驱动的Agent开发模式,clippings | agent-test | eval,https://mp.weixin.qq.com/s/bXQFbb4MWuhYGB5_vuhWoA,2026-11-24
+AI-Native可观测层｜可观测性架构解析：追踪到评估的生产级监控体系,clippings | 可观测 | agent-test | eval,https://mp.weixin.qq.com/s/1nLkCo29S-E1uLXH5g0P5A,2026-11-24
+AI 测试平台 QA Hub 的建设实践——从需求到版本交付,clippings | prd | case | qa | AI-test | skill,https://mp.weixin.qq.com/s/WykDMjwSqtAqomvWTSAUUw,2026-11-24
+8.2 万+ Star 的开源画图技能，可以把代码、流程和计划，变成可交互的图,clippings | html | github | skill,https://mp.weixin.qq.com/s/3GUxar49jP-cta4XAW7DQw,2026-11-24
 零代码，我用 Claude Code 做小程序（保姆级教学）,clippings | 小程序,https://mp.weixin.qq.com/s/_9oQXXE13ppUVhdMyqfzDQ,2026-11-22
 雨雪冷寂，天地归于无声,clippings | html | skill | prompt,https://mp.weixin.qq.com/s/Xe2d_w-Oci96KtWrMvrkZw,2026-11-22
 这个 skills 画架构图，图标终于是官方原版了,clippings | 架构图 | skill | html | github,https://mp.weixin.qq.com/s/ss-aeaSKIdtzfUciFNkCrw,2026-11-22
