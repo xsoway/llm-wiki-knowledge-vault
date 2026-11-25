@@ -5,11 +5,23 @@
 | 标题 | 标签 | 原文链接 | 收藏时间 |
 | --- | --- | --- | --- |
 | 测试周报怎么写 5块模板，让领导看见你的价值 | clippings \| report \| html | [打开原文](https://mp.weixin.qq.com/s/pK0Xku3bUlBWfpd945K7RQ) | 2026-11-24 |
+| 毫无保留地分享一下，我是如何让Claude、GPT和Gemini完美协同的。 | clippings \| claude \| gemini \| gpt | [打开原文](https://mp.weixin.qq.com/s/gwj0xLNHPfToQnQJN7IkMA) | 2026-11-24 |
 | 智能体运行过程的可观测性——Trace、Turn 与 Session 的数据模型、采集实现与分析方法从模型调用，到人机交互，再到可审计的业务会话 | clippings \| 可观测 \| eval \| agent-test | [打开原文](https://mp.weixin.qq.com/s/3CZvzgXhwNAGc53v9atJZQ) | 2026-11-24 |
+| 喜欢手绘风？这套网页组件直接拿来用 | clippings \| html \| skill | [打开原文](https://mp.weixin.qq.com/s/DTdUYzZtIs6vgA0D7esOzA) | 2026-11-24 |
+| 又找了5个非常适合喂给Agent的开源项目 | clippings \| github \| html | [打开原文](https://mp.weixin.qq.com/s/hISChPNveFxHdO_tkJlXLA) | 2026-11-24 |
+| 先画地图：测试工作流里哪些环节适合 AI | clippings \| html | [打开原文](https://mp.weixin.qq.com/s/UJ2zX-egJi4-T38WrC_aCA) | 2026-11-24 |
+| 先画地图：测试工作流里哪些环节适合 AI | clippings \| AI-test \| html \| report | [打开原文](https://mp.weixin.qq.com/s/UJ2zX-egJi4-T38WrC_aCA) | 2026-11-24 |
 | 从 0 做一个 Agent：我把它训练成了公众号主笔 | clippings \| wechat \| 公众号 | [打开原文](https://mp.weixin.qq.com/s/3jhg2UQIfQTW0QQqnhZo9w) | 2026-11-24 |
+| yonatangross/orchestkit: OrchestKit: free and open source skills and agents for Claude Code, Cursor, Codex and five more coding agents, plus hooks in Claude Code. 115 skills, 36 agents, 163 hooks. Install `ork` for stable (v10.x). | clippings \| skill \| github \| code | [打开原文](https://github.com/yonatangross/orchestkit) | 2026-11-24 |
 | ai-agent-guide/README.zh.md at main | clippings \| agent \| github | [打开原文](https://github.com/qufei1993/ai-agent-guide/blob/main/README.zh.md) | 2026-11-24 |
+| Pi 的 agent loop 是怎么转的? | clippings \| pi \| agent \| loop | [打开原文](https://mp.weixin.qq.com/s/POm99E4ETxAlmod3_xzbmw) | 2026-11-24 |
+| Codex新Skill：把iOS模拟器变成一个浏览器页面 | clippings \| codex \| UI | [打开原文](https://mp.weixin.qq.com/s/50SSzr7qe7DlbSD8m2esWQ) | 2026-11-24 |
+| Codex 现在能在浏览器里跑 iOS 模拟器了 | clippings \| codex \| UI | [打开原文](https://mp.weixin.qq.com/s/uZ21lQz9G3SU_ryMUH2URA) | 2026-11-24 |
+| Agent评测深度笔记②：评测指标怎么定义才能执行 | clippings \| eval \| agent-test | [打开原文](https://mp.weixin.qq.com/s/aAmW6WZHKljjhoa0aAkACg) | 2026-11-24 |
 | Agent Eval：如何构建评估驱动的Agent开发模式 | clippings \| agent-test \| eval | [打开原文](https://mp.weixin.qq.com/s/bXQFbb4MWuhYGB5_vuhWoA) | 2026-11-24 |
 | AI-Native可观测层｜可观测性架构解析：追踪到评估的生产级监控体系 | clippings \| 可观测 \| agent-test \| eval | [打开原文](https://mp.weixin.qq.com/s/1nLkCo29S-E1uLXH5g0P5A) | 2026-11-24 |
+| AI 编程必备 Skill 之 Handoff：换模型、换工具，开发进度也能无缝衔接 | clippings \| skill \| handoff | [打开原文](https://mp.weixin.qq.com/s/3Yp9eHavOrW6ajP3P0HSlQ) | 2026-11-24 |
+| AI 画的图千篇一律？试试线稿动画 | clippings \| html | [打开原文](https://mp.weixin.qq.com/s/7M_Zp8f5dzwx0sph3gAbAg) | 2026-11-24 |
 | AI 测试平台 QA Hub 的建设实践——从需求到版本交付 | clippings \| prd \| case \| qa \| AI-test \| skill | [打开原文](https://mp.weixin.qq.com/s/WykDMjwSqtAqomvWTSAUUw) | 2026-11-24 |
 | 8.2 万+ Star 的开源画图技能，可以把代码、流程和计划，变成可交互的图 | clippings \| html \| github \| skill | [打开原文](https://mp.weixin.qq.com/s/3GUxar49jP-cta4XAW7DQw) | 2026-11-24 |
 | 零代码，我用 Claude Code 做小程序（保姆级教学） | clippings \| 小程序 | [打开原文](https://mp.weixin.qq.com/s/_9oQXXE13ppUVhdMyqfzDQ) | 2026-11-22 |
