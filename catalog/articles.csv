@@ -1,4 +1,8 @@
 title,tags,source,created
+从提示词优化到决策模型：Jev 辅助业务 Agent 技能路由的探索与落地,clippings | jev,https://mp.weixin.qq.com/s/64X4sJ5Z2uoLI70xoCfGRA,2026-11-25
+一篇看懂 Gemini 4 四款模型，各自适合做什么,clippings | gemini,https://mp.weixin.qq.com/s/G1dqfaf9-mNJ_Dz4K0ESgg,2026-11-25
+一个RAG Agent到底应该怎么测？附一套完整评测方案,clippings | rag | eval | bi,https://mp.weixin.qq.com/s/kUkif_zdP8Ay-VLTM-eCDQ,2026-11-25
+AI Testing 测试体系（十二）评审自闭环Agent是怎么长出来的,clippings | agent-test | AI-test | skill,https://mp.weixin.qq.com/s/vttRGi8njIpTPeOO7d6b4g,2026-11-25
 测试周报怎么写 5块模板，让领导看见你的价值,clippings | report | html,https://mp.weixin.qq.com/s/pK0Xku3bUlBWfpd945K7RQ,2026-11-24
 毫无保留地分享一下，我是如何让Claude、GPT和Gemini完美协同的。,clippings | claude | gemini | gpt,https://mp.weixin.qq.com/s/gwj0xLNHPfToQnQJN7IkMA,2026-11-24
 智能体运行过程的可观测性——Trace、Turn 与 Session 的数据模型、采集实现与分析方法从模型调用，到人机交互，再到可审计的业务会话,clippings | 可观测 | eval | agent-test,https://mp.weixin.qq.com/s/3CZvzgXhwNAGc53v9atJZQ,2026-11-24
