@@ -4,6 +4,7 @@
 
 | 标题 | 标签 | 原文链接 | 收藏时间 |
 | --- | --- | --- | --- |
+| LLM + Ontology：大模型如何理解与优化知识本体？ | clippings \| llm-wiki \| 本体 \| ontology \| wiki | [打开原文](https://mp.weixin.qq.com/s/j-w3zhUyrcon7D7nbzULrQ) | 2026-11-26 |
 | 从提示词优化到决策模型：Jev 辅助业务 Agent 技能路由的探索与落地 | clippings \| jev | [打开原文](https://mp.weixin.qq.com/s/64X4sJ5Z2uoLI70xoCfGRA) | 2026-11-25 |
 | 一篇看懂 Gemini 4 四款模型，各自适合做什么 | clippings \| gemini | [打开原文](https://mp.weixin.qq.com/s/G1dqfaf9-mNJ_Dz4K0ESgg) | 2026-11-25 |
 | 一个RAG Agent到底应该怎么测？附一套完整评测方案 | clippings \| rag \| eval \| bi | [打开原文](https://mp.weixin.qq.com/s/kUkif_zdP8Ay-VLTM-eCDQ) | 2026-11-25 |
