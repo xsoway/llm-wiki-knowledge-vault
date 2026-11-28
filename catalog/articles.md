@@ -4,6 +4,10 @@
 
 | 标题 | 标签 | 原文链接 | 收藏时间 |
 | --- | --- | --- | --- |
+| 详解 Data Agent 的全流程，从入门到分析 | clippings \| dataagent \| bi \| text2qal | [打开原文](https://mp.weixin.qq.com/s/VckNTRFkqGATWuSsAMjjEQ) | 2026-11-28 |
+| 基于大语言模型的智能体用于预测与推断：方法、训练、评估与应用 | clippings \| llm \| wiki | [打开原文](https://mp.weixin.qq.com/s/3L6GUBeKXvmY5NPGXg6y7A) | 2026-11-28 |
+| LLM Wiki + Ontology：让企业知识从“可检索”走向“可行动” | clippings \| wiki \| 本体 | [打开原文](https://mp.weixin.qq.com/s/htTH8AYYTE3MkNMyE3t47Q) | 2026-11-28 |
+| ICML 2026｜CoGenCast：让 LLM 理解上下文，让 Flow 生成未来 | clippings \| 预测 \| llm | [打开原文](https://mp.weixin.qq.com/s/UKvmS3wRS6cI663TIsLDlA) | 2026-11-28 |
 | LLM + Ontology：大模型如何理解与优化知识本体？ | clippings \| llm-wiki \| 本体 \| ontology \| wiki | [打开原文](https://mp.weixin.qq.com/s/j-w3zhUyrcon7D7nbzULrQ) | 2026-11-26 |
 | 从提示词优化到决策模型：Jev 辅助业务 Agent 技能路由的探索与落地 | clippings \| jev | [打开原文](https://mp.weixin.qq.com/s/64X4sJ5Z2uoLI70xoCfGRA) | 2026-11-25 |
 | 一篇看懂 Gemini 4 四款模型，各自适合做什么 | clippings \| gemini | [打开原文](https://mp.weixin.qq.com/s/G1dqfaf9-mNJ_Dz4K0ESgg) | 2026-11-25 |
