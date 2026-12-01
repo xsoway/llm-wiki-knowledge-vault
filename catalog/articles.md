@@ -4,6 +4,28 @@
 
 | 标题 | 标签 | 原文链接 | 收藏时间 |
 | --- | --- | --- | --- |
+| 美团如何评测商家 Agent？从评测器到线上价值的再思考 | clippings \| agent-test \| eval | [打开原文](https://mp.weixin.qq.com/s/_Zt-TXvmCkOfGxkVg1ZG4g) | 2026-12-01 |
+| 深入 Pi Agent：用扩展接入自己的工作流 | clippings \| pi \| agent | [打开原文](https://mp.weixin.qq.com/s/H8fCRCStTyQYdT3BpsnLHw) | 2026-12-01 |
+| 本体建好后，数据怎么存、怎么查？一文讲懂 | clippings \| 本体 | [打开原文](https://mp.weixin.qq.com/s/gt35drZyUyGiRyt5vCq_Xg) | 2026-12-01 |
+| 最小Agent实现，是入门Agent搭建的最好教材 | clippings \| agent \| loop \| harness | [打开原文](https://mp.weixin.qq.com/s/ELpAY5TSAidMTyDGtxDU7g) | 2026-12-01 |
+| 把 LLM-as-judge 的账单砍掉七成：缓存前缀、暖机顺序与决策模型级联 | clippings \| eval \| agent-test \| llm \| judge | [打开原文](https://mp.weixin.qq.com/s/vK0TnwLJ-ZRFrko6nwssmA) | 2026-12-01 |
+| 强推 Google 官方这个开源项目 | clippings \| skill \| agy \| html | [打开原文](https://mp.weixin.qq.com/s/m3waCCTX_rwwkUScCToOcw) | 2026-12-01 |
+| 基于 OpenTelemetry 的微服务可观测平台：把链路、日志、指标摆到同一张拓扑上 | clippings \| eval \| 可观测 | [打开原文](https://mp.weixin.qq.com/s/YYwRUf3gIGTlKVSFWkNVng) | 2026-12-01 |
+| 代码自动编译成知识：Hermes 每日把 feature/fix 提交写进企业知识库 | clippings \| code \| wiki \| agent \| hermes | [打开原文](https://mp.weixin.qq.com/s/uPvCnLnIqYT9pXQa0Y3dPQ) | 2026-12-01 |
+| 买了 Gemini 4 还在单线聊天？教你打开谷歌反重力的额度透视和蜂群模式 | clippings \| agy | [打开原文](https://mp.weixin.qq.com/s/oRV-ddzC6a-JLEfsgZtC2g) | 2026-12-01 |
+| 一文涨粉2000+，写公众号可以反复套的5个公式 | clippings \| wechat | [打开原文](https://mp.weixin.qq.com/s/ZFHsh92tAf1HYVtyN4LZkw) | 2026-12-01 |
+| t21dev/porter-app: Port Monitor 📈 | clippings \| github \| tool \| porter | [打开原文](https://github.com/t21dev/porter-app#-installation) | 2026-12-01 |
+| lsdefine/GenericAgent: Self-evolving agent: grows skill tree from 3.3K-line seed, achieving full system control with 6x less token consumption | clippings \| agent \| github \| llm | [打开原文](https://github.com/lsdefine/GenericAgent#-%E4%B8%AD%E6%96%87) | 2026-12-01 |
+| callstack/agent-device: Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, and desktop apps on devices and simulators, locally or in the cloud. | clippings \| UI-test \| UI \| github \| todo \| agent | [打开原文](https://github.com/callstack/agent-device) | 2026-12-01 |
+| ant-design/README-zh_CN.md at master | clippings \| html \| design \| skill \| github | [打开原文](https://github.com/ant-design/ant-design/blob/master/README-zh_CN.md) | 2026-12-01 |
+| Pi 装好后，尝试给他加点东西（插件篇） | clippings \| pi | [打开原文](https://mp.weixin.qq.com/s/K1K4Brj1Xxx__82tzv9mDQ) | 2026-12-01 |
+| Google 提示「所在地区不可用」？进不去 Antigravity或者Gemini，先查账号这个设置 | clippings \| google | [打开原文](https://mp.weixin.qq.com/s/R79jmuB-z9QHwTMzuFiblg) | 2026-12-01 |
+| Gemini 4 给我用爽了，必装的 3 个 Antigravity 插件！ | clippings \| agy | [打开原文](https://mp.weixin.qq.com/s/nxf-jU6922lp8dYJLgbIYw) | 2026-12-01 |
+| Gemini 4 四款模型怎么选？Carbon、Argon、Neon、Hydrogen 一次讲清 | clippings \| agy | [打开原文](https://mp.weixin.qq.com/s/m9sonvjWGZshl4mHkzgMqQ) | 2026-12-01 |
+| CatMaiV/logscope: 可视化logback日志 | clippings \| log \| trace \| github | [打开原文](https://github.com/CatMaiV/logscope) | 2026-12-01 |
+| Agent 评测实战：搭一套靠得住的评测体系 | clippings \| agent-test \| eval | [打开原文](https://mp.weixin.qq.com/s/JC7eLK7KVwGzJDyf6sWGUg) | 2026-12-01 |
+| AI Agent 评估完全指南：评估体系、Grader、核心指标与工程实践 | clippings \| agent-test \| eval | [打开原文](https://mp.weixin.qq.com/s/IjojzSkwZxuLAbR3lK44lw) | 2026-12-01 |
+| 6 个让网页少一点模板感的 Design Skill | clippings \| html \| skill | [打开原文](https://mp.weixin.qq.com/s/Vzl3M_TI4W1SuEHcTukh3A) | 2026-12-01 |
 | 详解 Data Agent 的全流程，从入门到分析 | clippings \| dataagent \| bi \| text2qal | [打开原文](https://mp.weixin.qq.com/s/VckNTRFkqGATWuSsAMjjEQ) | 2026-11-28 |
 | 基于大语言模型的智能体用于预测与推断：方法、训练、评估与应用 | clippings \| llm \| wiki | [打开原文](https://mp.weixin.qq.com/s/3L6GUBeKXvmY5NPGXg6y7A) | 2026-11-28 |
 | LLM Wiki + Ontology：让企业知识从“可检索”走向“可行动” | clippings \| wiki \| 本体 | [打开原文](https://mp.weixin.qq.com/s/htTH8AYYTE3MkNMyE3t47Q) | 2026-11-28 |
