@@ -4,6 +4,11 @@
 
 | 标题 | 标签 | 原文链接 | 收藏时间 |
 | --- | --- | --- | --- |
+| 最新Google账号注册实测： Chrome 直连 + 海外卡扫码秒过，附指纹浏览器无法连接、谷歌账号改区（换国家）高通过率指南！ | clippings \| google | [打开原文](https://mp.weixin.qq.com/s/qaaNTmNL8rGbnpTbB6LSUQ) | 2026-12-02 |
+| 想爽用 Gemini 4？那必须要装的 3 个反重力 Antigravity 插件！ | clippings \| agy | [打开原文](https://mp.weixin.qq.com/s/Br8Wk_WMXI-NLfxe0Qj6Rw) | 2026-12-02 |
+| zhitongblog/solomd: A markdown editor — and the bridge to your LLM. Local-first, MIT, ~15 MB. Bundled MCP server lets Claude Code / Codex / Cursor drive your vault directly. 14 AI providers BYOK. | clippings \| md \| github | [打开原文](https://github.com/zhitongblog/solomd) | 2026-12-02 |
+| genesis/README.zh-CN.md at main | clippings \| github \| agent | [打开原文](https://github.com/GenesisAgentInfra/genesis/blob/main/README.zh-CN.md) | 2026-12-02 |
+| 谷歌悄悄开源了一个 13.4k Star 的神级技能库，直接把 AI 写前端的“廉价味”治好了 | clippings \| skill \| html \| google \| github | [打开原文](https://mp.weixin.qq.com/s/Tyip3_xaKnNWx2ficilKeg) | 2026-12-01 |
 | 美团如何评测商家 Agent？从评测器到线上价值的再思考 | clippings \| agent-test \| eval | [打开原文](https://mp.weixin.qq.com/s/_Zt-TXvmCkOfGxkVg1ZG4g) | 2026-12-01 |
 | 深入 Pi Agent：用扩展接入自己的工作流 | clippings \| pi \| agent | [打开原文](https://mp.weixin.qq.com/s/H8fCRCStTyQYdT3BpsnLHw) | 2026-12-01 |
 | 本体建好后，数据怎么存、怎么查？一文讲懂 | clippings \| 本体 | [打开原文](https://mp.weixin.qq.com/s/gt35drZyUyGiRyt5vCq_Xg) | 2026-12-01 |
@@ -16,8 +21,11 @@
 | 一文涨粉2000+，写公众号可以反复套的5个公式 | clippings \| wechat | [打开原文](https://mp.weixin.qq.com/s/ZFHsh92tAf1HYVtyN4LZkw) | 2026-12-01 |
 | t21dev/porter-app: Port Monitor 📈 | clippings \| github \| tool \| porter | [打开原文](https://github.com/t21dev/porter-app#-installation) | 2026-12-01 |
 | lsdefine/GenericAgent: Self-evolving agent: grows skill tree from 3.3K-line seed, achieving full system control with 6x less token consumption | clippings \| agent \| github \| llm | [打开原文](https://github.com/lsdefine/GenericAgent#-%E4%B8%AD%E6%96%87) | 2026-12-01 |
+| linjz3376/agentic-uat: UAT by AI agents - two portable skills (acceptance-contract-governance + simulated-user-acceptance): AC-ID acceptance contracts, persona-based simulated user execution, machine-checked coverage. Not a harness-testing framework. | clippings \| skill \| agent \| AI-test \| github | [打开原文](https://github.com/linjz3376/agentic-uat/tree/main) | 2026-12-01 |
 | callstack/agent-device: Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, and desktop apps on devices and simulators, locally or in the cloud. | clippings \| UI-test \| UI \| github \| todo \| agent | [打开原文](https://github.com/callstack/agent-device) | 2026-12-01 |
+| backnotprop/plannotator: The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. | clippings \| tool \| agent \| skill \| github | [打开原文](https://github.com/backnotprop/plannotator) | 2026-12-01 |
 | ant-design/README-zh_CN.md at master | clippings \| html \| design \| skill \| github | [打开原文](https://github.com/ant-design/ant-design/blob/master/README-zh_CN.md) | 2026-12-01 |
+| ai-dev-skills/README.zh-CN.md at main | clippings \| skill \| agent \| AI-test \| github | [打开原文](https://github.com/31i45/ai-dev-skills/blob/main/README.zh-CN.md) | 2026-12-01 |
 | Pi 装好后，尝试给他加点东西（插件篇） | clippings \| pi | [打开原文](https://mp.weixin.qq.com/s/K1K4Brj1Xxx__82tzv9mDQ) | 2026-12-01 |
 | Google 提示「所在地区不可用」？进不去 Antigravity或者Gemini，先查账号这个设置 | clippings \| google | [打开原文](https://mp.weixin.qq.com/s/R79jmuB-z9QHwTMzuFiblg) | 2026-12-01 |
 | Gemini 4 给我用爽了，必装的 3 个 Antigravity 插件！ | clippings \| agy | [打开原文](https://mp.weixin.qq.com/s/nxf-jU6922lp8dYJLgbIYw) | 2026-12-01 |
