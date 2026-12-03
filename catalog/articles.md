@@ -4,10 +4,17 @@
 
 | 标题 | 标签 | 原文链接 | 收藏时间 |
 | --- | --- | --- | --- |
+| phone-harness/phone-harness: let your agent control your phone | clippings \| github \| UI \| UI-test | [打开原文](https://github.com/phone-harness/phone-harness) | 2026-12-03 |
+| l0ng-ai/openidea: The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages. | clippings \| tool \| ide \| ade \| github | [打开原文](https://github.com/l0ng-ai/openidea) | 2026-12-03 |
+| AI知识库自进化实践：从对话轨迹到领域资产 | clippings \| wiki \| llm-wiki \| loop | [打开原文](https://mp.weixin.qq.com/s/KEw1vO0rMMMxd9HxIhG7XA) | 2026-12-03 |
+| 界面图谱 Interface Atlas — 前端设计参考库 | clippings \| html \| front \| skill | [打开原文](https://atlas.gongfpp.icu/) | 2026-12-02 |
 | 最新Google账号注册实测： Chrome 直连 + 海外卡扫码秒过，附指纹浏览器无法连接、谷歌账号改区（换国家）高通过率指南！ | clippings \| google | [打开原文](https://mp.weixin.qq.com/s/qaaNTmNL8rGbnpTbB6LSUQ) | 2026-12-02 |
+| 我的 Agent CLI 使用经历与 Pi 配置分享 | clippings \| pi | [打开原文](https://mp.weixin.qq.com/s/GF3czYfzMHeA8m07eWllEw) | 2026-12-02 |
 | 想爽用 Gemini 4？那必须要装的 3 个反重力 Antigravity 插件！ | clippings \| agy | [打开原文](https://mp.weixin.qq.com/s/Br8Wk_WMXI-NLfxe0Qj6Rw) | 2026-12-02 |
 | zhitongblog/solomd: A markdown editor — and the bridge to your LLM. Local-first, MIT, ~15 MB. Bundled MCP server lets Claude Code / Codex / Cursor drive your vault directly. 14 AI providers BYOK. | clippings \| md \| github | [打开原文](https://github.com/zhitongblog/solomd) | 2026-12-02 |
 | genesis/README.zh-CN.md at main | clippings \| github \| agent | [打开原文](https://github.com/GenesisAgentInfra/genesis/blob/main/README.zh-CN.md) | 2026-12-02 |
+| BusyStudyingWu/StarMemo: macOS 原生 Markdown 桌面便签：行内预览、待办清单、置顶与会话恢复。 | clippings \| tool \| github | [打开原文](https://github.com/BusyStudyingWu/StarMemo) | 2026-12-02 |
+| Agent 评测与可观测能力从体系化方法论到落地实践 | clippings \| agent \| agent-test \| eval | [打开原文](https://mp.weixin.qq.com/s/DRmfpr_3M_E-wy5blcXcvw) | 2026-12-02 |
 | 谷歌悄悄开源了一个 13.4k Star 的神级技能库，直接把 AI 写前端的“廉价味”治好了 | clippings \| skill \| html \| google \| github | [打开原文](https://mp.weixin.qq.com/s/Tyip3_xaKnNWx2ficilKeg) | 2026-12-01 |
 | 美团如何评测商家 Agent？从评测器到线上价值的再思考 | clippings \| agent-test \| eval | [打开原文](https://mp.weixin.qq.com/s/_Zt-TXvmCkOfGxkVg1ZG4g) | 2026-12-01 |
 | 深入 Pi Agent：用扩展接入自己的工作流 | clippings \| pi \| agent | [打开原文](https://mp.weixin.qq.com/s/H8fCRCStTyQYdT3BpsnLHw) | 2026-12-01 |
