@@ -4,6 +4,29 @@
 
 | 标题 | 标签 | 原文链接 | 收藏时间 |
 | --- | --- | --- | --- |
+| larashero3-dotcom/writing-dna-skill: 写作蒸馏器.skill｜蒸馏复刻任意写作风格的 agent skill \| Writing DNA Distiller - distill and recreate any writing style as an agent skill | clippings \| wechat \| skill \| github \| todo | [打开原文](https://github.com/larashero3-dotcom/writing-dna-skill) | 2026-12-05 |
+| larashero3-dotcom/lieflat-charts: Data visualization Skill for AI Agents, turning data into polished, interactive HTML charts. 面向 AI Agents 的数据可视化 Skill，将数据快速生成精致、可交互的 HTML 图表。 | clippings \| html \| skill \| todo \| github | [打开原文](https://github.com/larashero3-dotcom/lieflat-charts) | 2026-12-05 |
+| 让 Agent 自己去逛接口：它能撞出什么，又会漏什么 | clippings \| AI-test \| agent \| todo | [打开原文](https://mp.weixin.qq.com/s/tRD1GHSA1RAwAppfyYubng) | 2026-12-04 |
+| 测试效率天花板！AITS+AIES 强强组合，一站式解决各类测试痛点! | clippings \| AI-test \| agent \| todo | [打开原文](https://mp.weixin.qq.com/s/F2t1qCb3Ga7P81o3qgpYOg) | 2026-12-04 |
+| 把零散的测试经验转成可检索资产：搭建属于自己的知识库 | clippings \| wiki \| llm-wiki \| skill \| todo \| AI-test | [打开原文](https://mp.weixin.qq.com/s/AhzPYNQ5kRbDqXw0JUsMFA) | 2026-12-04 |
+| 我把做了 5 个月的测试平台砍成一个输入框：一个接口，20 条用例，10 分钟 | clippings \| agent \| AI-test \| tool \| todo | [打开原文](https://mp.weixin.qq.com/s/PjYDSyyYRea1AjXAyJB-Fg) | 2026-12-04 |
+| 我扒了Claude的UI规范，太适合Vibe Coding | clippings \| html \| skill | [打开原文](https://mp.weixin.qq.com/s/0piqEaFhGVptuX1xwrzlMA) | 2026-12-04 |
+| 怎么用 AI 生成全面、准确、并且可直接执行的接口测试用例。 | clippings \| AI-test \| agent \| todo \| api \| case | [打开原文](https://mp.weixin.qq.com/s/hvVhzoptCt_4atdAkGnB8w) | 2026-12-04 |
+| 开源本地 Markdown 编辑器，支持 macOS、Windows 和 Linux | clippings \| md \| github \| tool | [打开原文](https://arcmd.wl.do/) | 2026-12-04 |
+| 分享我的 Pi AGENTS.md 配置 | clippings \| pi \| agent.md \| md | [打开原文](https://mp.weixin.qq.com/s/NRKzA6lG08M6vfXVgMZvJA) | 2026-12-04 |
+| 代码质量自我进化：AICR驱动全自动审查闭环新模式 | clippings \| AI-test \| agent \| eval \| todo | [打开原文](https://mp.weixin.qq.com/s/Z99elHdqEa3es2hREoeSrw) | 2026-12-04 |
+| 为什么别人用 AI 做的界面更像成品 | clippings \| skill \| html \| front | [打开原文](https://mp.weixin.qq.com/s/WqaEaaFn1WPqBFxxF2iUpA) | 2026-12-04 |
+| open-design/docs/i18n/README.zh-CN.md at main | clippings \| front \| html \| github \| skill | [打开原文](https://github.com/nexu-io/open-design/blob/main/docs/i18n/README.zh-CN.md) | 2026-12-04 |
+| nexu-io/open-design: The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace. | clippings \| html \| front \| github | [打开原文](https://github.com/nexu-io/open-design) | 2026-12-04 |
+| lukaizj/gzh-article-pipeline: End-to-end WeChat Official Account AI pipeline: aihot×last30days ideation, 21:9/3:4 model-composited visuals, dual-pass de-AI & reader-relevance gating, 9-point QA, draft push & burst-ratio analytics \| 微信公众号创作发布闭环 Skill | clippings \| wechat \| github | [打开原文](https://github.com/lukaizj/gzh-article-pipeline) | 2026-12-04 |
+| larashero3-dotcom/lieflat-charts: Data visualization Skill for AI Agents, turning data into polished, interactive HTML charts. 面向 AI Agents 的数据可视化 Skill，将数据快速生成精致、可交互的 HTML 图表。 | clippings \| charts \| skill \| html \| github | [打开原文](https://github.com/larashero3-dotcom/lieflat-charts) | 2026-12-04 |
+| karakeep-app/karakeep: A self-hostable bookmark-everything app (links, notes and images) with AI-based automatic tagging and full text search | clippings \| tool \| github | [打开原文](https://github.com/karakeep-app/karakeep) | 2026-12-04 |
+| jasonku09/grill-with-ui: Agent-agnostic skill: run a grilling design interview on a local browser page instead of the terminal | clippings \| skill \| html \| front \| github | [打开原文](https://github.com/jasonku09/grill-with-ui) | 2026-12-04 |
+| caru-ini/stack-diagram: Agent skill: describe your stack in a sentence, get an architecture diagram with official logos | clippings \| mermaid \| skill \| github \| html | [打开原文](https://github.com/caru-ini/stack-diagram) | 2026-12-04 |
+| backnotprop/plannotator: The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. | clippings \| agent \| tool \| github \| AI | [打开原文](https://github.com/backnotprop/plannotator) | 2026-12-04 |
+| LUCAS-LYX025/qa-toolkit: QA 测试工具箱 / Streamlit toolkit：AI 生成测试用例、接口测试与自动化、性能/安全测试、造数据、日志分析、禅道缺陷绩效；test case generator, API testing, load testing, test data generator, log analyzer, offline HTML report viewer. 17 tools in one local app. | clippings \| github \| tool \| AI-test | [打开原文](https://github.com/LUCAS-LYX025/qa-toolkit) | 2026-12-04 |
+| FreeHand/README.zh-CN.md at main | clippings \| harness \| github \| freehand | [打开原文](https://github.com/microsoft/FreeHand/blob/main/README.zh-CN.md) | 2026-12-04 |
+| AI 测试实战：一套 Prompt 双链路，搞定用例自动生成与 Bug 深度分析 | clippings \| api \| case \| todo | [打开原文](https://mp.weixin.qq.com/s/DYCXYzycQ09bHGGBKIWVSg) | 2026-12-04 |
 | 高级丝滑！专为 AI Agent 打造的高级组件库！ | clippings \| html \| front | [打开原文](https://mp.weixin.qq.com/s/SJh6jVeFUSmCBNX-rvHbLA) | 2026-12-03 |
 | 深入理解Coding Loop | clippings \| code \| loop | [打开原文](https://mp.weixin.qq.com/s/MKperGN5M9wXuSu6kuGcYw) | 2026-12-03 |
 | 测试人转 AI 工程，别只盯着 Agent，你缺的是个\\"壳\\ | clippings \| agent \| eval \| AI-test \| harness | [打开原文](https://mp.weixin.qq.com/s/mIGqvPNkkrlEJzbfgBCTSw) | 2026-12-03 |
