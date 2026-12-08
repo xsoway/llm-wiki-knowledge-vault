@@ -4,6 +4,14 @@
 
 | 标题 | 标签 | 原文链接 | 收藏时间 |
 | --- | --- | --- | --- |
+| cathrynlavery/diagram-design: Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. | clippings \| skill \| mermaid \| github \| html | [打开原文](https://github.com/cathrynlavery/diagram-design) | 2026-12-08 |
+| addyosmani/agent-skills: Production-grade engineering skills for AI coding agents. | clippings \| agent \| skill \| github \| code | [打开原文](https://github.com/addyosmani/agent-skills) | 2026-12-08 |
+| RinDig/icm-architect: Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one | clippings \| skill \| github \| agent | [打开原文](https://github.com/RinDig/icm-architect) | 2026-12-08 |
+| AI 时代解决了一个困扰十多年的软件需求问题 | clippings \| prd \| case \| skill \| AI-test \| AI-认知 | [打开原文](https://mp.weixin.qq.com/s/DS_4PpG4Gl6j8OYKAIWjyQ) | 2026-12-08 |
+| 接口测试质效跃升：AI Native驱动接口测试全链路实践 | clippings \| api \| agent \| AI-Native \| AI-test \| api-test | [打开原文](https://mp.weixin.qq.com/s/W_T_NPPHXT_k9QOoPAlEhA) | 2026-12-07 |
+| 如何高效测试 AI 产出的代码？聊聊 Meta JiTTesting | clippings \| agent \| AI-test \| AI-Native | [打开原文](https://mp.weixin.qq.com/s/FmDRfQjzPgYNP6D6GSsAzA) | 2026-12-07 |
+| 基于LLM+SKILL+MCP的APP全链路性能测试 | clippings \| locust \| skill \| llm \| AI-test | [打开原文](https://mp.weixin.qq.com/s/cJo2v6Wmx0Rt_-scU2THKA) | 2026-12-07 |
+| SAG-Wiki/README-CN.md at main | clippings \| sag-wiki \| llm-wiki \| github | [打开原文](https://github.com/Zleap-AI/SAG-Wiki/blob/main/README-CN.md) | 2026-12-07 |
 | larashero3-dotcom/writing-dna-skill: 写作蒸馏器.skill｜蒸馏复刻任意写作风格的 agent skill \| Writing DNA Distiller - distill and recreate any writing style as an agent skill | clippings \| wechat \| skill \| github \| todo | [打开原文](https://github.com/larashero3-dotcom/writing-dna-skill) | 2026-12-05 |
 | larashero3-dotcom/lieflat-charts: Data visualization Skill for AI Agents, turning data into polished, interactive HTML charts. 面向 AI Agents 的数据可视化 Skill，将数据快速生成精致、可交互的 HTML 图表。 | clippings \| html \| skill \| todo \| github | [打开原文](https://github.com/larashero3-dotcom/lieflat-charts) | 2026-12-05 |
 | AI 测试平台的风又来了，坑还是原来那些坑 | clippings \| AI-test \| agent \| todo | [打开原文](https://mp.weixin.qq.com/s/IqJ_Nr09Z3X_aNZSoHwE2Q) | 2026-12-05 |
