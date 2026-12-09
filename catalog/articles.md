@@ -4,10 +4,19 @@
 
 | 标题 | 标签 | 原文链接 | 收藏时间 |
 | --- | --- | --- | --- |
+| 评测集示例 | clippings \| agent \| agent-test \| eval \| datasets | [打开原文](https://mp.weixin.qq.com/s/x7XF09JhOUmxrVBHcVBbKQ) | 2026-12-09 |
+| 分享测试全流程（无人值守测试）的harness工程设计思路 | clippings \| AI-test \| case \| prd \| skill | [打开原文](https://mp.weixin.qq.com/s/s-pTafn0L3bcIfh_ZfbjIA) | 2026-12-09 |
+| AI驱动的UI自动化SKILL提示词DEMO教程（精简版） | clippings \| UI \| UI-test \| skill | [打开原文](https://mp.weixin.qq.com/s/ko4Ckx8gaXkRheK22rkoQQ) | 2026-12-09 |
+| AI测试系列：如何用 harness 的理念设计一个 AI 驱动的 UI 自动化工程 | clippings \| harness \| UI \| UI-test | [打开原文](https://mp.weixin.qq.com/s/vUHqxxA4EaE6r6Xl1CMpDw) | 2026-12-09 |
+| 大厂真的进入“老的登、小的 mean”时代了吗？ | clippings \| AI-认知 \| 职场 | [打开原文](https://mp.weixin.qq.com/s/t3V-5KlfAs0VBSgBruQoUQ) | 2026-12-08 |
+| 卷疯了！这个AI测试开源项目让20台手机并行测App！ | clippings \| UI \| UI-test \| github \| todo | [打开原文](https://mp.weixin.qq.com/s/vIEqE7UODcAUbw2xKbO-FQ) | 2026-12-08 |
+| 从\\"手动复制粘贴\\"到\\"一键自动发布\\"：我是如何用 AI 助手实现今日头条自动化发布的 | clippings \| wechat | [打开原文](https://mp.weixin.qq.com/s/bLb1LNO-wwS448Kx29PEVQ) | 2026-12-08 |
+| pierridotite/mobile-agent-testers: 20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs | clippings \| UI-test \| UI \| github \| todo | [打开原文](https://github.com/pierridotite/mobile-agent-testers) | 2026-12-08 |
 | cathrynlavery/diagram-design: Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. | clippings \| skill \| mermaid \| github \| html | [打开原文](https://github.com/cathrynlavery/diagram-design) | 2026-12-08 |
 | addyosmani/agent-skills: Production-grade engineering skills for AI coding agents. | clippings \| agent \| skill \| github \| code | [打开原文](https://github.com/addyosmani/agent-skills) | 2026-12-08 |
 | RinDig/icm-architect: Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one | clippings \| skill \| github \| agent | [打开原文](https://github.com/RinDig/icm-architect) | 2026-12-08 |
 | AI 时代解决了一个困扰十多年的软件需求问题 | clippings \| prd \| case \| skill \| AI-test \| AI-认知 | [打开原文](https://mp.weixin.qq.com/s/DS_4PpG4Gl6j8OYKAIWjyQ) | 2026-12-08 |
+| AI Agent落地铁三角：Graph、Loop、Harness | clippings \| harness \| loop | [打开原文](https://mp.weixin.qq.com/s/SaXPJTZs9tLGKiFQLau5DQ) | 2026-12-08 |
 | 接口测试质效跃升：AI Native驱动接口测试全链路实践 | clippings \| api \| agent \| AI-Native \| AI-test \| api-test | [打开原文](https://mp.weixin.qq.com/s/W_T_NPPHXT_k9QOoPAlEhA) | 2026-12-07 |
 | 如何高效测试 AI 产出的代码？聊聊 Meta JiTTesting | clippings \| agent \| AI-test \| AI-Native | [打开原文](https://mp.weixin.qq.com/s/FmDRfQjzPgYNP6D6GSsAzA) | 2026-12-07 |
 | 基于LLM+SKILL+MCP的APP全链路性能测试 | clippings \| locust \| skill \| llm \| AI-test | [打开原文](https://mp.weixin.qq.com/s/cJo2v6Wmx0Rt_-scU2THKA) | 2026-12-07 |
