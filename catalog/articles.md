@@ -4,10 +4,31 @@
 
 | 标题 | 标签 | 原文链接 | 收藏时间 |
 | --- | --- | --- | --- |
+| 配色分享\|超实用高级感轻奢冷暖撞色 | clippings \| front \| html \| github \| skill | [打开原文](https://mp.weixin.qq.com/s/6NWCfnOZQmFFnsyieygLsg) | 2026-12-09 |
+| 谷歌反重力 7 个斜杠命令：/plan、/goal、/compact 怎么用最省心 | clippings \| agy | [打开原文](https://mp.weixin.qq.com/s/wgIGyw_ePZcZHDXMa5nHMQ) | 2026-12-09 |
 | 评测集示例 | clippings \| agent \| agent-test \| eval \| datasets | [打开原文](https://mp.weixin.qq.com/s/x7XF09JhOUmxrVBHcVBbKQ) | 2026-12-09 |
+| 让 Agent 自己去逛接口：它能撞出什么，又会漏什么 | clippings \| api-test \| api | [打开原文](https://mp.weixin.qq.com/s/tRD1GHSA1RAwAppfyYubng) | 2026-12-09 |
+| 架构与设计模式F11 · 可观测性架构：架构层的日志 / 追踪 | clippings \| trace \| agent \| eval | [打开原文](https://mp.weixin.qq.com/s/sNg9C716AcS6vH87eOEpmw) | 2026-12-09 |
+| 折腾Mac 终端 Ghostty 两天，终于顺手多了 | clippings \| cli \| ghostty | [打开原文](https://mp.weixin.qq.com/s/fZvOKLoyCSjk74XPSBOOSg) | 2026-12-09 |
+| 我把做了 5 个月的测试平台砍成一个输入框：一个接口，20 条用例，10 分钟 | clippings \| api-test \| api | [打开原文](https://mp.weixin.qq.com/s/PjYDSyyYRea1AjXAyJB-Fg) | 2026-12-09 |
+| 怎么用 AI 生成全面、准确、并且可直接执行的接口测试用例。 | clippings \| api-test \| api | [打开原文](https://mp.weixin.qq.com/s/hvVhzoptCt_4atdAkGnB8w) | 2026-12-09 |
+| 反重力 (Antigravity) 使用技巧小课堂-1: 如何开启显示思考/执行过程 | clippings \| agy | [打开原文](https://mp.weixin.qq.com/s/3uZHTWzbNAEBI67aZOeHgA) | 2026-12-09 |
+| 单接口全绿，流程照样挂：我把 5 个接口的编排交给了 AI | clippings \| api-test \| api | [打开原文](https://mp.weixin.qq.com/s/TY554TLEn9z1aEYrL09R2A) | 2026-12-09 |
 | 分享测试全流程（无人值守测试）的harness工程设计思路 | clippings \| AI-test \| case \| prd \| skill | [打开原文](https://mp.weixin.qq.com/s/s-pTafn0L3bcIfh_ZfbjIA) | 2026-12-09 |
+| 从 Codex 迁到 Antigravity 后，这 12 个官方斜杠命令让 Agent 工作流更可控 | clippings \| agy | [打开原文](https://mp.weixin.qq.com/s/dLLaaKLh8Xlaca9upm9mHQ) | 2026-12-09 |
+| 不换主力 Harness，我用一层 Skill 把 agy 变成外部承包方 | clippings \| agy | [打开原文](https://mp.weixin.qq.com/s/tL4_FBT6HAnaCYWsoZgqBQ) | 2026-12-09 |
+| wechatsync/Wechatsync: 一键同步文章到多个内容平台，支持今日头条、WordPress、知乎、简书、掘金、CSDN、typecho各大平台，一次发布，多平台同步发布。解放个人生产力 | clippings \| wechat \| github | [打开原文](https://github.com/wechatsync/Wechatsync) | 2026-12-09 |
+| ibelick/skills: Making things with agents. | clippings \| html \| github \| skill | [打开原文](https://github.com/ibelick/skills) | 2026-12-09 |
+| cathrynlavery/diagram-design: Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. | clippings \| mermaid \| html \| github \| skill | [打开原文](https://github.com/cathrynlavery/diagram-design) | 2026-12-09 |
+| bybit-exchange/svg-diagram: Agent skill that draws architecture, flowchart, sequence, data-flow and lifecycle diagrams as hand-placed SVG, to one linted house style. | clippings \| html \| mermaid \| github \| skill | [打开原文](https://github.com/bybit-exchange/svg-diagram) | 2026-12-09 |
+| aws/context-ontology-accelerator: An open-source, ontology-based semantic context accelerator that enables AI agents to make more accurate, consistent, and explainable decisions. | clippings \| 本体 \| ontology \| github | [打开原文](https://github.com/aws/context-ontology-accelerator) | 2026-12-09 |
+| Gemini 桌面版，干活有点猛啊。 | clippings \| agy | [打开原文](https://mp.weixin.qq.com/s/kp3GclpjFt9iP8gh-svQIg) | 2026-12-09 |
+| CzzzzzzJ/mdldm-maitian: 麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏 | clippings \| wechat \| github | [打开原文](https://github.com/CzzzzzzJ/mdldm-maitian) | 2026-12-09 |
+| Antigravity（AGY）太丑不好用？试试这个 | clippings \| agy | [打开原文](https://mp.weixin.qq.com/s/KTeQ6AZZrNRqBIw37WTPRQ) | 2026-12-09 |
+| Antigravity CLI 又迎来了一轮大更新！ | clippings \| agy | [打开原文](https://mp.weixin.qq.com/s/WGBqd9z5HV4J47ECfMu3zw) | 2026-12-09 |
 | AI驱动的UI自动化SKILL提示词DEMO教程（精简版） | clippings \| UI \| UI-test \| skill | [打开原文](https://mp.weixin.qq.com/s/ko4Ckx8gaXkRheK22rkoQQ) | 2026-12-09 |
 | AI测试系列：如何用 harness 的理念设计一个 AI 驱动的 UI 自动化工程 | clippings \| harness \| UI \| UI-test | [打开原文](https://mp.weixin.qq.com/s/vUHqxxA4EaE6r6Xl1CMpDw) | 2026-12-09 |
+| AI 编程质量治理（十）：轨迹测试——代码生成过程可重现 | clippings \| trace \| agent \| eval | [打开原文](https://mp.weixin.qq.com/s/_FBHmegNw2i0sMOyy-FaIQ) | 2026-12-09 |
 | 大厂真的进入“老的登、小的 mean”时代了吗？ | clippings \| AI-认知 \| 职场 | [打开原文](https://mp.weixin.qq.com/s/t3V-5KlfAs0VBSgBruQoUQ) | 2026-12-08 |
 | 卷疯了！这个AI测试开源项目让20台手机并行测App！ | clippings \| UI \| UI-test \| github \| todo | [打开原文](https://mp.weixin.qq.com/s/vIEqE7UODcAUbw2xKbO-FQ) | 2026-12-08 |
 | 从\\"手动复制粘贴\\"到\\"一键自动发布\\"：我是如何用 AI 助手实现今日头条自动化发布的 | clippings \| wechat | [打开原文](https://mp.weixin.qq.com/s/bLb1LNO-wwS448Kx29PEVQ) | 2026-12-08 |
