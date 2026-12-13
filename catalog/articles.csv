@@ -1,4 +1,24 @@
 title,tags,source,created
+谷歌悄悄开源了一个 13.4k Star 的神级技能库，直接把 AI 写前端的“廉价味”治好了,clippings | github,https://mp.weixin.qq.com/s/Tyip3_xaKnNWx2ficilKeg,2026-12-12
+让 AI 读取公众号文章，100%成功的方法出来了,clippings | github,https://mp.weixin.qq.com/s/FaK4n17P8IB2yQhuIfxbPg,2026-12-12
+用 AI 画流程图、架构图，推荐一个好用的开源 Skill,clippings | github,https://mp.weixin.qq.com/s/KE9ZDQS25tWg_aUKIdT_Cw,2026-12-12
+测试人的Harness落地清单：工具、题集、护栏、留痕,clippings | harness | agent | agent-test,https://mp.weixin.qq.com/s/EK-jmHTvXa9zr10KCscX2w,2026-12-12
+拆解百万爆文：公众号10万+、20万+、100万+，逃不开这4类选题,clippings | wechat | github,https://mp.weixin.qq.com/s/kTf2jZaqVCvrZa--GrciYg,2026-12-12
+我看过的全网最全 AI Agent 实战指南：从记忆、Skill 到自动进化，全部讲透了,clippings | github,https://mp.weixin.qq.com/s/6z7fYaKi5cUvzbh0mMPXsw,2026-12-12
+开源推荐｜Karakeep：30k Star 的「收藏一切」，AI 自动打标签、自己存自己搜,clippings | github,https://mp.weixin.qq.com/s/KUO6U843Ju1khD93ysW1VQ,2026-12-12
+别再让 AI 闷头写代码了！这个开源工具让 Coding Agent 的开发过程更可控,clippings | githb,https://mp.weixin.qq.com/s/97XlAjryd89GlyAM1tBdcQ,2026-12-12
+分享一个我自己的Agent调度Skill，让Claude、GPT和Gemini完美协同。,clippings | github,https://mp.weixin.qq.com/s/DJbTeSLYLn3qVMPA2O_5_g,2026-12-12
+一文吃透 Antigravity 31 个斜杠命令，把“碎碎念”变成“特种部队”,clippings | agy,https://mp.weixin.qq.com/s/Ftdyy1wrBboxbBGGhAY1PQ,2026-12-12
+thesysdev/openui: The Open Standard for Generative UI,clippings | html | github | skill,https://github.com/thesysdev/openui,2026-12-12
+"t8y2/motty: SSH, SFTP, port forwarding, VNC/RDP and an AI assistant、MCP in one native window — a Go desktop app built on Viva, with no webview.",clippings | cli | ghostty,https://github.com/t8y2/motty,2026-12-12
+iniwap/AIWriteX: AIWriteX - 微信公众号全自动AI工具：全网热搜舆情聚合+趋势分析+爆款选题+文章采集+一键生成排版发布 | AI自动配图 | 去AI味、过朱雀检测 | 支持小红书/百家号/头条等多平台 | 洗稿润色支持多账号 | 专家赛道 | 小绿书贴图 | 短视频文案 | 手机控制 | 小说连载 | 短剧剧本 | 爆文10w+神器,clippings | wechat | github,https://github.com/iniwap/AIWriteX,2026-12-12
+T3 Code、Orca 之外，我把本地多 Agent 工作台换成了 Antumi,clippings | github,https://mp.weixin.qq.com/s/7pRcBDfCInTn_MhudxvCtA,2026-12-12
+LoopForge：让编码 Agent 按 SOP 交付,clippings | github,https://mp.weixin.qq.com/s/okcEzozzV1noXLbYh_kmXQ,2026-12-12
+"DeusData/codebase-memory-mcp: Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.",clippings | mem | mcp | code | llm-wiki | graphy,https://github.com/DeusData/codebase-memory-mcp,2026-12-12
+ArcMD：纯 Go 写的开源 MD 编辑器,clippings | github,https://mp.weixin.qq.com/s/GoFQAqMRBlhWB6dQedJdEw,2026-12-12
+Anthropic官方的knowledge-wiki你会了吗？,clippings | github,https://mp.weixin.qq.com/s/_KkofKTm0ogAt0hIUbUExg,2026-12-12
+AI 现场探索 + 自动修复：平台 UI 自动化的全链路最佳实践,clippings | UI | UI-test | AI-test,https://mp.weixin.qq.com/s/i0LhrJfYM21cW_Bt_6-FXA,2026-12-12
+3441293738/creatorhub: 本地优先的 11 平台 AI 创作与矩阵工作台：采集监控与增长预警 → AI 文案拆解 → 视频二创无限画布 → 矩阵群发（支持指纹浏览器与 MCP）。覆盖抖音/小红书/海外小红书(RedNote)/快手/视频号/哔哩哔哩/TikTok/YouTube/Instagram/X(Twitter)/Facebook | Local-first AI Creator Studio,clippings | wechat | github,https://github.com/3441293738/creatorhub,2026-12-12
 配色分享|超实用高级感轻奢冷暖撞色,clippings | front | html | github | skill,https://mp.weixin.qq.com/s/6NWCfnOZQmFFnsyieygLsg,2026-12-09
 谷歌反重力 7 个斜杠命令：/plan、/goal、/compact 怎么用最省心,clippings | agy,https://mp.weixin.qq.com/s/wgIGyw_ePZcZHDXMa5nHMQ,2026-12-09
 评测集示例,clippings | agent | agent-test | eval | datasets,https://mp.weixin.qq.com/s/x7XF09JhOUmxrVBHcVBbKQ,2026-12-09
