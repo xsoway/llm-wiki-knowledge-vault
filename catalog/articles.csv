@@ -1,4 +1,6 @@
 title,tags,source,created
+"affaan-m/ECC: The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",clippings | code | skill | prompt | github,https://github.com/affaan-m/ECC/tree/main,2026-12-16
+ECC/.kiro/skills/autonomous-loops/SKILL.md at main,clippings | loop | skill,https://github.com/affaan-m/ECC/blob/main/.kiro/skills/autonomous-loops/SKILL.md,2026-12-16
 拿一个迭代进行测试流程的完整流水线拆解,clippings | code | prd | case | skill | agent | eval,https://mp.weixin.qq.com/s/FEgjAHgmadx4dYrpndWyvw,2026-12-15
 代码改了测什么？让 AI 分析代码输出影响范围和测试场景,clippings | code-review | code,https://mp.weixin.qq.com/s/PVYFNjfuu82SEMWkCL-mQQ,2026-12-15
 谷歌悄悄开源了一个 13.4k Star 的神级技能库，直接把 AI 写前端的“廉价味”治好了,clippings | github,https://mp.weixin.qq.com/s/Tyip3_xaKnNWx2ficilKeg,2026-12-12
