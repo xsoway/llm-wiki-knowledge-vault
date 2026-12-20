@@ -4,6 +4,39 @@
 
 | 标题 | 标签 | 原文链接 | 收藏时间 |
 | --- | --- | --- | --- |
+| 面试官问你，你会的AI都能做了，公司为什么还需要你？ | clippings \| agent \| AI-test \| AI认知 | [打开原文](https://mp.weixin.qq.com/s/v70tW2OPo18eWBhifxa8Dg) | 2026-12-19 |
+| 测试报告写得像流水账？按这3段改，领导一眼看懂风险 | clippings \| report \| AI-test | [打开原文](https://mp.weixin.qq.com/s/fjdbuJm3ZyB6ABfGL8cwsA) | 2026-12-19 |
+| 智驾仿真，终于等来了“军师” | clippings \| 智驾 | [打开原文](https://mp.weixin.qq.com/s/g-9Z8NyS96SGeskXErS2fA) | 2026-12-19 |
+| 智驾仿真试验可信度评估方法 | clippings \| 智驾 | [打开原文](https://mp.weixin.qq.com/s/tFYhdgMivkay8bgQsSkoVw) | 2026-12-19 |
+| 春招面试，怎么把一个 HiL 项目讲明白？ | clippings \| HIL | [打开原文](https://mp.weixin.qq.com/s/ude3RITbbRaYxheb0tmqaA) | 2026-12-19 |
+| 揭秘！智能驾驶仿真测试到底是怎么测试？ | clippings \| 智驾 | [打开原文](https://mp.weixin.qq.com/s/sxbjCdxgNx_2MxzpNhi0ZA) | 2026-12-19 |
+| 我的本地个人助理实践：Super-Agent 从理论到落地 | clippings \| agent \| todo | [打开原文](https://mp.weixin.qq.com/s/gmMXfwwicMT2C2nK7vimvQ) | 2026-12-19 |
+| 开源自动驾驶系统 openpilot：C++ 如何支撑实时视觉与车辆控制？ | clippings \| 智驾 | [打开原文](https://mp.weixin.qq.com/s/61-A58nDYVZwV_4A1sdAGA) | 2026-12-19 |
+| 如何理解汽车工程中的 MiL、SiL、PiL、HiL、DiL 与 ViL 测试 | clippings \| 智驾 | [打开原文](https://mp.weixin.qq.com/s/aiCrgaXTWe_nc-BDvmcLzw) | 2026-12-19 |
+| 大模型评测体系（06）：Agent 与工具调用怎么评 | clippings \| agent \| eval | [打开原文](https://mp.weixin.qq.com/s/CVX1l4GjCBDy2msQqNDAMw) | 2026-12-19 |
+| 公众号写出40w+、10w+爆文后，我发现这4类文章很容易爆 | clippings \| wechat \| todo | [打开原文](https://mp.weixin.qq.com/s/zN7yyB_GArxxaq33_y7oVQ) | 2026-12-19 |
+| 做自媒体的工具箱：9 个免费和开源工具 | clippings \| wechat \| github | [打开原文](https://mp.weixin.qq.com/s/1RyU9idtKP2qx_4G8ntttg) | 2026-12-19 |
+| 五种 Skill 编排模式——从 Wrapper 到 Reflection Loop | clippings \| skill \| agent \| loop \| harness | [打开原文](https://mp.weixin.qq.com/s/ynnzFJzyT_b-KbG3_Mqtww) | 2026-12-19 |
+| 一次撞车仿真从‘跑一晚上’到‘几秒钟’：物理 AI 要抢硬件测试的活吗？ | clippings \| 智驾 | [打开原文](https://mp.weixin.qq.com/s/Ycgl176-sDUbB764J2OnQw) | 2026-12-19 |
+| 一文讲透汽车HIL测试：原理、系统组成、测试内容与工程应用 | clippings \| 智驾 \| HIL | [打开原文](https://mp.weixin.qq.com/s/D9SR-8x10DowjOabiizGzQ) | 2026-12-19 |
+| xhluca/bm25s: Fast BM25 search in Python, powered by Numpy and Numba | clippings \| llm-wiki \| rag \| bm25 \| github | [打开原文](https://github.com/xhluca/bm25s) | 2026-12-19 |
+| we-mp-rss/README.zh-CN.md at main | clippings \| wechat \| github | [打开原文](https://github.com/rachelos/we-mp-rss/blob/main/README.zh-CN.md) | 2026-12-19 |
+| drawio-skill/README_CN.md at main | clippings \| mermaid \| html \| gitub \| skill | [打开原文](https://github.com/Agents365-ai/drawio-skill/blob/main/README_CN.md) | 2026-12-19 |
+| Skills — OpenJudge \| AI Agent 技能库 | clippings \| agent \| skill \| eval \| agent-test \| todo | [打开原文](https://openjudge.me/skills) | 2026-12-19 |
+| Pi实战 12：TDD 测试驱动篇——用 Pi 做测试驱动开发 | clippings \| pi \| agent-test \| code \| AI-test \| tdd | [打开原文](https://mp.weixin.qq.com/s/omU5MWzyyGAGOx6PUzBv1w) | 2026-12-19 |
+| OpenJudge/README_zh.md at main | clippings \| agent \| eval \| judge \| github | [打开原文](https://github.com/agentscope-ai/OpenJudge/blob/main/README_zh.md) | 2026-12-19 |
+| Harness 落地最佳实践：把 AI 开发从“凭感觉”变成“工程化流水线” | clippings \| harness \| loop | [打开原文](https://mp.weixin.qq.com/s/wbllfL7zthIHFcZqbdC6ng) | 2026-12-19 |
+| GitHub 破万 Star 的开源 AI 神器：一句话画出可编辑的 draw.io 架构图 | clippings \| github \| mermaid | [打开原文](https://mp.weixin.qq.com/s/0ZNnXiI7nbvUPVsfQYe7-g) | 2026-12-19 |
+| Agent 评测怎么做：从 Judge 判分到成功率与上线验证 | clippings \| agent \| judge \| agent-test \| eval | [打开原文](https://mp.weixin.qq.com/s/TCL5vjxvPBUmYf1dH1idGg) | 2026-12-19 |
+| Agent 评测三层：结果、轨迹和系统 | clippings \| agent \| eval | [打开原文](https://mp.weixin.qq.com/s/s8idBznXRyqLDnMl3JHIIA) | 2026-12-19 |
+| Agent 评测05：用例越多评测越准？Agent Golden Dataset 最怕的不是少，而是偏 | clippings \| agent \| eval | [打开原文](https://mp.weixin.qq.com/s/HfxJC45BBryzD17Ewx8evQ) | 2026-12-19 |
+| Agent 测评指标怎么选、怎么算？ | clippings \| agent \| eval \| agent-test | [打开原文](https://mp.weixin.qq.com/s/lPxvTE5EdlvisajtLwvQ1Q) | 2026-12-19 |
+| Agent Evaluation：如何构建一套真正可靠的智能体评估体系？ | clippings \| agent \| eval | [打开原文](https://mp.weixin.qq.com/s/PeyO2ca_agNjbU4tL8uX6g) | 2026-12-19 |
+| Agent Eval Harness 源码全公开：拿去就能跑的完整评测工程 | clippings \| agent \| eval \| github \| todo \| agent-test | [打开原文](https://mp.weixin.qq.com/s/SrwG6u6DXFLK1WCFfRcJGA) | 2026-12-19 |
+| AI评测方法论 ：如何评估 Agent 的记忆与意图识别能力（读者加更） | clippings \| agent \| eval | [打开原文](https://mp.weixin.qq.com/s/XsApN8hmO3rjKCcEIW0DTQ) | 2026-12-19 |
+| AI+HIL测试实战：智能体如何重构硬件在环测试全流程！ | clippings \| HIL | [打开原文](https://mp.weixin.qq.com/s/yefZolMN0YR_ZmaewvBsZA) | 2026-12-19 |
+| AI Agent 工程化指南：Testing & Evaluation（测试与评估）深度解读 | clippings \| agent \| eval \| agent-test \| datasets | [打开原文](https://mp.weixin.qq.com/s/75e9NIvkrTlmdSMBt7f1OA) | 2026-12-19 |
+| 2026 年，最值得复现的 10 个自动驾驶开源项目！ | clippings \| 智驾 | [打开原文](https://mp.weixin.qq.com/s/BPoNtj3-CvcLny3uT-023g) | 2026-12-19 |
 | affaan-m/ECC: The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. | clippings \| code \| skill \| prompt \| github | [打开原文](https://github.com/affaan-m/ECC/tree/main) | 2026-12-16 |
 | ECC/.kiro/skills/autonomous-loops/SKILL.md at main | clippings \| loop \| skill | [打开原文](https://github.com/affaan-m/ECC/blob/main/.kiro/skills/autonomous-loops/SKILL.md) | 2026-12-16 |
 | 拿一个迭代进行测试流程的完整流水线拆解 | clippings \| code \| prd \| case \| skill \| agent \| eval | [打开原文](https://mp.weixin.qq.com/s/FEgjAHgmadx4dYrpndWyvw) | 2026-12-15 |
