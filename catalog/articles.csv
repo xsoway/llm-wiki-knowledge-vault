@@ -1,4 +1,98 @@
 title,tags,source,created
+面试开始问 “你怎么建评测集”：测试 JD 新增的 3 个关键词，看懂新测试能力要求,clippings | AI-test | AI | 面试,https://mp.weixin.qq.com/s/sXRBvVNCaaTRsDBDmiYkAg,2026-12-29
+阿里开源skill-up：评测并持续演进 Agent Skill,clippings | skill | github | skill-up,https://mp.weixin.qq.com/s/TxQtUfGumAVOOt_jApjmvg,2026-12-29
+逼AI优化100倍！看懂xQc和土豆姐后，我把许愿式编程升到2.0。,clippings | AI认知 | todo,https://mp.weixin.qq.com/s/A8JMVu_21eLV1pZTHzKS6A,2026-12-29
+这些开源项目，让接口自动化变得超级强大,clippings | api | api-test | github | AI-test,https://mp.weixin.qq.com/s/HyLXc7fKdPuwrRBAXyD-Mw,2026-12-29
+货拉拉UI自动化新范式：从人工驱动到AI驱动闭环,clippings | agent | UI | UI-test,https://mp.weixin.qq.com/s/JQz4eElzODSShd8hYl9_1A,2026-12-29
+让大模型当评测裁判(LLM-as-a-Judge)，怎么把分打准,clippings | judge | agent | eval,https://mp.weixin.qq.com/s/AFSDEMglIP-XOq_ScMf4cg,2026-12-29
+落地 AI 测试助手，学会划定边界 + 人工复核,clippings | AI-test | agent,https://mp.weixin.qq.com/s/JyGlqb-YoFW9pWvzTH2nEQ,2026-12-29
+用 Pi 设计客服 Agent：意图识别 × CRM 对接 × 敏感词过滤 × 自助查询全流程拆解,clippings | pi | agent | todo,https://mp.weixin.qq.com/s/Ez3KipC1KwpVXH7ErgY84Q,2026-12-29
+用 LangSmith 搭一套自动化评估体系，Agent 迭代有据可依 | AI 全栈转型笔记,clippings | agent | agent-eval | eval | langsmith,https://mp.weixin.qq.com/s/3xXuEOpbPweBGJ229Ps7eA,2026-12-29
+用 Harness + Bug 分析 Skill 插件，贴一段堆栈日志，10 分钟定位根因（附源码）！,clippings | agent | skill | bug | harness,https://mp.weixin.qq.com/s/Fad_Jsj3SJmZyN7M66pdVw,2026-12-29
+深入 Pi Agent 源码｜模型抽象 01 · Pi 如何统一管理大模型？,clippings | pi,https://mp.weixin.qq.com/s/53aub50__SdS4I8bRRcn2g,2026-12-29
+测试用例返工率降低 70%：lemon_testcase 如何把 PRD、截图、OpenAPI 统一成可审计的测试资产（附源码）,clippings | case | prd,https://mp.weixin.qq.com/s/T8MxU7MiMl41GIUJbID8pQ,2026-12-29
+测试求职29：给你一个 AI 客服，你怎么设计测试,clippings | AI | agent | 面试 | 客服,https://mp.weixin.qq.com/s/cLEBK7DvQyrF9-HSyo5BqA,2026-12-29
+测试求职24：AI 测试面试 12 道真题，逐题拆答法,clippings | AI-test | 面试,https://mp.weixin.qq.com/s/i2X4qZ-Lmoyf_B2tg4hmqg,2026-12-29
+测试提效 90%！自研 TestPilot AI 工作台，保姆级搭建教程 + 源码分享,clippings | AI-test | agent,https://mp.weixin.qq.com/s/C-y0GPBMRc0hnK6jpJZFkA,2026-12-29
+毫无保留地分享一下，我们折腾了一整年的AI+短视频制作的全套工作流。,clippings | wechat,https://mp.weixin.qq.com/s/XkgIQf1z6OR-Ggl42WWLhQ,2026-12-29
+每日5000万Token羊毛！DeepSeek V4.1 Flash免费用,clippings | token,https://mp.weixin.qq.com/s/7ssfI5EykESOn0qaGP8LZg,2026-12-29
+本体到底是什么：蚂蚁 AntOntology 介绍,clippings | 本体,https://mp.weixin.qq.com/s/e1N8POZr2NqWHq9Y0TaFHw,2026-12-29
+本体3.0：AI原生本体,clippings | 本体,https://mp.weixin.qq.com/s/_CRkd-XfgixxGw2Xz11djQ,2026-12-29
+有赞AI研发全流程落地实践,clippings | AI | agent | AI工程,https://mp.weixin.qq.com/s/D_pgKthF9IIxOLPLHKAHyw,2026-12-29
+智能体（Agent）全景拆解：核心模块、技术实现与业务落地指南,clippings | agent | harness | loop,https://mp.weixin.qq.com/s/h0LuAvtqGug-0DBy9iVK8g?scene=1,2026-12-29
+是的，我离职了！,clippings | AI-认知,https://mp.weixin.qq.com/s/SvluXtdKozuadw3BG64soA,2026-12-29
+文生图质量评估实战：有赞电商场景的量化评测体系,clippings | AI | agent | AI工程,https://mp.weixin.qq.com/s/kMsL71-dR9Pz3mYiZ713QQ,2026-12-29
+推荐系统入门：推荐算法到底在解决什么问题,clippings | llm-wiki | agent | skill,https://mp.weixin.qq.com/s/X-5teZ5sBQlzfgaA7U1ZoA,2026-12-29
+把 Agent 拆成测试人熟悉的三样东西：条件边、回流环、Checkpoint,clippings | agent | agent-test | loop,https://mp.weixin.qq.com/s/jcxdtyyDsy-SK1gWGoaArg,2026-12-29
+手把手教你：怎么把别人的爆款，变成自己的原创,clippings | wechat,https://mp.weixin.qq.com/s/01r0oKbOmOX-Rhm37uf9rA,2026-12-29
+心理学上有个词叫：刺猬效应（微信上几乎不发朋友圈，也不点赞的人，不是低调，十有八九是因为这个原因）,clippings | wechat,https://mp.weixin.qq.com/s/sRHP7E8CL6ERWnxOX8YIbQ,2026-12-29
+安装,clippings | UI | UI-test | github,https://droidline.dev/zh/docs/install/,2026-12-29
+大规模全栈：把移动端经验，做成 AI 能调用的工具,clippings | agent | AI-test | agent-test | eval,https://mp.weixin.qq.com/s/-vVIK0bZcLwjOYxBJoUPfg,2026-12-29
+多agent时代的skill管理方案！Github Star8.1k,clippings | skill | github,https://mp.weixin.qq.com/s/8Ix8X9btWLKDFXZam_UeCA,2026-12-29
+原生 HTML 也能做这么细的UI组件库,clippings | ui | html,https://mp.weixin.qq.com/s/r9d88-1wCYP6KuA3pJK1FA,2026-12-29
+分享一篇不错的文章：Agent长期记忆，一个SQLite就够了,clippings | agent | memory,https://mp.weixin.qq.com/s/yNSiRY5nJMVKOs4N5_jJZA,2026-12-29
+分享一个我连用了20天的Prompt，让AI每天主动帮你打破认知盲区。,clippings | prompt | todo | AI认知,https://mp.weixin.qq.com/s/afNjkHJ3AQbKXQ2EzngMvw,2026-12-29
+分享一个我最近玩上瘾的Prompt，一句话把一切优化100倍。,clippings | prompt | skill | todo,https://mp.weixin.qq.com/s/1Ba9eTDe6_FeLZMoarSNqQ,2026-12-29
+写公众号5 个开源免费工具，够用很久了。,clippings | wechat,https://mp.weixin.qq.com/s/vWaTNYm8wHlNcZiEz473fA,2026-12-29
+你以为测试工程师转型Agent评测工程师很难？,clippings | agent | eval | agent-test,https://mp.weixin.qq.com/s/81B7cfQq-7nNF6OtamUmfQ,2026-12-29
+体验完 Skydive，我开始怀疑软件测试这个职业存在的必要性,clippings | gpt | skydive,https://mp.weixin.qq.com/s/iIhRLzV8XoMHoRFiq_fIsw,2026-12-29
+仿真工程师的 AI 工具箱：2026 版——18 款工具，我只推荐这 5 个,clippings | AI-tool | tools,https://mp.weixin.qq.com/s/dwgEfazkRoYLez2XxwNdqg,2026-12-29
+从0到1：有赞AI客服的实践路径与落地思考,clippings | agent | agent-eval | agent客服,https://mp.weixin.qq.com/s/1cTYhrydtLu9ff3qO2w6LQ,2026-12-29
+从0到1手搓一个 Agent Harness,clippings | agent | harness,https://mp.weixin.qq.com/s/54tW3NQqVDbXWH-Xu6SxGg,2026-12-29
+介绍一下真正的 AI 测试,clippings | AI-test,https://mp.weixin.qq.com/s/OBkaW2m5RiSrVba4qBIZ6w,2026-12-29
+为什么同一个模型会评测出不同的分数,clippings | judge | agent | eval,https://mp.weixin.qq.com/s/4Uw97u4nLMchRsGDEj-lyw,2026-12-29
+为什么别人的 Antigravity 比你好用 10 倍？Rules、Skills、Hooks 与必装插件清单,clippings | agy,https://mp.weixin.qq.com/s/fy6Dyp51G1Lb3jnrVnSgGw,2026-12-29
+不用Key不用注册！免费AI接口一天能调1万次,clippings | api | AI-api | github,https://mp.weixin.qq.com/s/HDuzbvLkYx3mWob4Qz4FMg,2026-12-29
+不只是Memory：Ontology如何让Coding Agent越用越懂项目？,clippings | llm-wiki | 本体,https://mp.weixin.qq.com/s/2IUREDltOXzXECO7tWIoPA,2026-12-29
+不会写侧边栏？把这组图丢给你的Agent,clippings | UI | html | skill,https://mp.weixin.qq.com/s/BFJbk7t8OkKZ-KhmulbwtQ,2026-12-29
+三分钟看懂本体：它是什么，又有什么用？,clippings | 本体,https://mp.weixin.qq.com/s/yABk3aJ2G3t5pyszhcbfkQ,2026-12-29
+一个能用的 AI Agent，是怎么“长”出来的？-- Prompt 调优篇,clippings | prompt | skill,https://mp.weixin.qq.com/s/rylEQBMdoLmikKS3vS_4Ng,2026-12-29
+一个开源免费的AI工具，让AI Agent 能访问全网 15+主流平台的数据！,clippings | github | tool | wechat,https://mp.weixin.qq.com/s/NzGPkyQK3wLfaetnlrCB3g,2026-12-29
+“去测试化”之后：当 AI 开始写代码，质量职能往哪里去,clippings | AI-test | AI认知 | todo,https://mp.weixin.qq.com/s/YToHuTBD9YQA13Wu5uXZmg,2026-12-29
+threerocks - Overview,clippings | skill | 图 | html | github,https://github.com/threerocks,2026-12-29
+mobile-agent-testers/i18n/zh-CN/README.md at main,clippings | UI | UI-test | github,https://github.com/pierridotite/mobile-agent-testers/blob/main/i18n/zh-CN/README.md,2026-12-29
+"loc-dp/atobar: Free, native Swift macOS menu bar system monitor: CPU, GPU, memory, network, listening ports & Docker containers, battery charge limit, fan curves and a floating HUD. ~4 MB, zero dependencies, no telemetry. GPLv3.",clippings | github | mac | tool,https://github.com/loc-dp/atobar/tree/main,2026-12-29
+"lemomo-ai/lemo-opuscar: A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",clippings | github | video | tool,https://github.com/lemomo-ai/lemo-opuscar,2026-12-29
+isjiamu/gzh-design-skill: 把 Markdown 一键排成可直接粘进公众号编辑器的精致 HTML —— 6 套精选主题 + 主题生成器 + 双关卡校验。An AI-agent skill that turns Markdown into paste-ready WeChat article HTML.,clippings | wechat | skill | github,https://github.com/isjiamu/gzh-design-skill,2026-12-29
+"gogoymh/ontology-anything: Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",clippings | 本体 | github,https://github.com/gogoymh/ontology-anything,2026-12-29
+getzep/graphiti: Build Real-Time Knowledge Graphs for AI Agents,clippings | github | graphy | 图谱,https://github.com/getzep/graphiti,2026-12-29
+doublesq97-ui/su-zine: 把文章整理成可编辑的中文杂志套图。HTML/CSS → browser PNG. Noncommercial source-available.,clippings | skill | html | github,https://github.com/doublesq97-ui/su-zine,2026-12-29
+archify 将代码变成可交互式HTML图的skills,clippings | skill | code | mermaid,https://mp.weixin.qq.com/s/4EsGDedn-yR4OP98OFG-cA,2026-12-29
+alibaba/skill-up: Evaluate Agent Skills and environments. Evolve Skills with evidence.,clippings | skill | skill-up | github,https://github.com/alibaba/skill-up,2026-12-29
+TesterRoad/submit-bug-report,clippings | bug | github,https://github.com/TesterRoad/submit-bug-report,2026-12-29
+Pi：把复杂的 Agent 做减法，重新思考 AI Agent 的设计,clippings | pi,https://mp.weixin.qq.com/s/aDmLVVpWwG4HeTA8qVJo7w,2026-12-29
+Orca 怎么用更顺手？分享下我每天是怎么用的,clippings | ADE | orca,https://mp.weixin.qq.com/s/fMm9TVcoUm2yikTzDS5k7g,2026-12-29
+OpenAI Agents SDK 1.0 预览版解读：集成Codex Runtime 和 代码运行逻辑,clippings | agent | agent-eval | sdk | openai,https://mp.weixin.qq.com/s/Nefr-GQVHL9Q8aEjpM3CsA,2026-12-29
+Ontology把任意数据变成可查的知识图谱,clippings | 本体 | github,https://mp.weixin.qq.com/s/USD7dmH58Xs9NRUTRnzXOQ,2026-12-29
+"Mouseww/anything-analyzer: 全能协议分析工具：浏览器抓包 + MITM 代理 + 指纹伪装 + AI 分析 + MCP Server 无缝对接 AI Agent/IDE   |  All-in-one protocol analysis toolkit — built-in browser capture, MITM proxy, JS hooks, fingerprint spoofing, AI analysis & MCP server for agent integration",clippings | github | tool | 抓包工具,https://github.com/Mouseww/anything-analyzer,2026-12-29
+MSnip/README_ZH.md at main,clippings | github | tool | mac,https://github.com/xy-tuoren/MSnip/blob/main/README_ZH.md,2026-12-29
+Lusor:又一个AI自动化测试工具？是，但答案并非仅限于此,clippings | UI | UI-test | agent,https://mp.weixin.qq.com/s/HkBHmfkSvBVNVTOv0_C7EQ,2026-12-29
+Loop 范式下的多端自动化测试实践,clippings | agent | agent-test | loop | AI-test | e2e,https://mp.weixin.qq.com/s/GcpCXTT79hoUa4goil5geA,2026-12-29
+LLM之Agent（134）｜开源 Agent Memory 全景调研：从向量 RAG 到可治理的长期记忆系统,clippings | agent | memory | tool,https://mp.weixin.qq.com/s/vhhXCCIsVdTh0uYrJV32-g,2026-12-29
+Knowledge Wiki：面向 AI 的项目知识层建设实践,clippings | llm-wiki,https://mp.weixin.qq.com/s/NwU98lA_P7LpDdyhhkt-cg,2026-12-29
+"Javis603/token-monitor: Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions across 59+ AI coding tools — Claude Code, Codex, Cursor, OpenCode, Antigravity, OpenClaw, and more.",clippings | github | token | tool,https://github.com/Javis603/token-monitor,2026-12-29
+HarnessKG：用进化搜索优化LLM的超图记忆,clippings | harness | memory | llm | rag,https://mp.weixin.qq.com/s/ZKaBXuHHArv_l7Gqn_SuwA,2026-12-29
+EvoOntology：从企业本体驱动的Agent构建到本体RSI进化路径,clippings | 本体,https://mp.weixin.qq.com/s/LVOz9PU2Za7UqN6yvQ1OMA,2026-12-29
+Droidline/README.zh-CN.md at main,clippings | UI-test | UI | github,https://github.com/KnifeLemon/Droidline/blob/main/README.zh-CN.md,2026-12-29
+CzzzzzzJ/mdldm-maitian: 麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏,clippings | wechat | github,https://github.com/CzzzzzzJ/mdldm-maitian,2026-12-29
+"Bencibr/bugx: AI code-audit agent inside Claude Code, Codex, Cline, OpenCode & ZCode — coverage ledger, reproducible findings, hash-chained evidence. AI 代码审计 Agent，装进你现有的 AI 编程助手。",clippings | github | AI-test | bug | case | AI-tool,https://github.com/Bencibr/bugx,2026-12-29
+"Alishahryar1/free-claude-code: Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",clippings | claude | github | AI | AI-tool,https://github.com/alishahryar1/free-claude-code,2026-12-29
+Agent评测维度体系怎么建：从业务风险到评测指标,clippings | agent | agent-test | eval,https://mp.weixin.qq.com/s/CKbltFu5NDu1WBDOZNhAvA,2026-12-29
+Agent 评测工具选型，我会先让模拟用户改一次主意,clippings | agent | eval | agent-test,https://mp.weixin.qq.com/s/kJf2IpRHPwgHcf7YqS7mpQ,2026-12-29
+Agent 评测不要依赖 Vibe Check,clippings | agent | eval | agent-test,https://mp.weixin.qq.com/s/05DxPJ_9zvlmcyJhtUnp7w,2026-12-29
+AI驱动的搜索质量智能实践,clippings | llm-wiki | AI | agent | AI-test,https://mp.weixin.qq.com/s/FcZ_sf33Gq9HobRXkv_ZRw,2026-12-29
+AI测试工作台接入 Harness 正式插件，自动输出 Bug 原因、日志和 SQL 建议，人工复核时间减少 80%,clippings | agent | AI-test,https://mp.weixin.qq.com/s/5ONcoU1uvLZyEBo10-7dAQ,2026-12-29
+AI 时代程序员转型趋势报告,clippings | AI认知,https://mp.weixin.qq.com/s/Q6Xbc-l13JSX4DFkMy-JNg,2026-12-29
+AI 工具推荐 - 卡兹克开源折腾一年的 Agent 自动化系统 Agent-Autoloop,clippings | skill | loop | agent | github,https://mp.weixin.qq.com/s/Bf90DpYZeTq0GEwkvmyxCQ,2026-12-29
+AI 实践：Code Insight 代码搜索定位的实践分享,clippings | code-review | tool,https://mp.weixin.qq.com/s/RDmZdXE90LEijco08q4qWQ,2026-12-29
+AI Test：AI 测试平台落地实践,clippings | AI-test | AI | agnet | todo,https://mp.weixin.qq.com/s/lRu1Bhz2QSbIyaRJRtuOVg,2026-12-29
+AI Testing 测试体系（十六）脚本能跑起来之后，靠什么不烂掉,clippings | UI | UI-test,https://mp.weixin.qq.com/s/gYRRAyIjQLbqNpAuVw7vWQ,2026-12-29
+AI Native 时代，测试工程师如何工作？,clippings | AI-test | AI-Native,https://mp.weixin.qq.com/s/TnVcP0CnpgMrXOJWiICc0A?poc_token=HOKAM2ujB8A1HUmeJSFJerdrKoMQSrr1gyrcteGL,2026-12-29
+AI Agent 都在卷桌面端，我却用这 4 个命令行工具把终端变得更顺手了,clippings | cli | ghostty | tool,https://mp.weixin.qq.com/s/DfSPiOw6-Nn240Rpc3gLjQ,2026-12-29
+8个反骨提示词模版，值得收藏,clippings | prompt | skill | todo,https://mp.weixin.qq.com/s/vsLhO5Rbv6ohnNhBwLCmAQ,2026-12-29
+43K star提示词自优化:让AI反过来调教Prompt,clippings | skill | prompt | github,https://mp.weixin.qq.com/s/_uuNOWF47rSH2tf7GWnXXA,2026-12-29
+2027年，AI Agent评测将从单体能力走向组织级智能,clippings | agent-test | eval | agent,https://mp.weixin.qq.com/s/y_HNiNaSrRu9TGUFsezeOQ,2026-12-29
+2027年，AI Agent会开始自己测试和改进自己吗？,clippings | AI-test | agent,https://mp.weixin.qq.com/s/_eOZBv3aUb58qaO520YLdw,2026-12-29
 用 Pi 设计客服 Agent：意图识别 × CRM 对接 × 敏感词过滤 × 自助查询全流程拆解,clippings | pi | agent | 客服agent,https://mp.weixin.qq.com/s/Ez3KipC1KwpVXH7ErgY84Q,2026-12-25
 面试官问你，你会的AI都能做了，公司为什么还需要你？,clippings | agent | AI-test | AI认知,https://mp.weixin.qq.com/s/v70tW2OPo18eWBhifxa8Dg,2026-12-19
 测试报告写得像流水账？按这3段改，领导一眼看懂风险,clippings | report | AI-test,https://mp.weixin.qq.com/s/fjdbuJm3ZyB6ABfGL8cwsA,2026-12-19
